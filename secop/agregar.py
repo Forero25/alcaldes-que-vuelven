@@ -29,7 +29,11 @@ UA = {"User-Agent": "alcaldes-que-vuelven (github.com/Forero25/alcaldes-que-vuel
 ANIOS = range(2012, 2027)
 NO_CONTRATO = ["Convocado", "Borrador", "Cancelado", "Descartado", "Desierto", "Terminado Anormalmente después de Convocado",
                "Rechazado", "No Adjudicado", "Expresión de Interés", "Abierto", "Presentación de oferta", "Evaluación"]
-DONDE = ("(upper(nivel_entidad) = 'TERRITORIAL') AND (upper(nombre_de_la_entidad) like 'ALCALD%' OR upper(nombre_de_la_entidad) like 'MUNICIPIO%')"
+# En SECOP I los nombres llevan el departamento delante ("ANTIOQUIA - ALCALDÍA MUNICIPIO DE BELLO").
+# Se excluyen las alcaldías locales de Bogotá, las secretarías y los fondos de desarrollo local.
+DONDE = ("(upper(nivel_entidad) = 'TERRITORIAL')"
+         " AND (upper(nombre_de_la_entidad) like '%ALCALD%' OR upper(nombre_de_la_entidad) like 'MUNICIPIO%' OR upper(nombre_de_la_entidad) like '%- MUNICIPIO%')"
+         " AND NOT (upper(nombre_de_la_entidad) like '%LOCAL%' OR upper(nombre_de_la_entidad) like '%SECRETAR%' OR upper(nombre_de_la_entidad) like '%FONDO%')"
          " AND estado_del_proceso NOT IN (" + ", ".join(f"'{e}'" for e in NO_CONTRATO) + ")")
 
 
@@ -63,19 +67,53 @@ def divipola() -> tuple[dict, str]:
     return mapa, "datos/divipola.csv"
 
 
-ALIAS_DPTO = {"BOGOTA": "BOGOTA", "SAN ANDRES PROVIDENCIA Y SANTA CATALINA": "ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA",
-              "SAN ANDRES": "ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA", "NORTE SANTANDER": "NORTE DE SANTANDER",
-              "VALLE": "VALLE DEL CAUCA", "GUAJIRA": "LA GUAJIRA"}
+class Divipola:
+    """Asigna códigos DIVIPOLA a pares (departamento, municipio) de SECOP, con el nombre de la entidad de respaldo."""
 
+    def __init__(self, mapa: dict):
+        self.mapa = mapa
+        self.dptos = sorted({d for d, _ in mapa})
+        self.cache: dict = {}
 
-def codigo(mapa: dict, dpto: str, mpio: str) -> int | None:
-    d, m = norm(dpto), norm(mpio)
-    d = ALIAS_DPTO.get(d, d)
-    if (d, m) in mapa:
-        return mapa[(d, m)]
-    # Bogotá y otros distritos aparecen con nombres largos
-    candidatos = [v for (dd, mm), v in mapa.items() if dd.startswith(d[:6]) and (mm == m or mm.startswith(m) or m.startswith(mm))]
-    return candidatos[0] if len(candidatos) == 1 else None
+    def dpto(self, nombre: str) -> str | None:
+        d = norm(nombre).replace("DISTRITO CAPITAL DE ", "").replace("ARCHIPIELAGO DE ", "")
+        if not d or d == "NO DEFINIDO":
+            return None
+        cands = [x for x in self.dptos if x == d]
+        if not cands:  # primero por prefijo ("VALLE" con "VALLE DEL CAUCA"); solo si no hay, por contenido
+            cands = [x for x in self.dptos if len(x) >= 4 and (x.startswith(d) or d.startswith(x))]
+        if not cands:
+            cands = [x for x in self.dptos if len(x) >= 4 and (d in x or x in d)]
+        return max(cands, key=len) if len(cands) >= 1 and len({self.mapa_codigo_dpto(x) for x in cands}) == 1 else None
+
+    def mapa_codigo_dpto(self, d: str) -> int:
+        return next(v // 1000 for (dd, _), v in self.mapa.items() if dd == d)
+
+    def __call__(self, dpto: str, mpio: str, entidad: str) -> int | None:
+        k = (dpto, mpio, entidad)
+        if k not in self.cache:
+            self.cache[k] = self._buscar(dpto, mpio, entidad)
+        return self.cache[k]
+
+    def _buscar(self, dpto, mpio, entidad):
+        d = self.dpto(dpto)
+        if d is None:
+            return None
+        cod = self.mapa_codigo_dpto(d)
+        muni = {m: v for (dd, m), v in self.mapa.items() if v // 1000 == cod}
+        m = norm(mpio)
+        if m in muni:
+            return muni[m]
+        if m and m != "NO DEFINIDO":
+            c = {v for k, v in muni.items() if k.startswith(m) or m.startswith(k) or f" {k}" in f" {m}" or f" {m}" in f" {k}"}
+            if len(c) == 1:
+                return c.pop()
+        # Respaldo: el municipio dentro del nombre de la entidad (el más largo que aparezca como palabra completa).
+        e = f" {norm(entidad)} "
+        hallados = sorted([(len(k), v) for k, v in muni.items() if f" {k} " in e], reverse=True)
+        if hallados and (len(hallados) == 1 or hallados[0][0] > hallados[1][0]):
+            return hallados[0][1]
+        return None
 
 
 def paginar(params: dict, pagina: int = 50000) -> list[dict]:
@@ -92,26 +130,27 @@ def paginar(params: dict, pagina: int = 50000) -> list[dict]:
 def main():
     t0 = time.time()
     mapa, id_divipola = divipola()
+    codigo = Divipola(mapa)
     print("DIVIPOLA", id_divipola, len(mapa), flush=True)
     filas, prov, sin_codigo = [], [], {}
     for a in ANIOS:
         where = f"{DONDE} AND date_extract_y(fecha_de_firma_del_contrato) = {a}"
-        g = paginar({"$select": "departamento_entidad, municipio_entidad, origen, modalidad_de_contrataci_n, tipo_de_contrato, count(*) as contratos, sum(valor_contrato) as valor",
-                     "$where": where, "$group": "departamento_entidad, municipio_entidad, origen, modalidad_de_contrataci_n, tipo_de_contrato",
-                     "$order": "departamento_entidad, municipio_entidad, origen, modalidad_de_contrataci_n, tipo_de_contrato"})
+        g = paginar({"$select": "departamento_entidad, municipio_entidad, nombre_de_la_entidad, origen, modalidad_de_contrataci_n, tipo_de_contrato, count(*) as contratos, sum(valor_contrato) as valor",
+                     "$where": where, "$group": "departamento_entidad, municipio_entidad, nombre_de_la_entidad, origen, modalidad_de_contrataci_n, tipo_de_contrato",
+                     "$order": "departamento_entidad, municipio_entidad, nombre_de_la_entidad, origen, modalidad_de_contrataci_n, tipo_de_contrato"})
         for f in g:
-            c = codigo(mapa, f.get("departamento_entidad"), f.get("municipio_entidad"))
+            c = codigo(f.get("departamento_entidad"), f.get("municipio_entidad"), f.get("nombre_de_la_entidad"))
             if c is None:
-                k = f"{f.get('departamento_entidad')} | {f.get('municipio_entidad')}"
+                k = f"{f.get('departamento_entidad')} | {f.get('municipio_entidad')} | {f.get('nombre_de_la_entidad')}"
                 sin_codigo[k] = sin_codigo.get(k, 0) + int(f["contratos"])
                 continue
             filas.append({"codmpio": c, "anio": a, "origen": f.get("origen"), "modalidad": f.get("modalidad_de_contrataci_n"),
                           "tipo": f.get("tipo_de_contrato"), "contratos": int(f["contratos"]), "valor": float(f.get("valor") or 0)})
         try:
-            p = paginar({"$select": "departamento_entidad, municipio_entidad, count(distinct documento_proveedor) as proveedores",
-                         "$where": where, "$group": "departamento_entidad, municipio_entidad", "$order": "departamento_entidad, municipio_entidad"})
+            p = paginar({"$select": "departamento_entidad, municipio_entidad, nombre_de_la_entidad, count(distinct documento_proveedor) as proveedores",
+                         "$where": where, "$group": "departamento_entidad, municipio_entidad, nombre_de_la_entidad", "$order": "departamento_entidad, municipio_entidad, nombre_de_la_entidad"})
             for f in p:
-                c = codigo(mapa, f.get("departamento_entidad"), f.get("municipio_entidad"))
+                c = codigo(f.get("departamento_entidad"), f.get("municipio_entidad"), f.get("nombre_de_la_entidad"))
                 if c is not None:
                     prov.append({"codmpio": c, "anio": a, "proveedores": int(f["proveedores"])})
         except Exception as e:  # noqa: BLE001
@@ -124,6 +163,10 @@ def main():
         w = csv.DictWriter(fh, fieldnames=list(filas[0].keys()))
         w.writeheader(); w.writerows(filas)
     if prov:
+        acum = {}
+        for f in prov:
+            acum[(f["codmpio"], f["anio"])] = acum.get((f["codmpio"], f["anio"]), 0) + f["proveedores"]
+        prov = [{"codmpio": k[0], "anio": k[1], "proveedores": v} for k, v in sorted(acum.items())]
         with open(out / "secop_proveedores.csv", "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=list(prov[0].keys()))
             w.writeheader(); w.writerows(prov)
