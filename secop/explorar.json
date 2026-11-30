@@ -1,0 +1,875 @@
+{
+ "secopi_alcald_2016": [
+  {
+   "nombre_de_la_entidad": "VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE CALI",
+   "departamento_entidad": "Valle del Cauca",
+   "municipio_entidad": "Cali",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "12376"
+  },
+  {
+   "nombre_de_la_entidad": "BOLÍVAR - ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS",
+   "departamento_entidad": "Bolívar",
+   "municipio_entidad": "Cartagena",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "6096"
+  },
+  {
+   "nombre_de_la_entidad": "RISARALDA - ALCALDÍA MUNICIPIO DE PEREIRA",
+   "departamento_entidad": "Risaralda",
+   "municipio_entidad": "Pereira",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "4242"
+  },
+  {
+   "nombre_de_la_entidad": "NARIÑO - ALCALDÍA MUNICIPIO DE PASTO",
+   "departamento_entidad": "Nariño",
+   "municipio_entidad": "Pasto",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "3186"
+  },
+  {
+   "nombre_de_la_entidad": "QUINDÍO - ALCALDÍA MUNICIPIO DE ARMENIA",
+   "departamento_entidad": "Quindío",
+   "municipio_entidad": "Armenia",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "2679"
+  },
+  {
+   "nombre_de_la_entidad": "NORTE DE SANTANDER - ALCALDÍA MUNICIPIO DE CÚCUTA",
+   "departamento_entidad": "Norte De Santander",
+   "municipio_entidad": "San José de Cúcuta",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "2610"
+  },
+  {
+   "nombre_de_la_entidad": "ATLÁNTICO - ALCALDÍA DISTRITO ESPECIAL INDUSTRIAL Y PORTUARIO BARRANQUILLA",
+   "departamento_entidad": "Atlántico",
+   "municipio_entidad": "Barranquilla",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "2545"
+  },
+  {
+   "nombre_de_la_entidad": "SANTANDER - ALCALDÍA MUNICIPIO DE BARRANCABERMEJA",
+   "departamento_entidad": "Santander",
+   "municipio_entidad": "Barrancabermeja",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "2407"
+  },
+  {
+   "nombre_de_la_entidad": "TOLIMA - ALCALDÍA MUNICIPIO DE IBAGUÉ",
+   "departamento_entidad": "Tolima",
+   "municipio_entidad": "Ibagué",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "2220"
+  },
+  {
+   "nombre_de_la_entidad": "SANTANDER - ALCALDÍA MUNICIPIO DE FLORIDABLANCA",
+   "departamento_entidad": "Santander",
+   "municipio_entidad": "Floridablanca",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "2192"
+  },
+  {
+   "nombre_de_la_entidad": "SANTANDER - ALCALDÍA MUNICIPIO DE BUCARAMANGA",
+   "departamento_entidad": "Santander",
+   "municipio_entidad": "Bucaramanga",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1679"
+  },
+  {
+   "nombre_de_la_entidad": "META - ALCALDÍA MUNICIPIO DE VILLAVICENCIO",
+   "departamento_entidad": "Meta",
+   "municipio_entidad": "Villavicencio",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1673"
+  },
+  {
+   "nombre_de_la_entidad": "CASANARE - ALCALDÍA MUNICIPIO DE YOPAL",
+   "departamento_entidad": "Casanare",
+   "municipio_entidad": "Yopal",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1520"
+  },
+  {
+   "nombre_de_la_entidad": "SANTANDER - ALCALDÍA MUNICIPIO DE PIEDECUESTA",
+   "departamento_entidad": "Santander",
+   "municipio_entidad": "Piedecuesta",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1405"
+  },
+  {
+   "nombre_de_la_entidad": "VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE BUENAVENTURA",
+   "departamento_entidad": "Valle del Cauca",
+   "municipio_entidad": "Buenaventura",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1373"
+  },
+  {
+   "nombre_de_la_entidad": "HUILA - ALCALDÍA MUNICIPIO DE NEIVA",
+   "departamento_entidad": "Huila",
+   "municipio_entidad": "Neiva",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1349"
+  },
+  {
+   "nombre_de_la_entidad": "CUNDINAMARCA - ALCALDÍA MUNICIPIO DE SOACHA",
+   "departamento_entidad": "Cundinamarca",
+   "municipio_entidad": "Soacha",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1314"
+  },
+  {
+   "nombre_de_la_entidad": "ANTIOQUIA - ALCALDÍA MUNICIPIO DE ENVIGADO",
+   "departamento_entidad": "Antioquia",
+   "municipio_entidad": "Envigado",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1251"
+  },
+  {
+   "nombre_de_la_entidad": "MAGDALENA - ALCALDÍA DISTRITO TURÍSTICO CULTURAL E HISTÓRICO DE SANTA MARTA",
+   "departamento_entidad": "Magdalena",
+   "municipio_entidad": "Santa Marta",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1188"
+  },
+  {
+   "nombre_de_la_entidad": "BOYACÁ - ALCALDÍA MUNICIPIO DE TUNJA",
+   "departamento_entidad": "Boyacá",
+   "municipio_entidad": "Tunja",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1148"
+  },
+  {
+   "nombre_de_la_entidad": "VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE YUMBO",
+   "departamento_entidad": "Valle del Cauca",
+   "municipio_entidad": "Yumbo",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1083"
+  },
+  {
+   "nombre_de_la_entidad": "TOLIMA - ALCALDÍA MUNICIPIO DE MELGAR",
+   "departamento_entidad": "Tolima",
+   "municipio_entidad": "Melgar",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1058"
+  },
+  {
+   "nombre_de_la_entidad": "ANTIOQUIA - ALCALDÍA MUNICIPIO DE BELLO",
+   "departamento_entidad": "Antioquia",
+   "municipio_entidad": "Bello",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1049"
+  },
+  {
+   "nombre_de_la_entidad": "VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE CANDELARIA",
+   "departamento_entidad": "Valle del Cauca",
+   "municipio_entidad": "Candelaria",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1025"
+  },
+  {
+   "nombre_de_la_entidad": "RISARALDA - ALCALDÍA MUNICIPIO DE DOSQUEBRADAS",
+   "departamento_entidad": "Risaralda",
+   "municipio_entidad": "Dosquebradas",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1025"
+  },
+  {
+   "nombre_de_la_entidad": "CUNDINAMARCA - ALCALDÍA MUNICIPIO DE GIRARDOT",
+   "departamento_entidad": "Cundinamarca",
+   "municipio_entidad": "Girardot",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1021"
+  },
+  {
+   "nombre_de_la_entidad": "CUNDINAMARCA - ALCALDÍA MUNICIPIO DE MOSQUERA",
+   "departamento_entidad": "Cundinamarca",
+   "municipio_entidad": "Mosquera",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "990"
+  },
+  {
+   "nombre_de_la_entidad": "CESAR - ALCALDÍA MUNICIPIO DE VALLEDUPAR",
+   "departamento_entidad": "Cesar",
+   "municipio_entidad": "Valledupar",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "966"
+  },
+  {
+   "nombre_de_la_entidad": "CAUCA - ALCALDÍA MUNICIPIO DE POPAYÁN",
+   "departamento_entidad": "Cauca",
+   "municipio_entidad": "Popayán",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "958"
+  },
+  {
+   "nombre_de_la_entidad": "VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE TULÚA",
+   "departamento_entidad": "Valle del Cauca",
+   "municipio_entidad": "Tuluá",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "928"
+  },
+  {
+   "nombre_de_la_entidad": "NARIÑO - ALCALDÍA MUNICIPIO DE BARBACOAS",
+   "departamento_entidad": "Nariño",
+   "municipio_entidad": "Barbacoas",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "925"
+  },
+  {
+   "nombre_de_la_entidad": "QUINDÍO - ALCALDÍA MUNICIPIO DE CALARCÁ",
+   "departamento_entidad": "Quindío",
+   "municipio_entidad": "Calarca",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "919"
+  },
+  {
+   "nombre_de_la_entidad": "QUINDÍO - ALCALDÍA MUNICIPIO DE LA TEBAIDA",
+   "departamento_entidad": "Quindío",
+   "municipio_entidad": "La Tebaida",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "887"
+  },
+  {
+   "nombre_de_la_entidad": "BOGOTÁ D.C. - SECRETARÍA GENERAL ALCALDÍA MAYOR",
+   "departamento_entidad": "Bogotá D.C.",
+   "municipio_entidad": "Bogotá D.C.",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "886"
+  },
+  {
+   "nombre_de_la_entidad": "SUCRE - ALCALDÍA MUNICIPIO DE SINCELEJO",
+   "departamento_entidad": "Sucre",
+   "municipio_entidad": "Sincelejo",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "874"
+  },
+  {
+   "nombre_de_la_entidad": "NARIÑO - ALCALDÍA MUNICIPIO DE IPIALES",
+   "departamento_entidad": "Nariño",
+   "municipio_entidad": "Ipiales",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "862"
+  },
+  {
+   "nombre_de_la_entidad": "SAN ANDRÉS PROVIDENCIA Y SANTA CATALINA - ALCALDÍA MUNICIPIO DE PROVIDENCIA Y SANTA CATALINA",
+   "departamento_entidad": "San Andrés Providencia y Santa Catalina",
+   "municipio_entidad": "Providencia",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "862"
+  },
+  {
+   "nombre_de_la_entidad": "VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE BUGA",
+   "departamento_entidad": "Valle del Cauca",
+   "municipio_entidad": "Guadalajara de Buga",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "839"
+  },
+  {
+   "nombre_de_la_entidad": "ARAUCA - ALCALDÍA MUNICIPIO DE ARAUCA",
+   "departamento_entidad": "Arauca",
+   "municipio_entidad": "Arauca",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "832"
+  },
+  {
+   "nombre_de_la_entidad": "BOYACÁ - ALCALDÍA MUNICIPIO DE SOGAMOSO",
+   "departamento_entidad": "Boyacá",
+   "municipio_entidad": "Sogamoso",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "784"
+  },
+  {
+   "nombre_de_la_entidad": "ANTIOQUIA - ALCALDÍA MUNICIPIO DE LA ESTRELLA",
+   "departamento_entidad": "Antioquia",
+   "municipio_entidad": "La Estrella",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "779"
+  },
+  {
+   "nombre_de_la_entidad": "ANTIOQUIA - ALCALDÍA MUNICIPIO DE SABANETA",
+   "departamento_entidad": "Antioquia",
+   "municipio_entidad": "Sabaneta",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "771"
+  },
+  {
+   "nombre_de_la_entidad": "VALLE DEL CAUCA - ALCALDÍA MUNICIPIO DE PALMIRA",
+   "departamento_entidad": "Valle del Cauca",
+   "municipio_entidad": "Palmira",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "739"
+  },
+  {
+   "nombre_de_la_entidad": "CUNDINAMARCA - ALCALDÍA MUNICIPIO DE COTA",
+   "departamento_entidad": "Cundinamarca",
+   "municipio_entidad": "Cota",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "736"
+  },
+  {
+   "nombre_de_la_entidad": "SANTANDER - ALCALDÍA MUNICIPIO DE GIRÓN",
+   "departamento_entidad": "Santander",
+   "municipio_entidad": "Girón",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "736"
+  },
+  {
+   "nombre_de_la_entidad": "ANTIOQUIA - ALCALDÍA MUNICIPIO DE CAUCASIA",
+   "departamento_entidad": "Antioquia",
+   "municipio_entidad": "Caucasia",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "724"
+  },
+  {
+   "nombre_de_la_entidad": "NORTE DE SANTANDER - ALCALDÍA MUNICIPIO DE OCAÑA",
+   "departamento_entidad": "Norte De Santander",
+   "municipio_entidad": "Ocaña",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "720"
+  },
+  {
+   "nombre_de_la_entidad": "NARIÑO - ALCALDÍA MUNICIPIO DE BUESACO",
+   "departamento_entidad": "Nariño",
+   "municipio_entidad": "Buesaco",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "714"
+  },
+  {
+   "nombre_de_la_entidad": "CUNDINAMARCA - ALCALDÍA MUNICIPIO DE FUSAGASUGÁ",
+   "departamento_entidad": "Cundinamarca",
+   "municipio_entidad": "Fusagasugá",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "685"
+  },
+  {
+   "nombre_de_la_entidad": "CALDAS - ALCALDÍA MUNICIPIO DE MANIZALES",
+   "departamento_entidad": "Caldas",
+   "municipio_entidad": "Manizales",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "680"
+  },
+  {
+   "nombre_de_la_entidad": "CASANARE - ALCALDÍA MUNICIPIO DE AGUAZUL",
+   "departamento_entidad": "Casanare",
+   "municipio_entidad": "Aguazul",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "667"
+  },
+  {
+   "nombre_de_la_entidad": "PUTUMAYO - ALCALDÍA MUNICIPIO DE ORITO",
+   "departamento_entidad": "Putumayo",
+   "municipio_entidad": "Orito",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "659"
+  },
+  {
+   "nombre_de_la_entidad": "ATLÁNTICO - ALCALDÍA MUNICIPIO DE SOLEDAD",
+   "departamento_entidad": "Atlántico",
+   "municipio_entidad": "Soledad",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "645"
+  },
+  {
+   "nombre_de_la_entidad": "NARIÑO - ALCALDÍA MUNICIPIO DE SAMANIEGO",
+   "departamento_entidad": "Nariño",
+   "municipio_entidad": "Samaniego",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "641"
+  },
+  {
+   "nombre_de_la_entidad": "GUAVIARE - ALCALDÍA MUNICIPIO DE SAN JOSÉ DEL GUAVIARE",
+   "departamento_entidad": "Guaviare",
+   "municipio_entidad": "San José del Guaviare",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "633"
+  },
+  {
+   "nombre_de_la_entidad": "ANTIOQUIA - ALCALDÍA MUNICIPIO DE AMALFI",
+   "departamento_entidad": "Antioquia",
+   "municipio_entidad": "Amalfi",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "630"
+  },
+  {
+   "nombre_de_la_entidad": "CALDAS - ALCALDÍA MUNICIPIO DE VILLAMARÍA",
+   "departamento_entidad": "Caldas",
+   "municipio_entidad": "Villamaría",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "628"
+  },
+  {
+   "nombre_de_la_entidad": "CUNDINAMARCA - ALCALDÍA MUNICIPIO DE FACATATIVÁ",
+   "departamento_entidad": "Cundinamarca",
+   "municipio_entidad": "Facatativá",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "614"
+  },
+  {
+   "nombre_de_la_entidad": "NARIÑO - ALCALDÍA MUNICIPIO DE MAGUI PAYÁN",
+   "departamento_entidad": "Nariño",
+   "municipio_entidad": "Magüi",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "613"
+  },
+  {
+   "nombre_de_la_entidad": "CUNDINAMARCA - ALCALDÍA MUNICIPIO DE CHÍA",
+   "departamento_entidad": "Cundinamarca",
+   "municipio_entidad": "Chía",
+   "nivel_entidad": "TERRITORIAL",
+   "n": "599"
+  }
+ ],
+ "secopi_nivel_2016": [
+  {
+   "nivel_entidad": "NACIONAL",
+   "n": "279119"
+  },
+  {
+   "nivel_entidad": "NO DEFINIDO",
+   "n": "2853"
+  },
+  {
+   "nivel_entidad": "TERRITORIAL",
+   "n": "1096753"
+  }
+ ],
+ "secopi_muni_2016": [
+  {
+   "municipio_entidad": "Bogotá D.C.",
+   "n": "360791"
+  },
+  {
+   "municipio_entidad": "Medellín",
+   "n": "298540"
+  },
+  {
+   "municipio_entidad": "Cali",
+   "n": "34589"
+  },
+  {
+   "municipio_entidad": "San José de Cúcuta",
+   "n": "20228"
+  },
+  {
+   "municipio_entidad": "Bucaramanga",
+   "n": "17172"
+  },
+  {
+   "municipio_entidad": "Villavicencio",
+   "n": "15185"
+  },
+  {
+   "municipio_entidad": "Manizales",
+   "n": "15013"
+  },
+  {
+   "municipio_entidad": "Pasto",
+   "n": "14338"
+  },
+  {
+   "municipio_entidad": "Yopal",
+   "n": "12744"
+  },
+  {
+   "municipio_entidad": "Cartagena",
+   "n": "12491"
+  },
+  {
+   "municipio_entidad": "Pereira",
+   "n": "11633"
+  },
+  {
+   "municipio_entidad": "Mitú",
+   "n": "11393"
+  },
+  {
+   "municipio_entidad": "Tunja",
+   "n": "10490"
+  },
+  {
+   "municipio_entidad": "Arauca",
+   "n": "10460"
+  },
+  {
+   "municipio_entidad": "Ibagué",
+   "n": "10087"
+  },
+  {
+   "municipio_entidad": "Barranquilla",
+   "n": "8499"
+  },
+  {
+   "municipio_entidad": "Armenia",
+   "n": "8474"
+  },
+  {
+   "municipio_entidad": "Neiva",
+   "n": "7600"
+  },
+  {
+   "municipio_entidad": "Montería",
+   "n": "7474"
+  },
+  {
+   "municipio_entidad": "Bello",
+   "n": "7426"
+  },
+  {
+   "municipio_entidad": "Santa Marta",
+   "n": "5613"
+  },
+  {
+   "municipio_entidad": "Barrancabermeja",
+   "n": "5425"
+  },
+  {
+   "municipio_entidad": "Popayán",
+   "n": "5038"
+  },
+  {
+   "municipio_entidad": "Sincelejo",
+   "n": "4616"
+  },
+  {
+   "municipio_entidad": "Itagüí",
+   "n": "4578"
+  },
+  {
+   "municipio_entidad": "Soacha",
+   "n": "4170"
+  },
+  {
+   "municipio_entidad": "Soledad",
+   "n": "3991"
+  },
+  {
+   "municipio_entidad": "Florencia",
+   "n": "3718"
+  },
+  {
+   "municipio_entidad": "Valledupar",
+   "n": "3673"
+  },
+  {
+   "municipio_entidad": "Pitalito",
+   "n": "3600"
+  }
+ ],
+ "secopi_estados_2016": [
+  {
+   "estado_del_proceso": "Celebrado",
+   "n": "957957"
+  },
+  {
+   "estado_del_proceso": "Liquidado",
+   "n": "373637"
+  },
+  {
+   "estado_del_proceso": "Terminado sin Liquidar",
+   "n": "47113"
+  },
+  {
+   "estado_del_proceso": "Convocado",
+   "n": "17"
+  },
+  {
+   "estado_del_proceso": "Adjudicado",
+   "n": "1"
+  }
+ ],
+ "secopii_nodefinido_2024": [
+  {
+   "nombre_de_la_entidad": "ALCALDIA DISTRITAL BARRANCABERMEJA",
+   "departamento_entidad": "Santander",
+   "n": "8444"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA LOCAL DE KENNEDY",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "n": "2170"
+  },
+  {
+   "nombre_de_la_entidad": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "n": "1916"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "n": "1639"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "n": "1600"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPAL SARDINATA",
+   "departamento_entidad": "Norte de Santander",
+   "n": "1005"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPAL DE LA UNION",
+   "departamento_entidad": "Antioquia",
+   "n": "548"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPAL DE LA VICTORIA VALLE",
+   "departamento_entidad": "Valle del Cauca",
+   "n": "469"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA DE SIMITI BOLIVAR",
+   "departamento_entidad": "Bolívar",
+   "n": "436"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA DE GUATEQUE",
+   "departamento_entidad": "Boyacá",
+   "n": "385"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA DE CIUDAD BOLIVAR",
+   "departamento_entidad": "Antioquia",
+   "n": "380"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDÍA MUNICIPAL DE COCORNÁ",
+   "departamento_entidad": "Antioquia",
+   "n": "364"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPIO CARMEN DE CARUPA",
+   "departamento_entidad": "Cundinamarca",
+   "n": "309"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPIO DE FRESNO",
+   "departamento_entidad": "Tolima",
+   "n": "266"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDÍA DEL MUNICIPIO DE SANTUARIO RISARALDA",
+   "departamento_entidad": "Risaralda",
+   "n": "260"
+  },
+  {
+   "nombre_de_la_entidad": "Alcaldía Municipal de San Juan del Cesar",
+   "departamento_entidad": "La Guajira",
+   "n": "198"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPIO DE LA CAPILLA",
+   "departamento_entidad": "Boyacá",
+   "n": "184"
+  },
+  {
+   "nombre_de_la_entidad": "Alcaldia Municipal de San Juan del Cesar",
+   "departamento_entidad": "La Guajira",
+   "n": "167"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPIO DE ARCABUCO",
+   "departamento_entidad": "Boyacá",
+   "n": "167"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA DE VERGARA CUNDINAMARCA",
+   "departamento_entidad": "Cundinamarca",
+   "n": "149"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA DE BUSBANZA - BOYACA",
+   "departamento_entidad": "Boyacá",
+   "n": "147"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA DE MALAMBO",
+   "departamento_entidad": "Atlántico",
+   "n": "8"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPAL DE VILLA RICA+",
+   "departamento_entidad": "Cauca",
+   "n": "8"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDÍA MUNICIPIO DE SAN ROQUE",
+   "departamento_entidad": "Antioquia",
+   "n": "7"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA DE MOCOA",
+   "departamento_entidad": "No Definido",
+   "n": "6"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPAL DE MORALES BOLIVAR",
+   "departamento_entidad": "Bolívar",
+   "n": "4"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPIO DE MORROA-SUCRE",
+   "departamento_entidad": "Sucre",
+   "n": "3"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDÍA MUNICIPAL DE JERUSALEN",
+   "departamento_entidad": "Cundinamarca",
+   "n": "3"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA DE MITU",
+   "departamento_entidad": "Vaupés",
+   "n": "2"
+  },
+  {
+   "nombre_de_la_entidad": "ALCALDIA MUNICIPIO DE BOSCONIA",
+   "departamento_entidad": "Cesar",
+   "n": "2"
+  }
+ ],
+ "secopi_por_anio": [
+  {
+   "anio": "2000",
+   "n": "7"
+  },
+  {
+   "anio": "2001",
+   "n": "4"
+  },
+  {
+   "anio": "2002",
+   "n": "12"
+  },
+  {
+   "anio": "2003",
+   "n": "9"
+  },
+  {
+   "anio": "2004",
+   "n": "85"
+  },
+  {
+   "anio": "2005",
+   "n": "652"
+  },
+  {
+   "anio": "2006",
+   "n": "860"
+  },
+  {
+   "anio": "2007",
+   "n": "11812"
+  },
+  {
+   "anio": "2008",
+   "n": "40326"
+  },
+  {
+   "anio": "2009",
+   "n": "30890"
+  },
+  {
+   "anio": "2010",
+   "n": "32736"
+  },
+  {
+   "anio": "2011",
+   "n": "76947"
+  },
+  {
+   "anio": "2012",
+   "n": "177798"
+  },
+  {
+   "anio": "2013",
+   "n": "234211"
+  },
+  {
+   "anio": "2014",
+   "n": "259400"
+  },
+  {
+   "anio": "2015",
+   "n": "262742"
+  },
+  {
+   "anio": "2016",
+   "n": "298248"
+  },
+  {
+   "anio": "2017",
+   "n": "338973"
+  },
+  {
+   "anio": "2018",
+   "n": "337872"
+  },
+  {
+   "anio": "2019",
+   "n": "348558"
+  },
+  {
+   "anio": "2020",
+   "n": "305916"
+  },
+  {
+   "anio": "2021",
+   "n": "278789"
+  },
+  {
+   "anio": "2022",
+   "n": "242595"
+  },
+  {
+   "anio": "2023",
+   "n": "240452"
+  },
+  {
+   "anio": "2024",
+   "n": "182301"
+  },
+  {
+   "anio": "2025",
+   "n": "127042"
+  },
+  {
+   "anio": "2026",
+   "n": "106300"
+  },
+  {
+   "anio": "2079",
+   "n": "1"
+  },
+  {
+   "anio": "2086",
+   "n": "6"
+  },
+  {
+   "anio": "2088",
+   "n": "1"
+  },
+  {
+   "anio": "2095",
+   "n": "2"
+  },
+  {
+   "anio": "2096",
+   "n": "1"
+  },
+  {
+   "anio": "2097",
+   "n": "4"
+  },
+  {
+   "anio": "2099",
+   "n": "7"
+  },
+  {
+   "n": "665504"
+  }
+ ]
+}
