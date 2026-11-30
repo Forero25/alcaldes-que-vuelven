@@ -1,0 +1,15 @@
+# Datos
+
+## Resultados electorales: Centro de Datos CEDE (Universidad de los Andes)
+
+| | |
+| --- | --- |
+| Fuente | Resultados electorales de Colombia, v1.1.1. Torres, Barinas-Forero, Forero-Mesa, Sánchez y Tibavisco, Documentos CEDE 2026-16 |
+| Acceso | Por solicitud a datoscede@uniandes.edu.co |
+| Uso | El CEDE autorizó por correo (19-nov-2026) publicar el código y los resultados agregados, incluidas tablas derivadas como los márgenes de victoria por municipio y elección, citando las fuentes |
+
+**Las bases crudas no están en este repositorio y no se redistribuyen.** `electoral/derivar.py` las lee desde una carpeta local (`CEDE_DIR`) y escribe `datos/duelos.csv`: una fila por municipio y elección, con el margen, si ganó el exalcalde y características de la elección. No incluye nombres de candidatos ni partidos. Para replicar desde cero, pida las bases al CEDE y corra `CEDE_DIR=/ruta python electoral/derivar.py`.
+
+## Contratación: SECOP I y SECOP II (datos.gov.co)
+
+Conjuntos abiertos de Colombia Compra Eficiente en datos.gov.co. Se agregan en el servidor (consultas SoQL con `group by`) por municipio, año, modalidad y tipo de contrato, solo para las alcaldías (administración central del municipio). No se guardan filas de contratos ni datos de contratistas.

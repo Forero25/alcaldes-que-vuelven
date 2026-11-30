@@ -1,0 +1,6 @@
+[project]
+name = "alcaldes-que-vuelven"
+version = "0.1.0"
+description = "¿Contratan distinto los alcaldes que vuelven al cargo? Regresión discontinua con elecciones de alcaldía reñidas (CEDE) y SECOP I y II."
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.2", "numpy>=1.26", "rdrobust>=2.1", "rddensity>=3.0", "pytest>=8"]

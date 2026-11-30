@@ -1,0 +1,27 @@
+{
+  "fuente": "Centro de Datos CEDE, Universidad de los Andes: Resultados electorales de Colombia, v1.1.1 (Torres, Barinas-Forero, Forero-Mesa, Sánchez y Tibavisco, Documentos CEDE 2026-16). Tabla derivada publicada con autorización del CEDE (19-nov-2026).",
+  "elecciones": {
+    "2015": {
+      "municipios": 1100,
+      "validas": 1095,
+      "excluidas_sin_elegido_claro": 5,
+      "duelos": 310,
+      "duelos_menos_5pp": 82
+    },
+    "2019": {
+      "municipios": 1100,
+      "validas": 1096,
+      "excluidas_sin_elegido_claro": 4,
+      "duelos": 370,
+      "duelos_menos_5pp": 90
+    },
+    "2023": {
+      "municipios": 1101,
+      "validas": 1097,
+      "excluidas_sin_elegido_claro": 4,
+      "duelos": 351,
+      "duelos_menos_5pp": 106
+    }
+  },
+  "regla_de_nombres": "mismo primer apellido, nombres compatibles en orden (iguales o inicial) y al menos dos piezas de evidencia; ver mismo_nombre()"
+}

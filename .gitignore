@@ -1,0 +1,8 @@
+# Las bases crudas del CEDE nunca se versionan.
+cede/
+*.dta
+*_alcaldia.csv
+*.pdf
+__pycache__/
+.venv/
+datos/secop_crudo/
