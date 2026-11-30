@@ -55,22 +55,12 @@ def norm(s: str) -> str:
 
 
 def divipola() -> tuple[dict, str]:
-    """(departamento, municipio) normalizados -> código DIVIPOLA, desde el conjunto del DANE en datos.gov.co."""
-    cat = get("/api/catalog/v1", {"q": "DIVIPOLA municipios", "limit": 20, "only": "datasets"})
-    for r in cat["results"]:
-        rid = r["resource"]["id"]
-        cols = [c.lower() for c in r["resource"].get("columns_field_name", [])]
-        cod = next((c for c in cols if "cod" in c and "mpio" in c), None)
-        nom = next((c for c in cols if "nom" in c and "mpio" in c), None)
-        dep = next((c for c in cols if "dpto" in c and "nom" in c), None)
-        if cod and nom and dep:
-            filas = get(f"/resource/{rid}.json", {"$select": f"{dep}, {nom}, {cod}", "$limit": 5000})
-            mapa = {}
-            for f in filas:
-                mapa[(norm(f[dep]), norm(f[nom]))] = int(str(f[cod]).replace(".", "")[-5:])
-            if len(mapa) > 1000:
-                return mapa, rid
-    raise RuntimeError("No se encontró DIVIPOLA en datos.gov.co")
+    """(departamento, municipio) normalizados -> código DIVIPOLA del DANE (datos/divipola.csv)."""
+    mapa = {}
+    with open("datos/divipola.csv", encoding="utf-8") as fh:
+        for f in csv.DictReader(fh):
+            mapa[(norm(f["departamento"]), norm(f["municipio"]))] = int(f["codmpio"])
+    return mapa, "datos/divipola.csv"
 
 
 ALIAS_DPTO = {"BOGOTA": "BOGOTA", "SAN ANDRES PROVIDENCIA Y SANTA CATALINA": "ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA",

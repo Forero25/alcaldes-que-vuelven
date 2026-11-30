@@ -13,3 +13,7 @@
 ## Contratación: SECOP I y SECOP II (datos.gov.co)
 
 Conjuntos abiertos de Colombia Compra Eficiente en datos.gov.co. Se agregan en el servidor (consultas SoQL con `group by`) por municipio, año, modalidad y tipo de contrato, solo para las alcaldías (administración central del municipio). No se guardan filas de contratos ni datos de contratistas.
+
+## Códigos de municipio (DIVIPOLA)
+
+`datos/divipola.csv` asocia el nombre de cada departamento y municipio con su código DIVIPOLA del DANE, que es información pública. Se usa para asignar cada contrato de SECOP a su municipio por nombre; `datos/secop_control.json` reporta cuántos contratos no se pudieron asignar.
