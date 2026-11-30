@@ -1,0 +1,170 @@
+{
+ "fuente": "SECOP Integrado (rpmr-utcd), datos.gov.co, CC BY-SA 4.0",
+ "divipola": "datos/divipola.csv",
+ "contratos_con_codigo": 1421366,
+ "contratos_sin_codigo": 349392,
+ "pct_sin_codigo": 0.19731,
+ "principales_sin_codigo": [
+  [
+   "Distrito Capital de Bogotá | Bogotá",
+   88203
+  ],
+  [
+   "Santander | No Definido",
+   39866
+  ],
+  [
+   "Valle del Cauca | No Definido",
+   24791
+  ],
+  [
+   "Antioquia | No Definido",
+   23216
+  ],
+  [
+   "Distrito Capital de Bogotá | No Definido",
+   22772
+  ],
+  [
+   "Valle del Cauca | Palmira",
+   21007
+  ],
+  [
+   "Valle del Cauca | Candelaria",
+   13926
+  ],
+  [
+   "Valle del Cauca | Guadalajara De Buga",
+   13694
+  ],
+  [
+   "Valle del Cauca | Jamundí",
+   11150
+  ],
+  [
+   "Boyacá | No Definido",
+   10285
+  ],
+  [
+   "Valle del Cauca | El Cerrito",
+   4708
+  ],
+  [
+   "Cauca | No Definido",
+   4165
+  ],
+  [
+   "No Definido | No Definido",
+   4112
+  ],
+  [
+   "Valle del Cauca | Buenaventura",
+   4081
+  ],
+  [
+   "Valle del Cauca | Dagua",
+   3978
+  ],
+  [
+   "Cundinamarca | Villa De San Diego De Ubate",
+   3720
+  ],
+  [
+   "Antioquia | El Carmen De Viboral",
+   3694
+  ],
+  [
+   "Valle del Cauca | Cartago",
+   3422
+  ],
+  [
+   "Caldas | No Definido",
+   3409
+  ],
+  [
+   "Cundinamarca | No Definido",
+   3298
+  ],
+  [
+   "Antioquia | El Santuario",
+   3148
+  ],
+  [
+   "Valle del Cauca | Sevilla",
+   2963
+  ],
+  [
+   "Valle del Cauca | Guacarí",
+   2702
+  ],
+  [
+   "Boyacá | Villa De Leyva",
+   2663
+  ],
+  [
+   "Valle del Cauca | La Unión",
+   2591
+  ],
+  [
+   "Valle del Cauca | Caicedonia",
+   2280
+  ],
+  [
+   "Valle del Cauca | Andalucía",
+   2087
+  ],
+  [
+   "Valle del Cauca | Florida",
+   2083
+  ],
+  [
+   "Valle del Cauca | Pradera",
+   1744
+  ],
+  [
+   "Valle del Cauca | La Cumbre",
+   1540
+  ],
+  [
+   "Tolima | No Definido",
+   1530
+  ],
+  [
+   "Valle del Cauca | Bugalagrande",
+   1520
+  ],
+  [
+   "Valle del Cauca | Yotoco",
+   1449
+  ],
+  [
+   "Valle del Cauca | Ginebra",
+   1372
+  ],
+  [
+   "Valle del Cauca | Calima",
+   1259
+  ],
+  [
+   "La Guajira | No Definido",
+   1008
+  ],
+  [
+   "Valle del Cauca | Toro",
+   969
+  ],
+  [
+   "Valle del Cauca | Obando",
+   911
+  ],
+  [
+   "Risaralda | No Definido",
+   820
+  ],
+  [
+   "Atlántico | No Definido",
+   757
+  ]
+ ],
+ "segundos": 543
+}
