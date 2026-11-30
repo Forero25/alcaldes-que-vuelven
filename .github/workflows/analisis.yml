@@ -1,0 +1,27 @@
+name: Regresión discontinua
+on:
+  workflow_dispatch:
+  push:
+    paths: ["datos/**", "analisis/**"]
+permissions:
+  contents: write
+jobs:
+  estimar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pandas numpy rdrobust rddensity pytest
+      - run: python -m pytest -q tests
+      - name: Estimar
+        env: { PYTHONUNBUFFERED: "1", OMP_NUM_THREADS: "1", OPENBLAS_NUM_THREADS: "1" }
+        run: |
+          if [ -f datos/secop_alcaldias.csv ]; then python analisis/correr.py; else echo "Faltan los agregados de SECOP"; fi
+      - name: Publicar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add publicado/ 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Resultados de la regresión discontinua" && git pull --rebase && git push)
