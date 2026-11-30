@@ -1,0 +1,5762 @@
+{
+ "catalogo": [
+  {
+   "id": "rpmr-utcd",
+   "nombre": "SECOP Integrado",
+   "filas_actualizadas": "2026-11-30T01:01:06.000Z"
+  },
+  {
+   "id": "jbjy-vk9h",
+   "nombre": "SECOP II - Contratos Electrónicos",
+   "filas_actualizadas": "2026-11-30T14:58:06.000Z"
+  },
+  {
+   "id": "qmzu-gj57",
+   "nombre": "SECOP II - Proveedores Registrados",
+   "filas_actualizadas": "2026-11-30T06:24:57.000Z"
+  },
+  {
+   "id": "s484-c9k3",
+   "nombre": "SECOP - Convenios Interadministrativos",
+   "filas_actualizadas": "2026-11-30T06:35:59.000Z"
+  },
+  {
+   "id": "p6dx-8zbt",
+   "nombre": "SECOP II - Procesos de Contratación",
+   "filas_actualizadas": "2026-11-30T06:57:03.000Z"
+  },
+  {
+   "id": "cb9c-h8sn",
+   "nombre": "SECOP II - Adiciones",
+   "filas_actualizadas": "2026-11-28T06:18:06.000Z"
+  },
+  {
+   "id": "tauh-5jvn",
+   "nombre": "SECOP I - Proponentes",
+   "filas_actualizadas": "2026-11-29T05:35:18.000Z"
+  },
+  {
+   "id": "4n4q-k399",
+   "nombre": "Multas y Sanciones SECOP I",
+   "filas_actualizadas": "2026-11-25T05:30:26.000Z"
+  },
+  {
+   "id": "f789-7hwg",
+   "nombre": "SECOP I - Procesos de Compra Pública",
+   "filas_actualizadas": "2026-11-30T18:35:33.000Z"
+  },
+  {
+   "id": "ibyt-yi2f",
+   "nombre": "SECOP II - Facturas",
+   "filas_actualizadas": "2026-11-30T15:09:58.000Z"
+  },
+  {
+   "id": "gjp9-cutm",
+   "nombre": "SECOP II - Garantias",
+   "filas_actualizadas": "2026-10-27T09:17:17.000Z"
+  },
+  {
+   "id": "cwhv-7fnp",
+   "nombre": "SECOP II - Rubros Presupuestales",
+   "filas_actualizadas": "2026-11-27T05:58:58.000Z"
+  },
+  {
+   "id": "7fix-nd37",
+   "nombre": "SECOP I - Adiciones",
+   "filas_actualizadas": "2026-11-30T05:42:23.000Z"
+  },
+  {
+   "id": "mfmm-jqmq",
+   "nombre": "SECOP II - Ejecución Contratos",
+   "filas_actualizadas": "2026-11-30T06:09:47.000Z"
+  },
+  {
+   "id": "hgi6-6wh3",
+   "nombre": "Proponentes por Proceso SECOP II",
+   "filas_actualizadas": "2026-11-30T05:56:26.000Z"
+  },
+  {
+   "id": "wwhe-4sq8",
+   "nombre": "SECOP II - Ubicaciones Adicionales",
+   "filas_actualizadas": "2026-11-30T07:51:28.000Z"
+  },
+  {
+   "id": "prdx-nxyp",
+   "nombre": "SECOP I - PAA Encabezado",
+   "filas_actualizadas": "2026-11-30T05:32:46.000Z"
+  },
+  {
+   "id": "u8cx-r425",
+   "nombre": "SECOP II - Modificaciones a contratos",
+   "filas_actualizadas": "2026-11-28T08:25:59.000Z"
+  },
+  {
+   "id": "gra4-pcp2",
+   "nombre": "SECOP II - Ubicaciones ejecucion contratos",
+   "filas_actualizadas": "2026-11-30T10:40:32.000Z"
+  },
+  {
+   "id": "azeg-sgqg",
+   "nombre": "SECOP I - PAA Detalle",
+   "filas_actualizadas": "2026-11-30T09:56:38.000Z"
+  },
+  {
+   "id": "b6m4-qgqv",
+   "nombre": "SECOP II - PAA - Encabezado",
+   "filas_actualizadas": "2026-11-30T05:34:06.000Z"
+  },
+  {
+   "id": "36vw-pbq2",
+   "nombre": "SECOP I - Modificaciones a Procesos",
+   "filas_actualizadas": "2026-11-28T05:30:25.000Z"
+  },
+  {
+   "id": "u99c-7mfm",
+   "nombre": "SECOP II - Suspensiones de Contratos",
+   "filas_actualizadas": "2026-11-30T06:06:59.000Z"
+  },
+  {
+   "id": "ceth-n4bn",
+   "nombre": "Grupos de Proveedores - SECOP II",
+   "filas_actualizadas": "2026-11-30T05:43:06.000Z"
+  },
+  {
+   "id": "ityv-bxct",
+   "nombre": "SECOP - Convenios Interadministrativos Historico",
+   "filas_actualizadas": "2026-11-30T05:43:55.000Z"
+  },
+  {
+   "id": "skc9-met7",
+   "nombre": "SECOP II - Compromisos Presupuestales",
+   "filas_actualizadas": "2026-11-27T05:54:25.000Z"
+  },
+  {
+   "id": "dmgg-8hin",
+   "nombre": "SECOP II - Archivos Descarga Historico 2026",
+   "filas_actualizadas": "2026-11-28T13:07:47.000Z"
+  },
+  {
+   "id": "e2u2-swiw",
+   "nombre": "SECOP II - Modificaciones a Procesos",
+   "filas_actualizadas": "2021-02-15T20:58:27.000Z"
+  },
+  {
+   "id": "u5b4-ae3s",
+   "nombre": "SECOP I - Modificaciones a Adjudicaciones",
+   "filas_actualizadas": "2026-11-29T05:33:41.000Z"
+  },
+  {
+   "id": "4ex9-j3n8",
+   "nombre": "SECOP II - Contacto Entidades y Proveedores",
+   "filas_actualizadas": "2026-11-30T05:59:15.000Z"
+  },
+  {
+   "id": "a86w-fh92",
+   "nombre": "SECOP II - Solicitudes CDPs",
+   "filas_actualizadas": "2026-11-29T06:27:31.000Z"
+  },
+  {
+   "id": "ps88-5e3v",
+   "nombre": "SECOP I - Archivos Descarga 2023-2027",
+   "filas_actualizadas": "2026-11-30T11:22:20.000Z"
+  },
+  {
+   "id": "8kpz-m6cc",
+   "nombre": "SECOP I - Archivos Descarga 2020-2022",
+   "filas_actualizadas": "2026-11-30T09:53:36.000Z"
+  },
+  {
+   "id": "d9na-abhe",
+   "nombre": "SECOP II - BPIN por Proceso",
+   "filas_actualizadas": "2026-11-30T05:36:57.000Z"
+  },
+  {
+   "id": "qddk-cgux",
+   "nombre": "SECOP I - Procesos de Compra Pública Historico",
+   "filas_actualizadas": "2026-11-29T23:58:25.000Z"
+  },
+  {
+   "id": "3skv-9na7",
+   "nombre": "SECOP II - Archivos Descarga Historico 2023",
+   "filas_actualizadas": "2026-11-30T16:21:34.000Z"
+  },
+  {
+   "id": "uymx-8p3j",
+   "nombre": "SECOP II - Plan de pagos",
+   "filas_actualizadas": "2026-11-30T20:59:05.000Z"
+  },
+  {
+   "id": "3xwx-53wt",
+   "nombre": "SECOP I - Origen de los Recursos",
+   "filas_actualizadas": "2026-11-30T05:34:30.000Z"
+  },
+  {
+   "id": "kgcd-kt7i",
+   "nombre": "SECOP II - Archivos Descarga Historico 2022",
+   "filas_actualizadas": "2026-11-30T18:27:59.000Z"
+  },
+  {
+   "id": "nbae-kzan",
+   "nombre": "SECOP II - Archivos Descarga Historico 2024",
+   "filas_actualizadas": "2026-11-30T13:06:00.000Z"
+  },
+  {
+   "id": "y524-had9",
+   "nombre": "PROCESOS SECOP I -II - CORPOGUAVIO",
+   "filas_actualizadas": "2022-02-28T19:59:10.000Z"
+  },
+  {
+   "id": "wxwj-8kr7",
+   "nombre": "CONTRATOS PUBLICADOS EN EL SECOP I - VIGENCIA 2020",
+   "filas_actualizadas": "2020-05-26T17:48:10.000Z"
+  },
+  {
+   "id": "f8va-cf4m",
+   "nombre": "SECOP II - Archivos Descarga Historico Hasta 2021",
+   "filas_actualizadas": "2026-11-28T06:48:55.000Z"
+  },
+  {
+   "id": "7c3m-nsd5",
+   "nombre": "Contratación vigencia 2020 Tausa",
+   "filas_actualizadas": "2021-07-26T14:22:25.000Z"
+  },
+  {
+   "id": "h4m3-b4e2",
+   "nombre": "SECOP II - Archivos Descarga Historico 2025",
+   "filas_actualizadas": "2026-11-30T10:31:49.000Z"
+  },
+  {
+   "id": "5ukt-qbcs",
+   "nombre": "Contratos firmados, numerados y publicados en el SECOP por la Secretaría de Vivienda de la Gobernación del Valle del Cauca",
+   "filas_actualizadas": "2024-08-14T18:42:30.000Z"
+  },
+  {
+   "id": "uwns-mbwd",
+   "nombre": "DNP-ProyectosContratos",
+   "filas_actualizadas": "2026-11-30T20:31:13.000Z"
+  },
+  {
+   "id": "74ni-nmpe",
+   "nombre": "SECOP I - Archivos Descarga Hasta 2016",
+   "filas_actualizadas": "2026-11-28T22:27:28.000Z"
+  },
+  {
+   "id": "v9em-etch",
+   "nombre": "ANM Contratos Suscritos Consolidado",
+   "filas_actualizadas": "2026-11-17T16:27:40.000Z"
+  },
+  {
+   "id": "tbjp-ie7c",
+   "nombre": "Obras públicas en ejecución en Manizales",
+   "filas_actualizadas": "2023-12-19T00:20:20.000Z"
+  },
+  {
+   "id": "4abp-rd7h",
+   "nombre": "Plan Anual de Adquisiciones Alcaldía de San José del Guaviare",
+   "filas_actualizadas": "2023-12-13T13:49:03.000Z"
+  },
+  {
+   "id": "h5x3-ax84",
+   "nombre": "Contratación Unidad Administrativa Especial de Impuestos, Rentas y Gestión Tributaria Gobernación del Valle del Cauca año 2020",
+   "filas_actualizadas": "2021-02-03T03:42:30.000Z"
+  },
+  {
+   "id": "u25v-6uqm",
+   "nombre": "Procesos de Contratación de la PGN",
+   "filas_actualizadas": "2026-11-30T06:20:07.000Z"
+  },
+  {
+   "id": "wbe6-f9w8",
+   "nombre": "EJECUCIÓN CONTRACTUAL 2020",
+   "filas_actualizadas": "2021-01-21T16:22:41.000Z"
+  },
+  {
+   "id": "nmwv-vfs2",
+   "nombre": "Procesos Contractuales  Palmira 2022",
+   "filas_actualizadas": "2022-05-24T20:13:01.000Z"
+  },
+  {
+   "id": "5h7z-n43z",
+   "nombre": "ANM Plan Anual de Adquisiciones Vigente",
+   "filas_actualizadas": "2026-11-17T15:20:23.000Z"
+  },
+  {
+   "id": "2c5c-dn6j",
+   "nombre": "USPEC Infraestructura Fortalecimiento Y Contruccion",
+   "filas_actualizadas": "2025-10-09T21:20:30.000Z"
+  },
+  {
+   "id": "rnd5-3mqg",
+   "nombre": "Sabana Proveedores -  Antioquia",
+   "filas_actualizadas": "2023-09-01T00:54:36.000Z"
+  },
+  {
+   "id": "wi7w-2nvm",
+   "nombre": "SECOPII - Ofertas Por Proceso 2025_2026",
+   "filas_actualizadas": "2026-11-30T18:20:59.000Z"
+  },
+  {
+   "id": "3ed7-m82c",
+   "nombre": "Registro de Activos de Información",
+   "filas_actualizadas": "2025-08-08T16:07:20.000Z"
+  }
+ ],
+ "conjuntos": {
+  "rpmr-utcd": {
+   "nombre": "SECOP Integrado",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "nivel_entidad",
+     "nombre": "Nivel Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "codigo_entidad_en_secop",
+     "nombre": "Codigo Entidad en SECOP",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_de_la_entidad",
+     "nombre": "Nombre de la Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "nit_de_la_entidad",
+     "nombre": "NIT de la Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "departamento_entidad",
+     "nombre": "Departamento Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipio_entidad",
+     "nombre": "Municipio Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "estado_del_proceso",
+     "nombre": "Estado del Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "modalidad_de_contrataci_n",
+     "nombre": "Modalidad de Contratación",
+     "tipo": "text"
+    },
+    {
+     "campo": "objeto_a_contratar",
+     "nombre": "Objeto del contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "objeto_del_proceso",
+     "nombre": "Objeto del proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_contrato",
+     "nombre": "Tipo de Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_de_firma_del_contrato",
+     "nombre": "Fecha de Firma del Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_inicio_ejecuci_n",
+     "nombre": "Fecha inicio ejecución",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_fin_ejecuci_n",
+     "nombre": "Fecha fin ejecución",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "numero_del_contrato",
+     "nombre": "ID Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "numero_de_proceso",
+     "nombre": "ID Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_contrato",
+     "nombre": "Valor Contrato",
+     "tipo": "number"
+    },
+    {
+     "campo": "nom_raz_social_contratista",
+     "nombre": "Nom Raz Social Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "url_contrato",
+     "nombre": "URL Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "origen",
+     "nombre": "Origen",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_documento_proveedor",
+     "nombre": "Tipo Documento Proveedor",
+     "tipo": "text"
+    },
+    {
+     "campo": "documento_proveedor",
+     "nombre": "Documento Proveedor",
+     "tipo": "text"
+    }
+   ],
+   "valores": {
+    "nivel_entidad": [
+     {
+      "nivel_entidad": "TERRITORIAL",
+      "n": "12387667"
+     },
+     {
+      "nivel_entidad": "Territorial",
+      "n": "5589020"
+     },
+     {
+      "nivel_entidad": "Nacional",
+      "n": "2785577"
+     },
+     {
+      "nivel_entidad": "NACIONAL",
+      "n": "2224582"
+     },
+     {
+      "nivel_entidad": "Corporación Autónoma",
+      "n": "115369"
+     },
+     {
+      "nivel_entidad": "NO DEFINIDO",
+      "n": "35277"
+     },
+     {
+      "nivel_entidad": "No Definido",
+      "n": "28"
+     }
+    ],
+    "tipo_de_contrato": [
+     {
+      "tipo_de_contrato": "Prestación de Servicios",
+      "n": "9346776"
+     },
+     {
+      "tipo_de_contrato": "Prestación de servicios",
+      "n": "7236865"
+     },
+     {
+      "tipo_de_contrato": "Suministro",
+      "n": "1988590"
+     },
+     {
+      "tipo_de_contrato": "Otro Tipo de Contrato",
+      "n": "1684520"
+     },
+     {
+      "tipo_de_contrato": "Compraventa",
+      "n": "814488"
+     },
+     {
+      "tipo_de_contrato": "Obra",
+      "n": "633702"
+     },
+     {
+      "tipo_de_contrato": "Otro",
+      "n": "358220"
+     },
+     {
+      "tipo_de_contrato": "Decreto 092 de 2017",
+      "n": "264055"
+     },
+     {
+      "tipo_de_contrato": "Suministros",
+      "n": "212450"
+     },
+     {
+      "tipo_de_contrato": "Consultoría",
+      "n": "130672"
+     },
+     {
+      "tipo_de_contrato": "Arrendamiento",
+      "n": "129956"
+     },
+     {
+      "tipo_de_contrato": "Interventoría",
+      "n": "115974"
+     },
+     {
+      "tipo_de_contrato": "Arrendamiento de inmuebles",
+      "n": "69446"
+     },
+     {
+      "tipo_de_contrato": "Acuerdo Marco",
+      "n": "66586"
+     },
+     {
+      "tipo_de_contrato": "Comodato",
+      "n": "34754"
+     },
+     {
+      "tipo_de_contrato": "Seguros",
+      "n": "15866"
+     },
+     {
+      "tipo_de_contrato": "Concesión",
+      "n": "7685"
+     },
+     {
+      "tipo_de_contrato": "Crédito",
+      "n": "5062"
+     },
+     {
+      "tipo_de_contrato": "Fiducia",
+      "n": "4916"
+     },
+     {
+      "tipo_de_contrato": "NO DEFINIDO",
+      "n": "4651"
+     },
+     {
+      "tipo_de_contrato": "Arrendamiento de muebles",
+      "n": "3378"
+     },
+     {
+      "tipo_de_contrato": "Acuerdo Marco de Precios",
+      "n": "2651"
+     },
+     {
+      "tipo_de_contrato": "Servicios financieros",
+      "n": "1832"
+     },
+     {
+      "tipo_de_contrato": "Operaciones de Crédito Público",
+      "n": "1039"
+     },
+     {
+      "tipo_de_contrato": "Asociación Público Privada",
+      "n": "798"
+     },
+     {
+      "tipo_de_contrato": "Venta muebles",
+      "n": "649"
+     },
+     {
+      "tipo_de_contrato": "No Especificado",
+      "n": "636"
+     },
+     {
+      "tipo_de_contrato": "Negocio fiduciario",
+      "n": "407"
+     },
+     {
+      "tipo_de_contrato": "Comisión",
+      "n": "373"
+     },
+     {
+      "tipo_de_contrato": "Agregación de Demanda",
+      "n": "330"
+     }
+    ],
+    "modalidad_de_contrataci_n": [
+     {
+      "modalidad_de_contrataci_n": "Contratación Directa (Ley 1150 de 2007)",
+      "n": "6399103"
+     },
+     {
+      "modalidad_de_contrataci_n": "Contratación directa",
+      "n": "6309761"
+     },
+     {
+      "modalidad_de_contrataci_n": "Régimen Especial",
+      "n": "5350650"
+     },
+     {
+      "modalidad_de_contrataci_n": "Contratación Mínima Cuantía",
+      "n": "1827180"
+     },
+     {
+      "modalidad_de_contrataci_n": "Contratación régimen especial",
+      "n": "1260901"
+     },
+     {
+      "modalidad_de_contrataci_n": "Mínima cuantía",
+      "n": "449327"
+     },
+     {
+      "modalidad_de_contrataci_n": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "n": "359470"
+     },
+     {
+      "modalidad_de_contrataci_n": "Contratos y convenios con más de dos partes",
+      "n": "168375"
+     },
+     {
+      "modalidad_de_contrataci_n": "Licitación Pública",
+      "n": "163431"
+     },
+     {
+      "modalidad_de_contrataci_n": "Subasta",
+      "n": "159363"
+     },
+     {
+      "modalidad_de_contrataci_n": "Contratación Directa (con ofertas)",
+      "n": "114152"
+     },
+     {
+      "modalidad_de_contrataci_n": "Selección Abreviada de Menor Cuantía",
+      "n": "97941"
+     },
+     {
+      "modalidad_de_contrataci_n": "Concurso de Méritos Abierto",
+      "n": "92657"
+     },
+     {
+      "modalidad_de_contrataci_n": "Selección abreviada subasta inversa",
+      "n": "81531"
+     },
+     {
+      "modalidad_de_contrataci_n": "Contratación régimen especial (con ofertas)",
+      "n": "81278"
+     },
+     {
+      "modalidad_de_contrataci_n": "Contratación Directa Menor Cuantía",
+      "n": "59877"
+     },
+     {
+      "modalidad_de_contrataci_n": "Concurso de méritos abierto",
+      "n": "35160"
+     },
+     {
+      "modalidad_de_contrataci_n": "Licitación obra pública",
+      "n": "28069"
+     },
+     {
+      "modalidad_de_contrataci_n": "Licitación pública",
+      "n": "27729"
+     },
+     {
+      "modalidad_de_contrataci_n": "Licitación pública Obra Publica",
+      "n": "22751"
+     },
+     {
+      "modalidad_de_contrataci_n": "Otras Formas de Contratación Directa",
+      "n": "15596"
+     },
+     {
+      "modalidad_de_contrataci_n": "Selección Abreviada servicios de Salud",
+      "n": "8954"
+     },
+     {
+      "modalidad_de_contrataci_n": "Concurso de Méritos con Lista Corta",
+      "n": "8901"
+     },
+     {
+      "modalidad_de_contrataci_n": "No Definido",
+      "n": "3608"
+     },
+     {
+      "modalidad_de_contrataci_n": "Licitación Pública Acuerdo Marco de Precios",
+      "n": "2645"
+     },
+     {
+      "modalidad_de_contrataci_n": "Selección Abreviada del literal h del numeral 2 del artículo 2 de la Ley 1150 de 2007",
+      "n": "2631"
+     },
+     {
+      "modalidad_de_contrataci_n": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+      "n": "2419"
+     },
+     {
+      "modalidad_de_contrataci_n": "Asociación Público Privada",
+      "n": "1912"
+     },
+     {
+      "modalidad_de_contrataci_n": "Enajenación de bienes con subasta",
+      "n": "407"
+     },
+     {
+      "modalidad_de_contrataci_n": "Enajenación de bienes con sobre cerrado",
+      "n": "359"
+     }
+    ],
+    "estado_del_proceso": [
+     {
+      "estado_del_proceso": "Celebrado",
+      "n": "9174136"
+     },
+     {
+      "estado_del_proceso": "Liquidado",
+      "n": "3603707"
+     },
+     {
+      "estado_del_proceso": "En ejecución",
+      "n": "2254648"
+     },
+     {
+      "estado_del_proceso": "Modificado",
+      "n": "1985023"
+     },
+     {
+      "estado_del_proceso": "Cerrado",
+      "n": "1741268"
+     },
+     {
+      "estado_del_proceso": "Convocado",
+      "n": "1051807"
+     },
+     {
+      "estado_del_proceso": "terminado",
+      "n": "955545"
+     },
+     {
+      "estado_del_proceso": "Aprobado",
+      "n": "583990"
+     },
+     {
+      "estado_del_proceso": "Activo",
+      "n": "559454"
+     },
+     {
+      "estado_del_proceso": "Terminado sin Liquidar",
+      "n": "403413"
+     },
+     {
+      "estado_del_proceso": "Terminado Anormalmente después de Convocado",
+      "n": "244914"
+     },
+     {
+      "estado_del_proceso": "Borrador",
+      "n": "211742"
+     },
+     {
+      "estado_del_proceso": "Adjudicado",
+      "n": "97716"
+     },
+     {
+      "estado_del_proceso": "Cancelado",
+      "n": "85080"
+     },
+     {
+      "estado_del_proceso": "cedido",
+      "n": "50879"
+     },
+     {
+      "estado_del_proceso": "Suspendido",
+      "n": "46481"
+     },
+     {
+      "estado_del_proceso": "enviado Proveedor",
+      "n": "34642"
+     },
+     {
+      "estado_del_proceso": "Descartado",
+      "n": "31922"
+     },
+     {
+      "estado_del_proceso": "En aprobación",
+      "n": "19155"
+     },
+     {
+      "estado_del_proceso": "Expresión de Interés",
+      "n": "806"
+     },
+     {
+      "estado_del_proceso": "Lista Corta",
+      "n": "417"
+     },
+     {
+      "estado_del_proceso": "Invitación Cerrada",
+      "n": "291"
+     },
+     {
+      "estado_del_proceso": "Publicación para manifestaciones de interés",
+      "n": "268"
+     },
+     {
+      "estado_del_proceso": "Prorrogado",
+      "n": "124"
+     },
+     {
+      "estado_del_proceso": "Finalizado el plazo para manifestaciones de interés",
+      "n": "73"
+     },
+     {
+      "estado_del_proceso": "Lista Multiusos",
+      "n": "12"
+     },
+     {
+      "estado_del_proceso": "Invitación Abierta",
+      "n": "3"
+     },
+     {
+      "estado_del_proceso": "Proceso Banca Multilateral Abierto",
+      "n": "2"
+     },
+     {
+      "estado_del_proceso": "Proceso Banca Multilateral Cerrado",
+      "n": "1"
+     },
+     {
+      "estado_del_proceso": "NO DEFINIDO",
+      "n": "1"
+     }
+    ],
+    "origen": [
+     {
+      "origen": "SECOPI",
+      "n": "14647526"
+     },
+     {
+      "origen": "SECOPII",
+      "n": "8489994"
+     }
+    ]
+   },
+   "por_anio": [
+    {
+     "anio": "2000",
+     "n": "37"
+    },
+    {
+     "anio": "2001",
+     "n": "31"
+    },
+    {
+     "anio": "2002",
+     "n": "49"
+    },
+    {
+     "anio": "2003",
+     "n": "61"
+    },
+    {
+     "anio": "2004",
+     "n": "758"
+    },
+    {
+     "anio": "2005",
+     "n": "10388"
+    },
+    {
+     "anio": "2006",
+     "n": "11389"
+    },
+    {
+     "anio": "2007",
+     "n": "42622"
+    },
+    {
+     "anio": "2008",
+     "n": "113522"
+    },
+    {
+     "anio": "2009",
+     "n": "98698"
+    },
+    {
+     "anio": "2010",
+     "n": "102609"
+    },
+    {
+     "anio": "2011",
+     "n": "214260"
+    },
+    {
+     "anio": "2012",
+     "n": "473286"
+    },
+    {
+     "anio": "2013",
+     "n": "625920"
+    },
+    {
+     "anio": "2014",
+     "n": "822298"
+    },
+    {
+     "anio": "2015",
+     "n": "1022566"
+    },
+    {
+     "anio": "2016",
+     "n": "1380299"
+    },
+    {
+     "anio": "2017",
+     "n": "1498993"
+    },
+    {
+     "anio": "2018",
+     "n": "1546999"
+    },
+    {
+     "anio": "2019",
+     "n": "1673126"
+    },
+    {
+     "anio": "2020",
+     "n": "1446243"
+    },
+    {
+     "anio": "2021",
+     "n": "1514639"
+    },
+    {
+     "anio": "2022",
+     "n": "1500220"
+    },
+    {
+     "anio": "2023",
+     "n": "1464363"
+    },
+    {
+     "anio": "2024",
+     "n": "1996558"
+    },
+    {
+     "anio": "2025",
+     "n": "2174672"
+    },
+    {
+     "anio": "2026",
+     "n": "1627516"
+    },
+    {
+     "anio": "2044",
+     "n": "1"
+    },
+    {
+     "anio": "2075",
+     "n": "1"
+    },
+    {
+     "anio": "2076",
+     "n": "1"
+    },
+    {
+     "anio": "2078",
+     "n": "1"
+    },
+    {
+     "anio": "2079",
+     "n": "1"
+    },
+    {
+     "anio": "2086",
+     "n": "6"
+    },
+    {
+     "anio": "2087",
+     "n": "1"
+    },
+    {
+     "anio": "2088",
+     "n": "2"
+    },
+    {
+     "anio": "2090",
+     "n": "3"
+    },
+    {
+     "anio": "2091",
+     "n": "1"
+    },
+    {
+     "anio": "2092",
+     "n": "2"
+    },
+    {
+     "anio": "2093",
+     "n": "7"
+    },
+    {
+     "anio": "2094",
+     "n": "14"
+    },
+    {
+     "anio": "2095",
+     "n": "5"
+    },
+    {
+     "anio": "2096",
+     "n": "17"
+    },
+    {
+     "anio": "2097",
+     "n": "18"
+    },
+    {
+     "anio": "2098",
+     "n": "7"
+    },
+    {
+     "anio": "2099",
+     "n": "18"
+    },
+    {
+     "n": "1775292"
+    }
+   ],
+   "campo_fecha": "fecha_de_firma_del_contrato",
+   "segundos_por_anio": 50.5
+  },
+  "jbjy-vk9h": {
+   "nombre": "SECOP II - Contratos Electrónicos",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "nombre_entidad",
+     "nombre": "Nombre Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "nit_entidad",
+     "nombre": "Nit Entidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "departamento",
+     "nombre": "Departamento",
+     "tipo": "text"
+    },
+    {
+     "campo": "ciudad",
+     "nombre": "Ciudad",
+     "tipo": "text"
+    },
+    {
+     "campo": "localizaci_n",
+     "nombre": "Localización",
+     "tipo": "text"
+    },
+    {
+     "campo": "orden",
+     "nombre": "Orden",
+     "tipo": "text"
+    },
+    {
+     "campo": "sector",
+     "nombre": "Sector",
+     "tipo": "text"
+    },
+    {
+     "campo": "rama",
+     "nombre": "Rama",
+     "tipo": "text"
+    },
+    {
+     "campo": "entidad_centralizada",
+     "nombre": "Entidad Centralizada",
+     "tipo": "text"
+    },
+    {
+     "campo": "proceso_de_compra",
+     "nombre": "Proceso de Compra",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_contrato",
+     "nombre": "ID Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "referencia_del_contrato",
+     "nombre": "Referencia del Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "estado_contrato",
+     "nombre": "Estado Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "codigo_de_categoria_principal",
+     "nombre": "Codigo de Categoria Principal",
+     "tipo": "text"
+    },
+    {
+     "campo": "descripcion_del_proceso",
+     "nombre": "Descripcion del Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_contrato",
+     "nombre": "Tipo de Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "modalidad_de_contratacion",
+     "nombre": "Modalidad de Contratacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "justificacion_modalidad_de",
+     "nombre": "Justificacion Modalidad de Contratacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_de_firma",
+     "nombre": "Fecha de Firma",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_de_inicio_del_contrato",
+     "nombre": "Fecha de Inicio del Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_de_fin_del_contrato",
+     "nombre": "Fecha de Fin del Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "condiciones_de_entrega",
+     "nombre": "Condiciones de Entrega",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipodocproveedor",
+     "nombre": "TipoDocProveedor",
+     "tipo": "text"
+    },
+    {
+     "campo": "documento_proveedor",
+     "nombre": "Documento Proveedor",
+     "tipo": "text"
+    },
+    {
+     "campo": "proveedor_adjudicado",
+     "nombre": "Proveedor Adjudicado",
+     "tipo": "text"
+    },
+    {
+     "campo": "es_grupo",
+     "nombre": "Es Grupo",
+     "tipo": "text"
+    },
+    {
+     "campo": "es_pyme",
+     "nombre": "Es Pyme",
+     "tipo": "text"
+    },
+    {
+     "campo": "habilita_pago_adelantado",
+     "nombre": "Habilita Pago Adelantado",
+     "tipo": "text"
+    },
+    {
+     "campo": "liquidaci_n",
+     "nombre": "Liquidación",
+     "tipo": "text"
+    },
+    {
+     "campo": "obligaci_n_ambiental",
+     "nombre": "Obligación Ambiental",
+     "tipo": "text"
+    },
+    {
+     "campo": "obligaciones_postconsumo",
+     "nombre": "Obligaciones Postconsumo",
+     "tipo": "text"
+    },
+    {
+     "campo": "reversion",
+     "nombre": "Reversion",
+     "tipo": "text"
+    },
+    {
+     "campo": "origen_de_los_recursos",
+     "nombre": "Origen de los Recursos",
+     "tipo": "text"
+    },
+    {
+     "campo": "destino_gasto",
+     "nombre": "Destino Gasto",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_del_contrato",
+     "nombre": "Valor del Contrato",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_de_pago_adelantado",
+     "nombre": "Valor de pago adelantado",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_facturado",
+     "nombre": "Valor Facturado",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_pendiente_de_pago",
+     "nombre": "Valor Pendiente de Pago",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_pagado",
+     "nombre": "Valor Pagado",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_amortizado",
+     "nombre": "Valor Amortizado",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_pendiente_de",
+     "nombre": "Valor Pendiente de Amortizacion",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_pendiente_de_ejecucion",
+     "nombre": "Valor Pendiente de Ejecucion",
+     "tipo": "number"
+    },
+    {
+     "campo": "saldo_cdp",
+     "nombre": "Saldo CDP",
+     "tipo": "number"
+    },
+    {
+     "campo": "saldo_vigencia",
+     "nombre": "Saldo Vigencia",
+     "tipo": "number"
+    },
+    {
+     "campo": "espostconflicto",
+     "nombre": "EsPostConflicto",
+     "tipo": "text"
+    },
+    {
+     "campo": "dias_adicionados",
+     "nombre": "Dias adicionados",
+     "tipo": "number"
+    },
+    {
+     "campo": "puntos_del_acuerdo",
+     "nombre": "Puntos del Acuerdo",
+     "tipo": "text"
+    },
+    {
+     "campo": "pilares_del_acuerdo",
+     "nombre": "Pilares del Acuerdo",
+     "tipo": "text"
+    },
+    {
+     "campo": "urlproceso",
+     "nombre": "URLProceso",
+     "tipo": "url"
+    },
+    {
+     "campo": "nombre_representante_legal",
+     "nombre": "Nombre Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "nacionalidad_representante_legal",
+     "nombre": "Nacionalidad Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "domicilio_representante_legal",
+     "nombre": "Domicilio Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_identificaci_n_representante_legal",
+     "nombre": "Tipo de Identificación Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "identificaci_n_representante_legal",
+     "nombre": "Identificación Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "g_nero_representante_legal",
+     "nombre": "Género Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "presupuesto_general_de_la_nacion_pgn",
+     "nombre": "Presupuesto General de la Nacion – PGN",
+     "tipo": "number"
+    },
+    {
+     "campo": "sistema_general_de_participaciones",
+     "nombre": "Sistema General de Participaciones",
+     "tipo": "number"
+    },
+    {
+     "campo": "sistema_general_de_regal_as",
+     "nombre": "Sistema General de Regalías",
+     "tipo": "number"
+    },
+    {
+     "campo": "recursos_propios_alcald_as_gobernaciones_y_resguardos_ind_genas_",
+     "nombre": "Recursos Propios (Alcaldías y Gobernaciones)",
+     "tipo": "number"
+    },
+    {
+     "campo": "recursos_de_credito",
+     "nombre": "Recursos de Credito",
+     "tipo": "number"
+    },
+    {
+     "campo": "recursos_propios",
+     "nombre": "Otros Recursos (Especie, Privados, Cooperación, Propios Entidades Autónomas)",
+     "tipo": "number"
+    },
+    {
+     "campo": "ultima_actualizacion",
+     "nombre": "Ultima Actualizacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "codigo_entidad",
+     "nombre": "Codigo Entidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "codigo_proveedor",
+     "nombre": "Codigo Proveedor",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_inicio_liquidacion",
+     "nombre": "Fecha Inicio Liquidacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_fin_liquidacion",
+     "nombre": "Fecha Fin Liquidacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "objeto_del_contrato",
+     "nombre": "Objeto del Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "duraci_n_del_contrato",
+     "nombre": "Duración del contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_del_banco",
+     "nombre": "Nombre del banco",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_cuenta",
+     "nombre": "Tipo de cuenta",
+     "tipo": "text"
+    },
+    {
+     "campo": "n_mero_de_cuenta",
+     "nombre": "Número de cuenta",
+     "tipo": "text"
+    },
+    {
+     "campo": "el_contrato_puede_ser_prorrogado",
+     "nombre": "El contrato puede ser prorrogado",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_de_notificaci_n_de_prorrogaci_n",
+     "nombre": "Fecha de notificación de prorrogación",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "nombre_ordenador_del_gasto",
+     "nombre": "Nombre ordenador del gasto",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_documento_ordenador_del_gasto",
+     "nombre": "Tipo de documento Ordenador del gasto",
+     "tipo": "text"
+    },
+    {
+     "campo": "n_mero_de_documento_ordenador_del_gasto",
+     "nombre": "Número de documento Ordenador del gasto",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_supervisor",
+     "nombre": "Nombre supervisor",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_documento_supervisor",
+     "nombre": "Tipo de documento supervisor",
+     "tipo": "text"
+    },
+    {
+     "campo": "n_mero_de_documento_supervisor",
+     "nombre": "Número de documento supervisor",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_ordenador_de_pago",
+     "nombre": "Nombre Ordenador de Pago",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_documento_ordenador_de_pago",
+     "nombre": "Tipo de documento Ordenador de Pago",
+     "tipo": "text"
+    },
+    {
+     "campo": "n_mero_de_documento_ordenador_de_pago",
+     "nombre": "Número de documento Ordenador de Pago",
+     "tipo": "text"
+    },
+    {
+     "campo": "documentos_tipo",
+     "nombre": "Documentos Tipo",
+     "tipo": "text"
+    },
+    {
+     "campo": "descripcion_documentos_tipo",
+     "nombre": "Descripcion Documentos Tipo",
+     "tipo": "text"
+    },
+    {
+     "campo": "direcci_n_de_ejecuci_n_del_contrato",
+     "nombre": "Dirección de ejecución del contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "criterios_de_sostenibilidad_ambiental",
+     "nombre": "Criterios de sostenibilidad ambiental",
+     "tipo": "text"
+    },
+    {
+     "campo": "requisitos_ambientales_en_las_especificaciones_t_cnicas",
+     "nombre": "Requisitos ambientales en las especificaciones técnicas",
+     "tipo": "text"
+    },
+    {
+     "campo": "criterios_ambientales_en_la_evaluaci_n_de_las_ofertas",
+     "nombre": "Criterios ambientales en la evaluación de las ofertas",
+     "tipo": "text"
+    },
+    {
+     "campo": "obligaciones_contractuales_o_poscontractuales_a_nivel_ambiental",
+     "nombre": "Obligaciones contractuales o poscontractuales a nivel ambiental",
+     "tipo": "text"
+    },
+    {
+     "campo": "uso_de_etiquetado_ecol_gico",
+     "nombre": "Uso de etiquetado ecológico",
+     "tipo": "text"
+    },
+    {
+     "campo": "obligaciones_posconsumo",
+     "nombre": "Obligaciones posconsumo",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_inicio_obligaciones_posconsumo",
+     "nombre": "Fecha inicio obligaciones posconsumo",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_fin_obligaciones_posconsumo",
+     "nombre": "Fecha fin obligaciones posconsumo",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_inicio_reversi_n",
+     "nombre": "Fecha inicio reversión",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_fin_reversi_n",
+     "nombre": "Fecha fin reversión",
+     "tipo": "calendar_date"
+    }
+   ],
+   "valores": {
+    "obligaciones_contractuales_o_poscontractuales_a_nivel_ambiental": [
+     {
+      "obligaciones_contractuales_o_poscontractuales_a_nivel_ambiental": "No definido",
+      "n": "5740819"
+     },
+     {
+      "obligaciones_contractuales_o_poscontractuales_a_nivel_ambiental": "Sí",
+      "n": "3570"
+     },
+     {
+      "obligaciones_contractuales_o_poscontractuales_a_nivel_ambiental": "No",
+      "n": "292"
+     }
+    ],
+    "modalidad_de_contratacion": [
+     {
+      "modalidad_de_contratacion": "Contratación directa",
+      "n": "4382252"
+     },
+     {
+      "modalidad_de_contratacion": "Contratación régimen especial",
+      "n": "773630"
+     },
+     {
+      "modalidad_de_contratacion": "Mínima cuantía",
+      "n": "317616"
+     },
+     {
+      "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+      "n": "73708"
+     },
+     {
+      "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+      "n": "59248"
+     },
+     {
+      "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+      "n": "49257"
+     },
+     {
+      "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+      "n": "46337"
+     },
+     {
+      "modalidad_de_contratacion": "Concurso de méritos abierto",
+      "n": "16063"
+     },
+     {
+      "modalidad_de_contratacion": "Licitación pública",
+      "n": "14731"
+     },
+     {
+      "modalidad_de_contratacion": "Licitación pública Obra Publica",
+      "n": "8859"
+     },
+     {
+      "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+      "n": "1219"
+     },
+     {
+      "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+      "n": "1196"
+     },
+     {
+      "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+      "n": "301"
+     },
+     {
+      "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+      "n": "255"
+     },
+     {
+      "modalidad_de_contratacion": "Concurso de méritos con precalificación",
+      "n": "9"
+     }
+    ],
+    "nombre_ordenador_de_pago": [
+     {
+      "nombre_ordenador_de_pago": "No definido",
+      "n": "4735009"
+     },
+     {
+      "nombre_ordenador_de_pago": "DANIEL ENRIQUE CURE PEREZ",
+      "n": "13298"
+     },
+     {
+      "nombre_ordenador_de_pago": "MARIA TERESA FERNANDEZ IGLESIAS",
+      "n": "12900"
+     },
+     {
+      "nombre_ordenador_de_pago": "LILIANA PATRICIA RESTREPO",
+      "n": "11183"
+     },
+     {
+      "nombre_ordenador_de_pago": "JUAN JOSÉ BUILES VELÁSQUEZ",
+      "n": "10285"
+     },
+     {
+      "nombre_ordenador_de_pago": "Germán Alberto Cardona Quintero",
+      "n": "9560"
+     },
+     {
+      "nombre_ordenador_de_pago": "MARIA ELENA ESTRADA OSORIO",
+      "n": "7807"
+     },
+     {
+      "nombre_ordenador_de_pago": "GESSICA VALLEJO VALENCIA",
+      "n": "5086"
+     },
+     {
+      "nombre_ordenador_de_pago": "JHONATTAN ALEXANDER SIZA BASTILLA",
+      "n": "4836"
+     },
+     {
+      "nombre_ordenador_de_pago": "DAVID SALOMON ALVAREZ BARROS",
+      "n": "4275"
+     },
+     {
+      "nombre_ordenador_de_pago": "ROCIO DEL PILAR YATES VARGAS",
+      "n": "4222"
+     },
+     {
+      "nombre_ordenador_de_pago": "Carlos Alberto Pinedo Cuello",
+      "n": "3968"
+     },
+     {
+      "nombre_ordenador_de_pago": "sergio antonio aragon cotes",
+      "n": "3880"
+     },
+     {
+      "nombre_ordenador_de_pago": "OLGA LUCIA GOMEZ HOYOS",
+      "n": "3730"
+     },
+     {
+      "nombre_ordenador_de_pago": "NAZLY JULIETH SANDOVAL ROMERO",
+      "n": "2824"
+     },
+     {
+      "nombre_ordenador_de_pago": "JAIRO ELIAS MARQUEZ MORENO",
+      "n": "2813"
+     },
+     {
+      "nombre_ordenador_de_pago": "PEDRO MANUEL ALI ALI",
+      "n": "2772"
+     },
+     {
+      "nombre_ordenador_de_pago": "ELMER TAMAYO JAIMES",
+      "n": "2753"
+     },
+     {
+      "nombre_ordenador_de_pago": "MARIA FERNANDA CASTAÑEDA ORTEGA",
+      "n": "2666"
+     },
+     {
+      "nombre_ordenador_de_pago": "ARELIS HERNANDEZ ZAPATA",
+      "n": "2656"
+     },
+     {
+      "nombre_ordenador_de_pago": "FRANCY LILIANA SALAZAR QUIÑONEZ",
+      "n": "2614"
+     },
+     {
+      "nombre_ordenador_de_pago": "ALEXI ALLENDE VALENCIA LIZCANO",
+      "n": "2539"
+     },
+     {
+      "nombre_ordenador_de_pago": "Adriana María Mora Rivera",
+      "n": "2446"
+     },
+     {
+      "nombre_ordenador_de_pago": "HERNANDO ESTARITA",
+      "n": "2412"
+     },
+     {
+      "nombre_ordenador_de_pago": "ALDEMAR ARMANDO BAQUERO BONILLA",
+      "n": "2373"
+     },
+     {
+      "nombre_ordenador_de_pago": "JAICHIRLEY CARO MORENO",
+      "n": "2318"
+     },
+     {
+      "nombre_ordenador_de_pago": "CAROLINA CASTRO NARANJO",
+      "n": "2293"
+     },
+     {
+      "nombre_ordenador_de_pago": "KAREN MARGARITA LUBO PACHECO",
+      "n": "2260"
+     },
+     {
+      "nombre_ordenador_de_pago": "YOLANDA MARÍA HENAO PEÑA",
+      "n": "2192"
+     },
+     {
+      "nombre_ordenador_de_pago": "YENNY CAROLINA CARDENAS GARCIA",
+      "n": "2159"
+     }
+    ],
+    "n_mero_de_documento_ordenador_de_pago": [
+     {
+      "n_mero_de_documento_ordenador_de_pago": "No definido",
+      "n": "4735009"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "19314113",
+      "n": "13298"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "32774806",
+      "n": "12682"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "43554332",
+      "n": "11183"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "71336201",
+      "n": "10312"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "71743005",
+      "n": "10248"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "44002042",
+      "n": "7762"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "66968640",
+      "n": "5086"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "1102356330",
+      "n": "4836"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "84088298",
+      "n": "4275"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "41057326",
+      "n": "4221"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "85467609.",
+      "n": "3998"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "12599408",
+      "n": "3880"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "21873758",
+      "n": "3728"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "52913630",
+      "n": "2824"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "1094936530",
+      "n": "2813"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "19871747",
+      "n": "2773"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "43271098",
+      "n": "2740"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "67012651",
+      "n": "2666"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "43827863",
+      "n": "2653"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "65.756.702",
+      "n": "2614"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "88277999",
+      "n": "2556"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "13741628",
+      "n": "2539"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "72001906",
+      "n": "2413"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "86071743",
+      "n": "2373"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "37543917",
+      "n": "2318"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "8913801032",
+      "n": "2273"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "43507013",
+      "n": "2218"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "24228882",
+      "n": "2159"
+     },
+     {
+      "n_mero_de_documento_ordenador_de_pago": "17651194",
+      "n": "2097"
+     }
+    ],
+    "estado_contrato": [
+     {
+      "estado_contrato": "Cerrado",
+      "n": "1764564"
+     },
+     {
+      "estado_contrato": "En ejecución",
+      "n": "1750211"
+     },
+     {
+      "estado_contrato": "Modificado",
+      "n": "1132445"
+     },
+     {
+      "estado_contrato": "terminado",
+      "n": "799846"
+     },
+     {
+      "estado_contrato": "Aprobado",
+      "n": "197729"
+     },
+     {
+      "estado_contrato": "enviado Proveedor",
+      "n": "44002"
+     },
+     {
+      "estado_contrato": "cedido",
+      "n": "27408"
+     },
+     {
+      "estado_contrato": "En aprobación",
+      "n": "22790"
+     },
+     {
+      "estado_contrato": "Suspendido",
+      "n": "5548"
+     },
+     {
+      "estado_contrato": "Prorrogado",
+      "n": "120"
+     },
+     {
+      "estado_contrato": "Cancelado",
+      "n": "12"
+     },
+     {
+      "estado_contrato": "Borrador",
+      "n": "6"
+     }
+    ],
+    "justificacion_modalidad_de": [
+     {
+      "justificacion_modalidad_de": "Servicios profesionales y apoyo a la gestión",
+      "n": "4191929"
+     },
+     {
+      "justificacion_modalidad_de": "Regla aplicable",
+      "n": "613559"
+     },
+     {
+      "justificacion_modalidad_de": "Presupuesto inferior al 10% de la menor cuantía",
+      "n": "317603"
+     },
+     {
+      "justificacion_modalidad_de": "Decreto 092 de 2017",
+      "n": "206171"
+     },
+     {
+      "justificacion_modalidad_de": "Contratos o convenios Interadministrativos (valor cero)",
+      "n": "77824"
+     },
+     {
+      "justificacion_modalidad_de": "Presupuesto menor al 10% de la Menor Cuantía",
+      "n": "54230"
+     },
+     {
+      "justificacion_modalidad_de": "Suministro de bienes y servicios de características técnicas uniformes y común utilización",
+      "n": "49257"
+     },
+     {
+      "justificacion_modalidad_de": "Arrendamiento de inmuebles",
+      "n": "45207"
+     },
+     {
+      "justificacion_modalidad_de": "Contratos o convenios Interadministrativos (con valor)",
+      "n": "40127"
+     },
+     {
+      "justificacion_modalidad_de": "No existe pluralidad de oferentes en el mercado",
+      "n": "38093"
+     },
+     {
+      "justificacion_modalidad_de": "Ley 1150 de 2007",
+      "n": "30438"
+     },
+     {
+      "justificacion_modalidad_de": "Ejecución de trabajos artísticos",
+      "n": "18507"
+     },
+     {
+      "justificacion_modalidad_de": "Prestamo de uso",
+      "n": "12361"
+     },
+     {
+      "justificacion_modalidad_de": "Urgencia manifiesta",
+      "n": "9255"
+     },
+     {
+      "justificacion_modalidad_de": "Article30_1993",
+      "n": "8857"
+     },
+     {
+      "justificacion_modalidad_de": "Law2166of2021_Article95_SolidarityAgreements",
+      "n": "7575"
+     },
+     {
+      "justificacion_modalidad_de": "Contratos para el desarrollo de actividades científicas y tecnológicas",
+      "n": "6659"
+     },
+     {
+      "justificacion_modalidad_de": "Prestación de servicios de salud",
+      "n": "3171"
+     },
+     {
+      "justificacion_modalidad_de": "Convenios Solidarios Regimen articulo 92 Ley 2166 de 2021",
+      "n": "2304"
+     },
+     {
+      "justificacion_modalidad_de": "Adquisición de inmuebles",
+      "n": "1869"
+     },
+     {
+      "justificacion_modalidad_de": "Proceso de licitación pública declarado desierto",
+      "n": "1398"
+     },
+     {
+      "justificacion_modalidad_de": "Defensa y seguridad nacional",
+      "n": "1295"
+     },
+     {
+      "justificacion_modalidad_de": "Law1150of2007_Article2_4_Numeral4_LiteralO",
+      "n": "1232"
+     },
+     {
+      "justificacion_modalidad_de": "Contratos de bienes y servicios sujetos a reserva",
+      "n": "1197"
+     },
+     {
+      "justificacion_modalidad_de": "Artículo 49, Decreto 1510 de 2013",
+      "n": "1196"
+     },
+     {
+      "justificacion_modalidad_de": "Operaciones de Crédito Público",
+      "n": "779"
+     },
+     {
+      "justificacion_modalidad_de": "Ley 1150 de 2008",
+      "n": "365"
+     },
+     {
+      "justificacion_modalidad_de": "Contratos interadministrativos",
+      "n": "354"
+     },
+     {
+      "justificacion_modalidad_de": "Programas de protección de personas amenazadas, desmovilización y reincorporación",
+      "n": "312"
+     },
+     {
+      "justificacion_modalidad_de": "Artículo 98 del Decreto 1510 de 2013",
+      "n": "301"
+     }
+    ],
+    "origen_de_los_recursos": [
+     {
+      "origen_de_los_recursos": "Distribuido",
+      "n": "4623600"
+     },
+     {
+      "origen_de_los_recursos": "Recursos Propios",
+      "n": "1121081"
+     }
+    ],
+    "orden": [
+     {
+      "orden": "Territorial",
+      "n": "3761173"
+     },
+     {
+      "orden": "Nacional",
+      "n": "1902324"
+     },
+     {
+      "orden": "Corporación Autónoma",
+      "n": "81165"
+     },
+     {
+      "orden": "No Definido",
+      "n": "19"
+     }
+    ],
+    "tipo_de_documento_ordenador_del_gasto": [
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Cédula de Ciudadanía",
+      "n": "4025601"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "No definido",
+      "n": "1616788"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Otro",
+      "n": "34957"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "NIT",
+      "n": "30057"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Cédula de Extranjería",
+      "n": "26097"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Citizenship Identification",
+      "n": "9906"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Tarjeta de Identidad",
+      "n": "997"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Other",
+      "n": "200"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "VAT",
+      "n": "36"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Pasaporte",
+      "n": "22"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Identity Card",
+      "n": "6"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Registro Civil",
+      "n": "6"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Permiso especial de permanencia",
+      "n": "5"
+     },
+     {
+      "tipo_de_documento_ordenador_del_gasto": "Foreigner Identification",
+      "n": "3"
+     }
+    ],
+    "nombre_ordenador_del_gasto": [
+     {
+      "nombre_ordenador_del_gasto": "No definido",
+      "n": "1604953"
+     },
+     {
+      "nombre_ordenador_del_gasto": "ANGELA LORENA ORTIZ ROSERO",
+      "n": "28463"
+     },
+     {
+      "nombre_ordenador_del_gasto": "MARIA ELENA ESTRADA OSORIO",
+      "n": "24981"
+     },
+     {
+      "nombre_ordenador_del_gasto": "MARIA TERESA FERNANDEZ IGLESIAS",
+      "n": "24662"
+     },
+     {
+      "nombre_ordenador_del_gasto": "LILIANA PATRICIA RESTREPO",
+      "n": "21250"
+     },
+     {
+      "nombre_ordenador_del_gasto": "ANA MILENA OROZCO CAÑAS",
+      "n": "17147"
+     },
+     {
+      "nombre_ordenador_del_gasto": "ANA LUCIA LARGO",
+      "n": "17143"
+     },
+     {
+      "nombre_ordenador_del_gasto": "Eduardo Silva Meluk",
+      "n": "15029"
+     },
+     {
+      "nombre_ordenador_del_gasto": "OLGA LUCIA GOMEZ HOYOS",
+      "n": "14467"
+     },
+     {
+      "nombre_ordenador_del_gasto": "MARIA MONICA HERNANDEZ UCROS",
+      "n": "13736"
+     },
+     {
+      "nombre_ordenador_del_gasto": "Jaqueline Campos Rincón",
+      "n": "12575"
+     },
+     {
+      "nombre_ordenador_del_gasto": "Juan Esteban Alzate Ortiz",
+      "n": "11776"
+     },
+     {
+      "nombre_ordenador_del_gasto": "CARLOS ALBERTO DIAGO ALZATE",
+      "n": "11052"
+     },
+     {
+      "nombre_ordenador_del_gasto": "JORGE OCTAVIO GUZMAN GUTIERREZ",
+      "n": "10998"
+     },
+     {
+      "nombre_ordenador_del_gasto": "NORA ELVIRA ANILLO ROMERO",
+      "n": "10784"
+     },
+     {
+      "nombre_ordenador_del_gasto": "EMILY VANESSA VELEZ AVILA",
+      "n": "10521"
+     },
+     {
+      "nombre_ordenador_del_gasto": "JULIANA SINNING CIODARO",
+      "n": "10290"
+     },
+     {
+      "nombre_ordenador_del_gasto": "YAIR DE JESUS SOTO BUILES",
+      "n": "10007"
+     },
+     {
+      "nombre_ordenador_del_gasto": "ASTRID SALAMANCA RAHÍN",
+      "n": "9798"
+     },
+     {
+      "nombre_ordenador_del_gasto": "MARTHA LUCIA PARRA GARCÍA",
+      "n": "9551"
+     },
+     {
+      "nombre_ordenador_del_gasto": "WILLIAM YESID ARCHILA CARDENAS",
+      "n": "9541"
+     },
+     {
+      "nombre_ordenador_del_gasto": "HAROLDO JOSÉ PIZARRO NAY",
+      "n": "9151"
+     },
+     {
+      "nombre_ordenador_del_gasto": "DEYANIRA BARRERO LEON",
+      "n": "8877"
+     },
+     {
+      "nombre_ordenador_del_gasto": "JOSE LUIS SANCHEZ CARDONA",
+      "n": "8863"
+     },
+     {
+      "nombre_ordenador_del_gasto": "willy escruceria  castro",
+      "n": "8693"
+     },
+     {
+      "nombre_ordenador_del_gasto": "MARÍA ISABEL CARRILLO HINOJOSA",
+      "n": "8689"
+     },
+     {
+      "nombre_ordenador_del_gasto": "JOSE FERNANDO CAMARGO BELTRAN",
+      "n": "8535"
+     },
+     {
+      "nombre_ordenador_del_gasto": "DIANA PATRICIA GÓMEZ RAMÍREZ",
+      "n": "8530"
+     },
+     {
+      "nombre_ordenador_del_gasto": "JENNY MARCELA CAMACHO NEUTO",
+      "n": "8447"
+     },
+     {
+      "nombre_ordenador_del_gasto": "JUAN CARLOS LOPEZ CASTRILLON",
+      "n": "8321"
+     }
+    ],
+    "tipo_de_contrato": [
+     {
+      "tipo_de_contrato": "Prestación de servicios",
+      "n": "4928878"
+     },
+     {
+      "tipo_de_contrato": "Otro",
+      "n": "207771"
+     },
+     {
+      "tipo_de_contrato": "Decreto 092 de 2017",
+      "n": "206171"
+     },
+     {
+      "tipo_de_contrato": "Suministros",
+      "n": "139040"
+     },
+     {
+      "tipo_de_contrato": "Compraventa",
+      "n": "112118"
+     },
+     {
+      "tipo_de_contrato": "Obra",
+      "n": "51205"
+     },
+     {
+      "tipo_de_contrato": "Arrendamiento de inmuebles",
+      "n": "45282"
+     },
+     {
+      "tipo_de_contrato": "Interventoría",
+      "n": "12817"
+     },
+     {
+      "tipo_de_contrato": "Comodato",
+      "n": "12437"
+     },
+     {
+      "tipo_de_contrato": "Consultoría",
+      "n": "11273"
+     },
+     {
+      "tipo_de_contrato": "Seguros",
+      "n": "10502"
+     },
+     {
+      "tipo_de_contrato": "Arrendamiento de muebles",
+      "n": "2137"
+     },
+     {
+      "tipo_de_contrato": "Acuerdo Marco de Precios",
+      "n": "1201"
+     },
+     {
+      "tipo_de_contrato": "Servicios financieros",
+      "n": "1161"
+     },
+     {
+      "tipo_de_contrato": "Operaciones de Crédito Público",
+      "n": "780"
+     },
+     {
+      "tipo_de_contrato": "Venta muebles",
+      "n": "485"
+     },
+     {
+      "tipo_de_contrato": "Asociación Público Privada",
+      "n": "485"
+     },
+     {
+      "tipo_de_contrato": "Negocio fiduciario",
+      "n": "228"
+     },
+     {
+      "tipo_de_contrato": "Comisión",
+      "n": "213"
+     },
+     {
+      "tipo_de_contrato": "Concesión",
+      "n": "195"
+     },
+     {
+      "tipo_de_contrato": "No Especificado",
+      "n": "127"
+     },
+     {
+      "tipo_de_contrato": "No Definido",
+      "n": "89"
+     },
+     {
+      "tipo_de_contrato": "Venta inmuebles",
+      "n": "71"
+     },
+     {
+      "tipo_de_contrato": "Acuerdo de cooperación",
+      "n": "15"
+     }
+    ],
+    "n_mero_de_documento_ordenador_del_gasto": [
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "No definido",
+      "n": "1616788"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "35264386",
+      "n": "28461"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "44002042",
+      "n": "24977"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "32774806",
+      "n": "24678"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "43554332",
+      "n": "21243"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "31974731",
+      "n": "17146"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "40020311",
+      "n": "17141"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "98540260",
+      "n": "15023"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "21873758",
+      "n": "14465"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "1010168653",
+      "n": "14244"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "63366158",
+      "n": "12575"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "1017130930",
+      "n": "11774"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "14838634",
+      "n": "11050"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "76327158",
+      "n": "10998"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "45523791",
+      "n": "10784"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "66881897",
+      "n": "10770"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "1151946937",
+      "n": "10521"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "1051669715",
+      "n": "10290"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "15385877",
+      "n": "10007"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "51975477",
+      "n": "9550"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "4208570",
+      "n": "9541"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "85457153",
+      "n": "9150"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "65694118",
+      "n": "8876"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "1055834738",
+      "n": "8859"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "73581599",
+      "n": "8693"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "49768159",
+      "n": "8687"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "6765994",
+      "n": "8534"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "1128452704",
+      "n": "8528"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "57462212",
+      "n": "8446"
+     },
+     {
+      "n_mero_de_documento_ordenador_del_gasto": "10534142",
+      "n": "8356"
+     }
+    ],
+    "entidad_centralizada": [
+     {
+      "entidad_centralizada": "Centralizada",
+      "n": "4626775"
+     },
+     {
+      "entidad_centralizada": "Descentralizada",
+      "n": "1117906"
+     }
+    ],
+    "tipo_de_documento_ordenador_de_pago": [
+     {
+      "tipo_de_documento_ordenador_de_pago": "No definido",
+      "n": "4735009"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Cédula de Ciudadanía",
+      "n": "970336"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Cédula de Extranjería",
+      "n": "13138"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "NIT",
+      "n": "11759"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Otro",
+      "n": "10033"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Citizenship Identification",
+      "n": "2871"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Tarjeta de Identidad",
+      "n": "764"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Permiso especial de permanencia",
+      "n": "625"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Other",
+      "n": "119"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Pasaporte",
+      "n": "22"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "VAT",
+      "n": "3"
+     },
+     {
+      "tipo_de_documento_ordenador_de_pago": "Foreigner Identification",
+      "n": "2"
+     }
+    ],
+    "rama": [
+     {
+      "rama": "Ejecutivo",
+      "n": "4690577"
+     },
+     {
+      "rama": "Corporación Autónoma",
+      "n": "965536"
+     },
+     {
+      "rama": "Legislativo",
+      "n": "46736"
+     },
+     {
+      "rama": "Judicial",
+      "n": "41813"
+     },
+     {
+      "rama": "No Definido",
+      "n": "19"
+     }
+    ]
+   },
+   "por_anio": [
+    {
+     "anio": "2015",
+     "n": "10"
+    },
+    {
+     "anio": "2016",
+     "n": "1340"
+    },
+    {
+     "anio": "2017",
+     "n": "22224"
+    },
+    {
+     "anio": "2018",
+     "n": "142586"
+    },
+    {
+     "anio": "2019",
+     "n": "142090"
+    },
+    {
+     "anio": "2020",
+     "n": "356623"
+    },
+    {
+     "anio": "2021",
+     "n": "560441"
+    },
+    {
+     "anio": "2022",
+     "n": "707734"
+    },
+    {
+     "anio": "2023",
+     "n": "835394"
+    },
+    {
+     "anio": "2024",
+     "n": "881937"
+    },
+    {
+     "anio": "2025",
+     "n": "1017007"
+    },
+    {
+     "anio": "2026",
+     "n": "1010674"
+    },
+    {
+     "n": "66621"
+    }
+   ],
+   "campo_fecha": "fecha_de_firma",
+   "segundos_por_anio": 10.0
+  },
+  "tauh-5jvn": {
+   "nombre": "SECOP I - Proponentes",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "id_proceso",
+     "nombre": "ID Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_doc_proponente",
+     "nombre": "Tipo Doc Proponente",
+     "tipo": "text"
+    },
+    {
+     "campo": "num_doc_proponente",
+     "nombre": "Num Doc Proponente",
+     "tipo": "text"
+    },
+    {
+     "campo": "digito_verificaci_n_proponente",
+     "nombre": "Digito Verificación Proponente",
+     "tipo": "text"
+    },
+    {
+     "campo": "proponente",
+     "nombre": "Proponente",
+     "tipo": "text"
+    },
+    {
+     "campo": "calificacion",
+     "nombre": "Calificacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "adjudicado",
+     "nombre": "Adjudicado",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_adjudicacion",
+     "nombre": "ID Adjudicacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "numero_contrato",
+     "nombre": "Numero Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_publicacion_del_proceso",
+     "nombre": "Fecha Publicacion del Proceso",
+     "tipo": "calendar_date"
+    }
+   ],
+   "valores": {}
+  },
+  "f789-7hwg": {
+   "nombre": "SECOP I - Procesos de Compra Pública",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "uid",
+     "nombre": "UID",
+     "tipo": "text"
+    },
+    {
+     "campo": "anno_cargue_secop",
+     "nombre": "Anno Cargue SECOP",
+     "tipo": "number"
+    },
+    {
+     "campo": "anno_firma_contrato",
+     "nombre": "Anno Firma Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "nivel_entidad",
+     "nombre": "Nivel Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "orden_entidad",
+     "nombre": "Orden Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_entidad",
+     "nombre": "Nombre Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "nit_de_la_entidad",
+     "nombre": "NIT de la Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "c_digo_de_la_entidad",
+     "nombre": "Código de la Entidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "id_modalidad",
+     "nombre": "ID Modalidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "modalidad_de_contratacion",
+     "nombre": "Modalidad de Contratacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "estado_del_proceso",
+     "nombre": "Estado del Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "causal_de_otras_formas_de",
+     "nombre": "Causal de Otras formas de Contratacion Directa",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_regimen_de_contratacion",
+     "nombre": "ID Regimen de Contratacion",
+     "tipo": "number"
+    },
+    {
+     "campo": "nombre_regimen_de_contratacion",
+     "nombre": "Nombre Regimen de Contratacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_objeto_a_contratar",
+     "nombre": "ID Objeto a Contratar",
+     "tipo": "number"
+    },
+    {
+     "campo": "objeto_a_contratar",
+     "nombre": "Objeto a Contratar",
+     "tipo": "text"
+    },
+    {
+     "campo": "detalle_del_objeto_a_contratar",
+     "nombre": "Detalle del Objeto a Contratar",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_contrato",
+     "nombre": "Tipo De Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipio_de_obtencion",
+     "nombre": "Municipio de Obtencion",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipio_de_entrega",
+     "nombre": "Municipio de Entrega",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipios_ejecucion",
+     "nombre": "Municipios Ejecucion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_de_cargue_en_el_secop",
+     "nombre": "Fecha de Cargue en el SECOP",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "numero_de_constancia",
+     "nombre": "Numero de Constancia",
+     "tipo": "text"
+    },
+    {
+     "campo": "numero_de_proceso",
+     "nombre": "Numero de Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "numero_de_contrato",
+     "nombre": "Numero de Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "cuantia_proceso",
+     "nombre": "Cuantia Proceso",
+     "tipo": "number"
+    },
+    {
+     "campo": "id_grupo",
+     "nombre": "ID Grupo",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_grupo",
+     "nombre": "Nombre Grupo",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_familia",
+     "nombre": "ID Familia",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_familia",
+     "nombre": "Nombre Familia",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_clase",
+     "nombre": "ID Clase",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_clase",
+     "nombre": "Nombre Clase",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_adjudicacion",
+     "nombre": "ID Adjudicacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_identifi_del_contratista",
+     "nombre": "Tipo Identifi del Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "identificacion_del_contratista",
+     "nombre": "Identificacion del Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "nom_razon_social_contratista",
+     "nombre": "Nom Razon Social Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "dpto_y_muni_contratista",
+     "nombre": "Dpto y Muni Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_doc_representante_legal",
+     "nombre": "Tipo Doc Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "identific_representante_legal",
+     "nombre": "Identific Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_del_represen_legal",
+     "nombre": "Nombre del Represen Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_de_firma_del_contrato",
+     "nombre": "Fecha de Firma del Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_ini_ejec_contrato",
+     "nombre": "Fecha Ini Ejec Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "plazo_de_ejec_del_contrato",
+     "nombre": "Plazo de Ejec del Contrato",
+     "tipo": "number"
+    },
+    {
+     "campo": "rango_de_ejec_del_contrato",
+     "nombre": "Rango de Ejec del Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "tiempo_adiciones_en_dias",
+     "nombre": "Tiempo Adiciones en Dias",
+     "tipo": "number"
+    },
+    {
+     "campo": "tiempo_adiciones_en_meses",
+     "nombre": "Tiempo Adiciones en Meses",
+     "tipo": "number"
+    },
+    {
+     "campo": "fecha_fin_ejec_contrato",
+     "nombre": "Fecha Fin Ejec Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "compromiso_presupuestal",
+     "nombre": "Compromiso Presupuestal",
+     "tipo": "text"
+    },
+    {
+     "campo": "cuantia_contrato",
+     "nombre": "Cuantia Contrato",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_total_de_adiciones",
+     "nombre": "Valor Total de Adiciones",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_contrato_con_adiciones",
+     "nombre": "Valor Contrato con Adiciones",
+     "tipo": "number"
+    },
+    {
+     "campo": "objeto_del_contrato_a_la",
+     "nombre": "Objeto del Contrato a la Firma",
+     "tipo": "text"
+    },
+    {
+     "campo": "proponentes_seleccionados",
+     "nombre": "Proponentes Seleccionados",
+     "tipo": "text"
+    },
+    {
+     "campo": "calificacion_definitiva",
+     "nombre": "Calificacion Definitiva",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_sub_unidad_ejecutora",
+     "nombre": "ID Sub Unidad Ejecutora",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_sub_unidad_ejecutora",
+     "nombre": "Nombre Sub Unidad Ejecutora",
+     "tipo": "text"
+    },
+    {
+     "campo": "ruta_proceso_en_secop_i",
+     "nombre": "Ruta Proceso en SECOP I",
+     "tipo": "url"
+    },
+    {
+     "campo": "moneda",
+     "nombre": "Moneda",
+     "tipo": "text"
+    },
+    {
+     "campo": "es_postconflicto",
+     "nombre": "Es PostConflicto",
+     "tipo": "number"
+    },
+    {
+     "campo": "marcacion_adiciones",
+     "nombre": "Marcacion Adiciones",
+     "tipo": "number"
+    },
+    {
+     "campo": "posicion_rubro",
+     "nombre": "Posicion Rubro",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_rubro",
+     "nombre": "Nombre Rubro",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_rubro",
+     "nombre": "Valor Rubro",
+     "tipo": "number"
+    },
+    {
+     "campo": "sexo_replegal",
+     "nombre": "Sexo RepLegal",
+     "tipo": "text"
+    },
+    {
+     "campo": "pilar_acuerdo_paz",
+     "nombre": "Pilar Acuerdo Paz",
+     "tipo": "text"
+    },
+    {
+     "campo": "punto_acuerdo_paz",
+     "nombre": "Punto Acuerdo Paz",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipio_entidad",
+     "nombre": "Municipio Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "departamento_entidad",
+     "nombre": "Departamento Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "ultima_actualizacion",
+     "nombre": "Ultima Actualizacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_liquidacion",
+     "nombre": "Fecha Liquidacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "cumpledecreto248",
+     "nombre": "Cumple Decreto 248",
+     "tipo": "text"
+    },
+    {
+     "campo": "incluyebienesdecreto248",
+     "nombre": "IncluyeBienesDecreto248",
+     "tipo": "text"
+    },
+    {
+     "campo": "cumple_sentencia_t302",
+     "nombre": "Cumple Sentencia T302",
+     "tipo": "text"
+    },
+    {
+     "campo": "es_mipyme",
+     "nombre": "Es MiPyme",
+     "tipo": "text"
+    },
+    {
+     "campo": "tama_o_mipyme",
+     "nombre": "Tamaño Mipyme",
+     "tipo": "text"
+    },
+    {
+     "campo": "codigo_bpin",
+     "nombre": "Codigo BPIN",
+     "tipo": "text"
+    },
+    {
+     "campo": "destino_gasto",
+     "nombre": "Destino gasto",
+     "tipo": "text"
+    },
+    {
+     "campo": "pliegos_tipo",
+     "nombre": "Pliegos tipo",
+     "tipo": "text"
+    },
+    {
+     "campo": "sector_pliegos_tipo",
+     "nombre": "Sector pliegos tipo",
+     "tipo": "text"
+    }
+   ],
+   "valores": {
+    "modalidad_de_contratacion": [
+     {
+      "modalidad_de_contratacion": "Contratación Directa (Ley 1150 de 2007)",
+      "n": "3089534"
+     },
+     {
+      "modalidad_de_contratacion": "Régimen Especial",
+      "n": "2418956"
+     },
+     {
+      "modalidad_de_contratacion": "Contratación Mínima Cuantía",
+      "n": "657385"
+     },
+     {
+      "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "n": "103761"
+     },
+     {
+      "modalidad_de_contratacion": "Contratos y convenios con más de dos partes",
+      "n": "95799"
+     },
+     {
+      "modalidad_de_contratacion": "Subasta",
+      "n": "47713"
+     },
+     {
+      "modalidad_de_contratacion": "Concurso de Méritos Abierto",
+      "n": "33018"
+     },
+     {
+      "modalidad_de_contratacion": "Licitación Pública",
+      "n": "23465"
+     },
+     {
+      "modalidad_de_contratacion": "Licitación obra pública",
+      "n": "22193"
+     },
+     {
+      "modalidad_de_contratacion": "Asociación Público Privada",
+      "n": "1398"
+     },
+     {
+      "modalidad_de_contratacion": "Selección Abreviada servicios de Salud",
+      "n": "1305"
+     },
+     {
+      "modalidad_de_contratacion": "Selección Abreviada del literal h del numeral 2 del artículo 2 de la Ley 1150 de 2007",
+      "n": "1033"
+     },
+     {
+      "modalidad_de_contratacion": "Concurso de Méritos con Lista Corta",
+      "n": "174"
+     },
+     {
+      "modalidad_de_contratacion": "Concurso de diseño Arquitectónico",
+      "n": "161"
+     },
+     {
+      "modalidad_de_contratacion": "Iniciativa Privada sin recursos públicos",
+      "n": "124"
+     }
+    ],
+    "orden_entidad": [
+     {
+      "orden_entidad": "TERRITORIAL DEPARTAMENTAL DESCENTRALIZADO",
+      "n": "2031890"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 6",
+      "n": "1877938"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 2",
+      "n": "544975"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DEPARTAMENTAL CENTRALIZADO",
+      "n": "538806"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 1",
+      "n": "402068"
+     },
+     {
+      "orden_entidad": "NACIONAL DESCENTRALIZADO",
+      "n": "295982"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 5",
+      "n": "199624"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 4",
+      "n": "182322"
+     },
+     {
+      "orden_entidad": "NACIONAL CENTRALIZADO",
+      "n": "154154"
+     },
+     {
+      "orden_entidad": "DISTRITO CAPITAL",
+      "n": "153672"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 3",
+      "n": "85982"
+     },
+     {
+      "orden_entidad": "No Definido",
+      "n": "28367"
+     },
+     {
+      "orden_entidad": "AREA METROPOLITANA",
+      "n": "239"
+     }
+    ],
+    "id_modalidad": [
+     {
+      "id_modalidad": "12",
+      "n": "3089534"
+     },
+     {
+      "id_modalidad": "4",
+      "n": "2418956"
+     },
+     {
+      "id_modalidad": "13",
+      "n": "657385"
+     },
+     {
+      "id_modalidad": "11",
+      "n": "103761"
+     },
+     {
+      "id_modalidad": "22",
+      "n": "95799"
+     },
+     {
+      "id_modalidad": "9",
+      "n": "47713"
+     },
+     {
+      "id_modalidad": "15",
+      "n": "33018"
+     },
+     {
+      "id_modalidad": "1",
+      "n": "23465"
+     },
+     {
+      "id_modalidad": "21",
+      "n": "22193"
+     },
+     {
+      "id_modalidad": "19",
+      "n": "1398"
+     },
+     {
+      "id_modalidad": "17",
+      "n": "1305"
+     },
+     {
+      "id_modalidad": "18",
+      "n": "1033"
+     },
+     {
+      "id_modalidad": "10",
+      "n": "174"
+     },
+     {
+      "id_modalidad": "23",
+      "n": "161"
+     },
+     {
+      "id_modalidad": "20",
+      "n": "124"
+     }
+    ],
+    "nivel_entidad": [
+     {
+      "nivel_entidad": "TERRITORIAL",
+      "n": "6052932"
+     },
+     {
+      "nivel_entidad": "NACIONAL",
+      "n": "414759"
+     },
+     {
+      "nivel_entidad": "No Definido",
+      "n": "28328"
+     }
+    ],
+    "tipo_de_contrato": [
+     {
+      "tipo_de_contrato": "Prestación de Servicios",
+      "n": "4823280"
+     },
+     {
+      "tipo_de_contrato": "Suministro",
+      "n": "812198"
+     },
+     {
+      "tipo_de_contrato": "Otro Tipo de Contrato",
+      "n": "276376"
+     },
+     {
+      "tipo_de_contrato": "Compraventa",
+      "n": "242309"
+     },
+     {
+      "tipo_de_contrato": "Obra",
+      "n": "192582"
+     },
+     {
+      "tipo_de_contrato": "Arrendamiento",
+      "n": "56185"
+     },
+     {
+      "tipo_de_contrato": "Consultoría",
+      "n": "41351"
+     },
+     {
+      "tipo_de_contrato": "Interventoría",
+      "n": "31704"
+     },
+     {
+      "tipo_de_contrato": "Comodato",
+      "n": "8052"
+     },
+     {
+      "tipo_de_contrato": "No Definido",
+      "n": "4005"
+     },
+     {
+      "tipo_de_contrato": "Acuerdo Marco",
+      "n": "2704"
+     },
+     {
+      "tipo_de_contrato": "Crédito",
+      "n": "2500"
+     },
+     {
+      "tipo_de_contrato": "Concesión",
+      "n": "1551"
+     },
+     {
+      "tipo_de_contrato": "Fiducia",
+      "n": "1011"
+     },
+     {
+      "tipo_de_contrato": "Agregación de Demanda",
+      "n": "211"
+     }
+    ],
+    "estado_del_proceso": [
+     {
+      "estado_del_proceso": "Celebrado",
+      "n": "3985545"
+     },
+     {
+      "estado_del_proceso": "Liquidado",
+      "n": "1718722"
+     },
+     {
+      "estado_del_proceso": "Convocado",
+      "n": "481864"
+     },
+     {
+      "estado_del_proceso": "Terminado sin Liquidar",
+      "n": "191956"
+     },
+     {
+      "estado_del_proceso": "Terminado Anormalmente después de Convocado",
+      "n": "84223"
+     },
+     {
+      "estado_del_proceso": "Adjudicado",
+      "n": "22903"
+     },
+     {
+      "estado_del_proceso": "Descartado",
+      "n": "7863"
+     },
+     {
+      "estado_del_proceso": "Borrador",
+      "n": "2797"
+     },
+     {
+      "estado_del_proceso": "Finalizado el plazo para manifestaciones de interés",
+      "n": "67"
+     },
+     {
+      "estado_del_proceso": "Publicación para manifestaciones de interés",
+      "n": "57"
+     },
+     {
+      "estado_del_proceso": "Expresión de Interés",
+      "n": "16"
+     },
+     {
+      "estado_del_proceso": "Lista Corta",
+      "n": "6"
+     }
+    ]
+   },
+   "por_anio": [
+    {
+     "anio": "2000",
+     "n": "6"
+    },
+    {
+     "anio": "2001",
+     "n": "4"
+    },
+    {
+     "anio": "2002",
+     "n": "9"
+    },
+    {
+     "anio": "2003",
+     "n": "4"
+    },
+    {
+     "anio": "2004",
+     "n": "11"
+    },
+    {
+     "anio": "2005",
+     "n": "12"
+    },
+    {
+     "anio": "2006",
+     "n": "12"
+    },
+    {
+     "anio": "2007",
+     "n": "35"
+    },
+    {
+     "anio": "2008",
+     "n": "990"
+    },
+    {
+     "anio": "2009",
+     "n": "422"
+    },
+    {
+     "anio": "2010",
+     "n": "479"
+    },
+    {
+     "anio": "2011",
+     "n": "219"
+    },
+    {
+     "anio": "2012",
+     "n": "365"
+    },
+    {
+     "anio": "2013",
+     "n": "749"
+    },
+    {
+     "anio": "2014",
+     "n": "995"
+    },
+    {
+     "anio": "2015",
+     "n": "3130"
+    },
+    {
+     "anio": "2016",
+     "n": "15202"
+    },
+    {
+     "anio": "2017",
+     "n": "95345"
+    },
+    {
+     "anio": "2018",
+     "n": "1049546"
+    },
+    {
+     "anio": "2019",
+     "n": "1144835"
+    },
+    {
+     "anio": "2020",
+     "n": "960769"
+    },
+    {
+     "anio": "2021",
+     "n": "965667"
+    },
+    {
+     "anio": "2022",
+     "n": "604378"
+    },
+    {
+     "anio": "2023",
+     "n": "337405"
+    },
+    {
+     "anio": "2024",
+     "n": "288928"
+    },
+    {
+     "anio": "2025",
+     "n": "267869"
+    },
+    {
+     "anio": "2026",
+     "n": "207359"
+    },
+    {
+     "anio": "2075",
+     "n": "1"
+    },
+    {
+     "anio": "2078",
+     "n": "1"
+    },
+    {
+     "anio": "2079",
+     "n": "1"
+    },
+    {
+     "anio": "2087",
+     "n": "2"
+    },
+    {
+     "anio": "2088",
+     "n": "1"
+    },
+    {
+     "anio": "2093",
+     "n": "1"
+    },
+    {
+     "anio": "2094",
+     "n": "2"
+    },
+    {
+     "anio": "2095",
+     "n": "1"
+    },
+    {
+     "anio": "2096",
+     "n": "6"
+    },
+    {
+     "anio": "2097",
+     "n": "4"
+    },
+    {
+     "anio": "2098",
+     "n": "2"
+    },
+    {
+     "anio": "2099",
+     "n": "3"
+    },
+    {
+     "n": "551249"
+    }
+   ],
+   "campo_fecha": "fecha_de_firma_del_contrato",
+   "segundos_por_anio": 2.2
+  },
+  "7fix-nd37": {
+   "nombre": "SECOP I - Adiciones",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "id_adjudicacion",
+     "nombre": "Id_Adjudicacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "adicion_en_valor",
+     "nombre": "Adicion En Valor",
+     "tipo": "number"
+    },
+    {
+     "campo": "adicion_en_dias",
+     "nombre": "Adicion en Dias",
+     "tipo": "number"
+    },
+    {
+     "campo": "adicion_en_meses",
+     "nombre": "Adicion en Meses",
+     "tipo": "number"
+    },
+    {
+     "campo": "fecha_firma",
+     "nombre": "Fecha Firma",
+     "tipo": "calendar_date"
+    }
+   ],
+   "valores": {},
+   "por_anio": [
+    {
+     "anio": "2000",
+     "n": "29"
+    },
+    {
+     "anio": "2001",
+     "n": "7"
+    },
+    {
+     "anio": "2002",
+     "n": "3"
+    },
+    {
+     "anio": "2003",
+     "n": "10"
+    },
+    {
+     "anio": "2004",
+     "n": "27"
+    },
+    {
+     "anio": "2005",
+     "n": "546"
+    },
+    {
+     "anio": "2006",
+     "n": "901"
+    },
+    {
+     "anio": "2007",
+     "n": "2942"
+    },
+    {
+     "anio": "2008",
+     "n": "7507"
+    },
+    {
+     "anio": "2009",
+     "n": "11819"
+    },
+    {
+     "anio": "2010",
+     "n": "14751"
+    },
+    {
+     "anio": "2011",
+     "n": "21219"
+    },
+    {
+     "anio": "2012",
+     "n": "45837"
+    },
+    {
+     "anio": "2013",
+     "n": "69154"
+    },
+    {
+     "anio": "2014",
+     "n": "129505"
+    },
+    {
+     "anio": "2015",
+     "n": "143469"
+    },
+    {
+     "anio": "2016",
+     "n": "143833"
+    },
+    {
+     "anio": "2017",
+     "n": "171019"
+    },
+    {
+     "anio": "2018",
+     "n": "181756"
+    },
+    {
+     "anio": "2019",
+     "n": "172522"
+    },
+    {
+     "anio": "2020",
+     "n": "133282"
+    },
+    {
+     "anio": "2021",
+     "n": "96885"
+    },
+    {
+     "anio": "2022",
+     "n": "65818"
+    },
+    {
+     "anio": "2023",
+     "n": "32996"
+    },
+    {
+     "anio": "2024",
+     "n": "22178"
+    },
+    {
+     "anio": "2025",
+     "n": "21372"
+    },
+    {
+     "anio": "2026",
+     "n": "21354"
+    },
+    {
+     "anio": "2027",
+     "n": "1"
+    },
+    {
+     "anio": "2036",
+     "n": "2"
+    },
+    {
+     "anio": "2050",
+     "n": "2"
+    },
+    {
+     "anio": "2058",
+     "n": "1"
+    },
+    {
+     "anio": "2066",
+     "n": "1"
+    },
+    {
+     "anio": "2091",
+     "n": "1"
+    },
+    {
+     "anio": "2092",
+     "n": "1"
+    },
+    {
+     "anio": "2095",
+     "n": "2"
+    },
+    {
+     "anio": "2097",
+     "n": "3"
+    },
+    {
+     "anio": "2098",
+     "n": "6"
+    },
+    {
+     "anio": "2099",
+     "n": "6"
+    }
+   ],
+   "campo_fecha": "fecha_firma",
+   "segundos_por_anio": 1.9
+  },
+  "prdx-nxyp": {
+   "nombre": "SECOP I - PAA Encabezado",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "identificador_paa",
+     "nombre": "Identificador PAA",
+     "tipo": "text"
+    },
+    {
+     "campo": "codigo_entidad",
+     "nombre": "Codigo Entidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "nombre_entidad",
+     "nombre": "Nombre Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "nit_entidad",
+     "nombre": "NIT Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "anno_paa",
+     "nombre": "Anno PAA",
+     "tipo": "text"
+    },
+    {
+     "campo": "direccion_entidad",
+     "nombre": "Direccion Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "telefono_entidad",
+     "nombre": "Telefono Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "mision_y_vision",
+     "nombre": "Mision y Vision",
+     "tipo": "text"
+    },
+    {
+     "campo": "perspectiva_estrategica",
+     "nombre": "Perspectiva Estrategica",
+     "tipo": "text"
+    },
+    {
+     "campo": "info_contacto",
+     "nombre": "Info Contacto",
+     "tipo": "text"
+    },
+    {
+     "campo": "ppto_total",
+     "nombre": "Ppto total",
+     "tipo": "text"
+    },
+    {
+     "campo": "limite_menor_cuantia",
+     "nombre": "Limite Menor Cuantia",
+     "tipo": "text"
+    },
+    {
+     "campo": "limite_minima_cuantia",
+     "nombre": "Limite Minima Cuantia",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_ultima_actualizacion",
+     "nombre": "Fecha Ultima Actualizacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_cargue",
+     "nombre": "Fecha Cargue",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "municipio_paa",
+     "nombre": "Municipio PAA",
+     "tipo": "text"
+    },
+    {
+     "campo": "departamento_paa",
+     "nombre": "Departamento PAA",
+     "tipo": "text"
+    },
+    {
+     "campo": "localidad_paa",
+     "nombre": "Localidad PAA",
+     "tipo": "text"
+    },
+    {
+     "campo": "codigo_municipio",
+     "nombre": "Codigo Municipio",
+     "tipo": "text"
+    }
+   ],
+   "valores": {}
+  },
+  "azeg-sgqg": {
+   "nombre": "SECOP I - PAA Detalle",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "id",
+     "nombre": "ID",
+     "tipo": "number"
+    },
+    {
+     "campo": "codigo_unspsc",
+     "nombre": "Codigo UNSPSC",
+     "tipo": "text"
+    },
+    {
+     "campo": "descripcio_item",
+     "nombre": "Descripcion Item",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_inicio",
+     "nombre": "Fecha Inicio",
+     "tipo": "text"
+    },
+    {
+     "campo": "duracion_estimada",
+     "nombre": "Duracion Estimada",
+     "tipo": "text"
+    },
+    {
+     "campo": "modalidad",
+     "nombre": "Modalidad Seleccion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fuente_de_recursos",
+     "nombre": "Fuente de Recursos",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_estimado",
+     "nombre": "Valor Estimado",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_estimado_vig_actual",
+     "nombre": "Valor Estimado Vig Actual",
+     "tipo": "text"
+    },
+    {
+     "campo": "requiere_vigencias_futuras",
+     "nombre": "Requiere Vigencias Futuras",
+     "tipo": "text"
+    },
+    {
+     "campo": "contacto_responsable_adquisicion",
+     "nombre": "Contacto Responsable Adquisicion",
+     "tipo": "text"
+    },
+    {
+     "campo": "idpaa",
+     "nombre": "IDPAA",
+     "tipo": "number"
+    }
+   ],
+   "valores": {
+    "modalidad": [
+     {
+      "modalidad": "CONTRATACIONDIRECTA",
+      "n": "185974"
+     },
+     {
+      "modalidad": "CONTRATACIONMINIMACUANTIA",
+      "n": "84537"
+     },
+     {
+      "modalidad": "CONTRATACION DIRECTA",
+      "n": "40344"
+     },
+     {
+      "modalidad": "MINIMA CUANTIA",
+      "n": "23024"
+     },
+     {
+      "modalidad": "SELECCIONABREVIADA",
+      "n": "22133"
+     },
+     {
+      "modalidad": "CONTRATACIN DIRECTA",
+      "n": "18631"
+     },
+     {
+      "modalidad": "Contratacin Directa",
+      "n": "17089"
+     },
+     {
+      "modalidad": "DIRECTA",
+      "n": "16708"
+     },
+     {
+      "modalidad": "No Definido",
+      "n": "10247"
+     },
+     {
+      "modalidad": "REGIMENESPECIAL",
+      "n": "9029"
+     },
+     {
+      "modalidad": "MNIMA CUANTA",
+      "n": "7570"
+     },
+     {
+      "modalidad": "Contratacion Directa",
+      "n": "7094"
+     },
+     {
+      "modalidad": "Directa",
+      "n": "6885"
+     },
+     {
+      "modalidad": "Contratacin directa",
+      "n": "5979"
+     },
+     {
+      "modalidad": "LICITACION",
+      "n": "5638"
+     },
+     {
+      "modalidad": "Minima Cuantia",
+      "n": "5529"
+     },
+     {
+      "modalidad": "Mnima Cuanta",
+      "n": "5326"
+     },
+     {
+      "modalidad": "SELECCIN ABREVIADA",
+      "n": "4057"
+     },
+     {
+      "modalidad": "SUBASTA",
+      "n": "3997"
+     },
+     {
+      "modalidad": "minima cuantia",
+      "n": "3750"
+     },
+     {
+      "modalidad": "contratacion directa",
+      "n": "3682"
+     },
+     {
+      "modalidad": "CONTRATOS Y CONVENIOS CON MAS DE DOS PARTES",
+      "n": "3276"
+     },
+     {
+      "modalidad": "Contratacin Directa Ley 1150 de 2007",
+      "n": "3173"
+     },
+     {
+      "modalidad": "LICITACION OBRA PUBLICA",
+      "n": "3008"
+     },
+     {
+      "modalidad": "MENOR CUANTIA",
+      "n": "2889"
+     },
+     {
+      "modalidad": "Minima cuantia",
+      "n": "2756"
+     },
+     {
+      "modalidad": "LICITACION PUBLICA",
+      "n": "2526"
+     },
+     {
+      "modalidad": "Contratacion directa",
+      "n": "2372"
+     },
+     {
+      "modalidad": "Mnima cuanta",
+      "n": "2096"
+     },
+     {
+      "modalidad": "CONCURSOMERITOS",
+      "n": "1946"
+     }
+    ]
+   }
+  },
+  "36vw-pbq2": {
+   "nombre": "SECOP I - Modificaciones a Procesos",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "id_proceso",
+     "nombre": "ID Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_modificacion",
+     "nombre": "ID Modificacion",
+     "tipo": "number"
+    },
+    {
+     "campo": "fecha_modificacion",
+     "nombre": "Fecha Modificacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "campo_modificado",
+     "nombre": "Campo Modificado",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_anterior",
+     "nombre": "Valor Anterior",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_nuevo",
+     "nombre": "Valor Nuevo",
+     "tipo": "text"
+    },
+    {
+     "campo": "justificacion_cambio",
+     "nombre": "Justificacion Cambio",
+     "tipo": "text"
+    }
+   ],
+   "valores": {}
+  },
+  "u5b4-ae3s": {
+   "nombre": "SECOP I - Modificaciones a Adjudicaciones",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "id_adjudicacion",
+     "nombre": "ID Adjudicacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_modificacion",
+     "nombre": "ID Modificacion",
+     "tipo": "number"
+    },
+    {
+     "campo": "fecha_modificacion",
+     "nombre": "Fecha Modificacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "campo_modificado",
+     "nombre": "Campo Modificado",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_anterior",
+     "nombre": "Valor Anterior",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_nuevo",
+     "nombre": "Valor Nuevo",
+     "tipo": "text"
+    },
+    {
+     "campo": "justificacion_cambio",
+     "nombre": "Justificacion Cambio",
+     "tipo": "text"
+    }
+   ],
+   "valores": {}
+  },
+  "ps88-5e3v": {
+   "nombre": "SECOP I - Archivos Descarga 2023-2027",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "identificador",
+     "nombre": "Identificador",
+     "tipo": "number"
+    },
+    {
+     "campo": "nombrearchivo",
+     "nombre": "Nombre Archivo",
+     "tipo": "text"
+    },
+    {
+     "campo": "descripcion",
+     "nombre": "Descripcion",
+     "tipo": "text"
+    },
+    {
+     "campo": "titulo",
+     "nombre": "Titulo",
+     "tipo": "text"
+    },
+    {
+     "campo": "extension",
+     "nombre": "Extension",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo",
+     "nombre": "Tipo",
+     "tipo": "text"
+    },
+    {
+     "campo": "tama_o",
+     "nombre": "Tamaño",
+     "tipo": "number"
+    },
+    {
+     "campo": "palabras_clave",
+     "nombre": "Palabras clave",
+     "tipo": "text"
+    },
+    {
+     "campo": "version",
+     "nombre": "Version",
+     "tipo": "number"
+    },
+    {
+     "campo": "usuario_creacion",
+     "nombre": "Usuario creacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_creacion",
+     "nombre": "Fecha creacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "usuario_ultima_modificacion",
+     "nombre": "Usuario ultima modificacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_ultima_modificacion",
+     "nombre": "Fecha ultima modificacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "codigo_entidad",
+     "nombre": "Codigo entidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "numero_de_constancia",
+     "nombre": "Numero de constancia",
+     "tipo": "text"
+    },
+    {
+     "campo": "ruta_descarga",
+     "nombre": "Ruta Descarga",
+     "tipo": "text"
+    }
+   ],
+   "valores": {}
+  },
+  "8kpz-m6cc": {
+   "nombre": "SECOP I - Archivos Descarga 2020-2022",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "identificador",
+     "nombre": "Identificador",
+     "tipo": "number"
+    },
+    {
+     "campo": "nombrearchivo",
+     "nombre": "Nombre Archivo",
+     "tipo": "text"
+    },
+    {
+     "campo": "descripcion",
+     "nombre": "Descripcion",
+     "tipo": "text"
+    },
+    {
+     "campo": "titulo",
+     "nombre": "Titulo",
+     "tipo": "text"
+    },
+    {
+     "campo": "extension",
+     "nombre": "Extension",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo",
+     "nombre": "Tipo",
+     "tipo": "text"
+    },
+    {
+     "campo": "tama_o",
+     "nombre": "Tamaño",
+     "tipo": "number"
+    },
+    {
+     "campo": "palabras_clave",
+     "nombre": "Palabras clave",
+     "tipo": "text"
+    },
+    {
+     "campo": "version",
+     "nombre": "Version",
+     "tipo": "number"
+    },
+    {
+     "campo": "usuario_creacion",
+     "nombre": "Usuario creacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_creacion",
+     "nombre": "Fecha creacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "usuario_ultima_modificacion",
+     "nombre": "Usuario ultima modificacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_ultima_modificacion",
+     "nombre": "Fecha ultima modificacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "codigo_entidad",
+     "nombre": "Codigo entidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "numero_de_constancia",
+     "nombre": "Numero de constancia",
+     "tipo": "text"
+    },
+    {
+     "campo": "ruta_descarga",
+     "nombre": "Ruta Descarga",
+     "tipo": "url"
+    }
+   ],
+   "valores": {}
+  },
+  "qddk-cgux": {
+   "nombre": "SECOP I - Procesos de Compra Pública Historico",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "uid",
+     "nombre": "UID",
+     "tipo": "text"
+    },
+    {
+     "campo": "anno_cargue_secop",
+     "nombre": "Anno Cargue SECOP",
+     "tipo": "number"
+    },
+    {
+     "campo": "anno_firma_contrato",
+     "nombre": "Anno Firma Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "nivel_entidad",
+     "nombre": "Nivel Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "orden_entidad",
+     "nombre": "Orden Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_entidad",
+     "nombre": "Nombre Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "nit_de_la_entidad",
+     "nombre": "NIT de la Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "c_digo_de_la_entidad",
+     "nombre": "Código de la Entidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "id_modalidad",
+     "nombre": "ID Modalidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "modalidad_de_contratacion",
+     "nombre": "Modalidad de Contratacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "estado_del_proceso",
+     "nombre": "Estado del Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "causal_de_otras_formas_de",
+     "nombre": "Causal de Otras formas de Contratacion Directa",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_regimen_de_contratacion",
+     "nombre": "ID Regimen de Contratacion",
+     "tipo": "number"
+    },
+    {
+     "campo": "nombre_regimen_de_contratacion",
+     "nombre": "Nombre Regimen de Contratacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_objeto_a_contratar",
+     "nombre": "ID Objeto a Contratar",
+     "tipo": "number"
+    },
+    {
+     "campo": "objeto_a_contratar",
+     "nombre": "Objeto a Contratar",
+     "tipo": "text"
+    },
+    {
+     "campo": "detalle_del_objeto_a_contratar",
+     "nombre": "Detalle del Objeto a Contratar",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_de_contrato",
+     "nombre": "Tipo De Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipio_de_obtencion",
+     "nombre": "Municipio de Obtencion",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipio_de_entrega",
+     "nombre": "Municipio de Entrega",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipios_ejecucion",
+     "nombre": "Municipios Ejecucion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_de_cargue_en_el_secop",
+     "nombre": "Fecha de Cargue en el SECOP",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "numero_de_constancia",
+     "nombre": "Numero de Constancia",
+     "tipo": "text"
+    },
+    {
+     "campo": "numero_de_proceso",
+     "nombre": "Numero de Proceso",
+     "tipo": "text"
+    },
+    {
+     "campo": "numero_de_contrato",
+     "nombre": "Numero de Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "cuantia_proceso",
+     "nombre": "Cuantia Proceso",
+     "tipo": "number"
+    },
+    {
+     "campo": "id_grupo",
+     "nombre": "ID Grupo",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_grupo",
+     "nombre": "Nombre Grupo",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_familia",
+     "nombre": "ID Familia",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_familia",
+     "nombre": "Nombre Familia",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_clase",
+     "nombre": "ID Clase",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_clase",
+     "nombre": "Nombre Clase",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_adjudicacion",
+     "nombre": "ID Adjudicacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_identifi_del_contratista",
+     "nombre": "Tipo Identifi del Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "identificacion_del_contratista",
+     "nombre": "Identificacion del Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "nom_razon_social_contratista",
+     "nombre": "Nom Razon Social Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "dpto_y_muni_contratista",
+     "nombre": "Dpto y Muni Contratista",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo_doc_representante_legal",
+     "nombre": "Tipo Doc Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "identific_representante_legal",
+     "nombre": "Identific Representante Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_del_represen_legal",
+     "nombre": "Nombre del Represen Legal",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_de_firma_del_contrato",
+     "nombre": "Fecha de Firma del Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_ini_ejec_contrato",
+     "nombre": "Fecha Ini Ejec Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "plazo_de_ejec_del_contrato",
+     "nombre": "Plazo de Ejec del Contrato",
+     "tipo": "number"
+    },
+    {
+     "campo": "rango_de_ejec_del_contrato",
+     "nombre": "Rango de Ejec del Contrato",
+     "tipo": "text"
+    },
+    {
+     "campo": "tiempo_adiciones_en_dias",
+     "nombre": "Tiempo Adiciones en Dias",
+     "tipo": "number"
+    },
+    {
+     "campo": "tiempo_adiciones_en_meses",
+     "nombre": "Tiempo Adiciones en Meses",
+     "tipo": "number"
+    },
+    {
+     "campo": "fecha_fin_ejec_contrato",
+     "nombre": "Fecha Fin Ejec Contrato",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "compromiso_presupuestal",
+     "nombre": "Compromiso Presupuestal",
+     "tipo": "text"
+    },
+    {
+     "campo": "cuantia_contrato",
+     "nombre": "Cuantia Contrato",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_total_de_adiciones",
+     "nombre": "Valor Total de Adiciones",
+     "tipo": "number"
+    },
+    {
+     "campo": "valor_contrato_con_adiciones",
+     "nombre": "Valor Contrato con Adiciones",
+     "tipo": "number"
+    },
+    {
+     "campo": "objeto_del_contrato_a_la",
+     "nombre": "Objeto del Contrato a la Firma",
+     "tipo": "text"
+    },
+    {
+     "campo": "proponentes_seleccionados",
+     "nombre": "Proponentes Seleccionados",
+     "tipo": "text"
+    },
+    {
+     "campo": "calificacion_definitiva",
+     "nombre": "Calificacion Definitiva",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_sub_unidad_ejecutora",
+     "nombre": "ID Sub Unidad Ejecutora",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_sub_unidad_ejecutora",
+     "nombre": "Nombre Sub Unidad Ejecutora",
+     "tipo": "text"
+    },
+    {
+     "campo": "ruta_proceso_en_secop_i",
+     "nombre": "Ruta Proceso en SECOP I",
+     "tipo": "url"
+    },
+    {
+     "campo": "moneda",
+     "nombre": "Moneda",
+     "tipo": "text"
+    },
+    {
+     "campo": "es_postconflicto",
+     "nombre": "Es PostConflicto",
+     "tipo": "number"
+    },
+    {
+     "campo": "marcacion_adiciones",
+     "nombre": "Marcacion Adiciones",
+     "tipo": "number"
+    },
+    {
+     "campo": "posicion_rubro",
+     "nombre": "Posicion Rubro",
+     "tipo": "text"
+    },
+    {
+     "campo": "nombre_rubro",
+     "nombre": "Nombre Rubro",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor_rubro",
+     "nombre": "Valor Rubro",
+     "tipo": "number"
+    },
+    {
+     "campo": "sexo_replegal",
+     "nombre": "Sexo RepLegal",
+     "tipo": "text"
+    },
+    {
+     "campo": "pilar_acuerdo_paz",
+     "nombre": "Pilar Acuerdo Paz",
+     "tipo": "text"
+    },
+    {
+     "campo": "punto_acuerdo_paz",
+     "nombre": "Punto Acuerdo Paz",
+     "tipo": "text"
+    },
+    {
+     "campo": "municipio_entidad",
+     "nombre": "Municipio Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "departamento_entidad",
+     "nombre": "Departamento Entidad",
+     "tipo": "text"
+    },
+    {
+     "campo": "ultima_actualizacion",
+     "nombre": "Ultima Actualizacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_liquidacion",
+     "nombre": "Fecha Liquidacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "cumpledecreto248",
+     "nombre": "Cumple Decreto 248",
+     "tipo": "text"
+    },
+    {
+     "campo": "incluyebienesdecreto248",
+     "nombre": "IncluyeBienesDecreto248",
+     "tipo": "text"
+    },
+    {
+     "campo": "cumple_sentencia_t302",
+     "nombre": "Cumple Sentencia T302",
+     "tipo": "text"
+    },
+    {
+     "campo": "es_mipyme",
+     "nombre": "Es MiPyme",
+     "tipo": "text"
+    },
+    {
+     "campo": "tama_o_mipyme",
+     "nombre": "Tamaño Mipyme",
+     "tipo": "text"
+    },
+    {
+     "campo": "codigo_bpin",
+     "nombre": "Codigo BPIN",
+     "tipo": "text"
+    },
+    {
+     "campo": "destino_gasto",
+     "nombre": "Destino gasto",
+     "tipo": "text"
+    },
+    {
+     "campo": "pliegos_tipo",
+     "nombre": "Pliegos tipo",
+     "tipo": "text"
+    },
+    {
+     "campo": "sector_pliegos_tipo",
+     "nombre": "Sector pliegos tipo",
+     "tipo": "text"
+    }
+   ],
+   "valores": {
+    "modalidad_de_contratacion": [
+     {
+      "modalidad_de_contratacion": "Contratación Directa (Ley 1150 de 2007)",
+      "n": "3117539"
+     },
+     {
+      "modalidad_de_contratacion": "Régimen Especial",
+      "n": "1317787"
+     },
+     {
+      "modalidad_de_contratacion": "Contratación Mínima Cuantía",
+      "n": "1154241"
+     },
+     {
+      "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "n": "224254"
+     },
+     {
+      "modalidad_de_contratacion": "Licitación Pública",
+      "n": "95966"
+     },
+     {
+      "modalidad_de_contratacion": "Subasta",
+      "n": "87407"
+     },
+     {
+      "modalidad_de_contratacion": "Contratación Directa Menor Cuantía",
+      "n": "50063"
+     },
+     {
+      "modalidad_de_contratacion": "Concurso de Méritos Abierto",
+      "n": "46410"
+     },
+     {
+      "modalidad_de_contratacion": "Otras Formas de Contratación Directa",
+      "n": "15358"
+     },
+     {
+      "modalidad_de_contratacion": "Concurso de Méritos con Lista Corta",
+      "n": "7626"
+     },
+     {
+      "modalidad_de_contratacion": "Selección Abreviada servicios de Salud",
+      "n": "3415"
+     },
+     {
+      "modalidad_de_contratacion": "Selección Abreviada del literal h del numeral 2 del artículo 2 de la Ley 1150 de 2007",
+      "n": "1367"
+     },
+     {
+      "modalidad_de_contratacion": "Asociación Público Privada",
+      "n": "377"
+     },
+     {
+      "modalidad_de_contratacion": "Invitación ofertas cooperativas o asociaciones de entidades territoriales",
+      "n": "295"
+     },
+     {
+      "modalidad_de_contratacion": "Concurso de Méritos con Lista Multiusos",
+      "n": "291"
+     },
+     {
+      "modalidad_de_contratacion": "Lista Multiusos",
+      "n": "134"
+     },
+     {
+      "modalidad_de_contratacion": "Iniciativa Privada sin recursos públicos",
+      "n": "17"
+     },
+     {
+      "modalidad_de_contratacion": "Licitación Pública Nacional (BM)",
+      "n": "2"
+     },
+     {
+      "modalidad_de_contratacion": "Llamado a presentar expresiones de interés",
+      "n": "1"
+     }
+    ],
+    "orden_entidad": [
+     {
+      "orden_entidad": "TERRITORIAL DEPARTAMENTAL DESCENTRALIZADO",
+      "n": "1282376"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 6",
+      "n": "1247413"
+     },
+     {
+      "orden_entidad": "NACIONAL DESCENTRALIZADO",
+      "n": "831546"
+     },
+     {
+      "orden_entidad": "NACIONAL CENTRALIZADO",
+      "n": "723240"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 2",
+      "n": "496529"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DEPARTAMENTAL CENTRALIZADO",
+      "n": "418338"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 1",
+      "n": "362101"
+     },
+     {
+      "orden_entidad": "DISTRITO CAPITAL",
+      "n": "361090"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 5",
+      "n": "156208"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 4",
+      "n": "155595"
+     },
+     {
+      "orden_entidad": "TERRITORIAL DISTRITAL MUNICIPAL NIVEL 3",
+      "n": "80968"
+     },
+     {
+      "orden_entidad": "No Definido",
+      "n": "7131"
+     },
+     {
+      "orden_entidad": "AREA METROPOLITANA",
+      "n": "15"
+     }
+    ],
+    "id_modalidad": [
+     {
+      "id_modalidad": "12",
+      "n": "3117539"
+     },
+     {
+      "id_modalidad": "4",
+      "n": "1317787"
+     },
+     {
+      "id_modalidad": "13",
+      "n": "1154241"
+     },
+     {
+      "id_modalidad": "11",
+      "n": "224254"
+     },
+     {
+      "id_modalidad": "1",
+      "n": "95966"
+     },
+     {
+      "id_modalidad": "9",
+      "n": "87407"
+     },
+     {
+      "id_modalidad": "2",
+      "n": "50063"
+     },
+     {
+      "id_modalidad": "15",
+      "n": "46410"
+     },
+     {
+      "id_modalidad": "3",
+      "n": "15358"
+     },
+     {
+      "id_modalidad": "10",
+      "n": "7626"
+     },
+     {
+      "id_modalidad": "17",
+      "n": "3415"
+     },
+     {
+      "id_modalidad": "18",
+      "n": "1367"
+     },
+     {
+      "id_modalidad": "19",
+      "n": "377"
+     },
+     {
+      "id_modalidad": "5",
+      "n": "295"
+     },
+     {
+      "id_modalidad": "14",
+      "n": "291"
+     },
+     {
+      "id_modalidad": "16",
+      "n": "134"
+     },
+     {
+      "id_modalidad": "20",
+      "n": "17"
+     },
+     {
+      "id_modalidad": "8",
+      "n": "2"
+     },
+     {
+      "id_modalidad": "6",
+      "n": "1"
+     }
+    ],
+    "nivel_entidad": [
+     {
+      "nivel_entidad": "TERRITORIAL",
+      "n": "4617580"
+     },
+     {
+      "nivel_entidad": "NACIONAL",
+      "n": "1497846"
+     },
+     {
+      "nivel_entidad": "No Definido",
+      "n": "7124"
+     }
+    ],
+    "tipo_de_contrato": [
+     {
+      "tipo_de_contrato": "Prestación de Servicios",
+      "n": "4086164"
+     },
+     {
+      "tipo_de_contrato": "Suministro",
+      "n": "809569"
+     },
+     {
+      "tipo_de_contrato": "Compraventa",
+      "n": "374392"
+     },
+     {
+      "tipo_de_contrato": "Otro Tipo de Contrato",
+      "n": "338939"
+     },
+     {
+      "tipo_de_contrato": "Obra",
+      "n": "312733"
+     },
+     {
+      "tipo_de_contrato": "Arrendamiento",
+      "n": "71101"
+     },
+     {
+      "tipo_de_contrato": "Consultoría",
+      "n": "63216"
+     },
+     {
+      "tipo_de_contrato": "Interventoría",
+      "n": "46447"
+     },
+     {
+      "tipo_de_contrato": "Comodato",
+      "n": "10443"
+     },
+     {
+      "tipo_de_contrato": "Concesión",
+      "n": "3355"
+     },
+     {
+      "tipo_de_contrato": "Crédito",
+      "n": "2356"
+     },
+     {
+      "tipo_de_contrato": "Acuerdo Marco",
+      "n": "2118"
+     },
+     {
+      "tipo_de_contrato": "Fiducia",
+      "n": "1114"
+     },
+     {
+      "tipo_de_contrato": "No Definido",
+      "n": "481"
+     },
+     {
+      "tipo_de_contrato": "Agregación de Demanda",
+      "n": "122"
+     }
+    ],
+    "estado_del_proceso": [
+     {
+      "estado_del_proceso": "Celebrado",
+      "n": "3349402"
+     },
+     {
+      "estado_del_proceso": "Liquidado",
+      "n": "1866689"
+     },
+     {
+      "estado_del_proceso": "Convocado",
+      "n": "432732"
+     },
+     {
+      "estado_del_proceso": "Terminado sin Liquidar",
+      "n": "200152"
+     },
+     {
+      "estado_del_proceso": "Terminado Anormalmente después de Convocado",
+      "n": "162494"
+     },
+     {
+      "estado_del_proceso": "Adjudicado",
+      "n": "72091"
+     },
+     {
+      "estado_del_proceso": "Descartado",
+      "n": "24230"
+     },
+     {
+      "estado_del_proceso": "Borrador",
+      "n": "13235"
+     },
+     {
+      "estado_del_proceso": "Expresión de Interés",
+      "n": "790"
+     },
+     {
+      "estado_del_proceso": "Lista Corta",
+      "n": "409"
+     },
+     {
+      "estado_del_proceso": "Invitación Cerrada",
+      "n": "291"
+     },
+     {
+      "estado_del_proceso": "Publicación para manifestaciones de interés",
+      "n": "13"
+     },
+     {
+      "estado_del_proceso": "Lista Multiusos",
+      "n": "12"
+     },
+     {
+      "estado_del_proceso": "Finalizado el plazo para manifestaciones de interés",
+      "n": "4"
+     },
+     {
+      "estado_del_proceso": "Invitación Abierta",
+      "n": "3"
+     },
+     {
+      "estado_del_proceso": "Proceso Banca Multilateral Abierto",
+      "n": "2"
+     },
+     {
+      "estado_del_proceso": "Proceso Banca Multilateral Cerrado",
+      "n": "1"
+     }
+    ]
+   },
+   "por_anio": [
+    {
+     "anio": "2000",
+     "n": "30"
+    },
+    {
+     "anio": "2001",
+     "n": "27"
+    },
+    {
+     "anio": "2002",
+     "n": "40"
+    },
+    {
+     "anio": "2003",
+     "n": "51"
+    },
+    {
+     "anio": "2004",
+     "n": "509"
+    },
+    {
+     "anio": "2005",
+     "n": "5447"
+    },
+    {
+     "anio": "2006",
+     "n": "8385"
+    },
+    {
+     "anio": "2007",
+     "n": "33022"
+    },
+    {
+     "anio": "2008",
+     "n": "101541"
+    },
+    {
+     "anio": "2009",
+     "n": "91908"
+    },
+    {
+     "anio": "2010",
+     "n": "93249"
+    },
+    {
+     "anio": "2011",
+     "n": "197974"
+    },
+    {
+     "anio": "2012",
+     "n": "455178"
+    },
+    {
+     "anio": "2013",
+     "n": "606877"
+    },
+    {
+     "anio": "2014",
+     "n": "775508"
+    },
+    {
+     "anio": "2015",
+     "n": "904172"
+    },
+    {
+     "anio": "2016",
+     "n": "1055231"
+    },
+    {
+     "anio": "2017",
+     "n": "1082827"
+    },
+    {
+     "anio": "2018",
+     "n": "3488"
+    },
+    {
+     "anio": "2019",
+     "n": "173"
+    },
+    {
+     "anio": "2020",
+     "n": "25"
+    },
+    {
+     "anio": "2021",
+     "n": "16"
+    },
+    {
+     "anio": "2022",
+     "n": "7"
+    },
+    {
+     "anio": "2023",
+     "n": "3"
+    },
+    {
+     "anio": "2024",
+     "n": "5"
+    },
+    {
+     "anio": "2025",
+     "n": "3"
+    },
+    {
+     "anio": "2026",
+     "n": "1"
+    },
+    {
+     "anio": "2044",
+     "n": "1"
+    },
+    {
+     "anio": "2076",
+     "n": "1"
+    },
+    {
+     "anio": "2086",
+     "n": "6"
+    },
+    {
+     "anio": "2088",
+     "n": "1"
+    },
+    {
+     "anio": "2090",
+     "n": "3"
+    },
+    {
+     "anio": "2091",
+     "n": "1"
+    },
+    {
+     "anio": "2092",
+     "n": "2"
+    },
+    {
+     "anio": "2093",
+     "n": "6"
+    },
+    {
+     "anio": "2094",
+     "n": "11"
+    },
+    {
+     "anio": "2095",
+     "n": "3"
+    },
+    {
+     "anio": "2096",
+     "n": "12"
+    },
+    {
+     "anio": "2097",
+     "n": "12"
+    },
+    {
+     "anio": "2098",
+     "n": "3"
+    },
+    {
+     "anio": "2099",
+     "n": "15"
+    },
+    {
+     "n": "706776"
+    }
+   ],
+   "campo_fecha": "fecha_de_firma_del_contrato",
+   "segundos_por_anio": 9.1
+  },
+  "3xwx-53wt": {
+   "nombre": "SECOP I - Origen de los Recursos",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "identificador",
+     "nombre": "Identificador",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_origen_de_los_recursos",
+     "nombre": "ID Origen de los Recursos",
+     "tipo": "text"
+    },
+    {
+     "campo": "orig_rec_nombre",
+     "nombre": "ORIG_REC_NOMBRE",
+     "tipo": "text"
+    },
+    {
+     "campo": "id_adjudicacion",
+     "nombre": "ID Adjudicacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "codigo_bpin",
+     "nombre": "Codigo BPIN",
+     "tipo": "text"
+    },
+    {
+     "campo": "anno_bpin",
+     "nombre": "Anno BPIN",
+     "tipo": "text"
+    },
+    {
+     "campo": "descripcion_otros_recursos",
+     "nombre": "Descripcion Otros Recursos",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor",
+     "nombre": "Valor",
+     "tipo": "number"
+    }
+   ],
+   "valores": {
+    "id_origen_de_los_recursos": [
+     {
+      "id_origen_de_los_recursos": "1",
+      "n": "1824403"
+     },
+     {
+      "id_origen_de_los_recursos": "5",
+      "n": "1292581"
+     },
+     {
+      "id_origen_de_los_recursos": "8",
+      "n": "869371"
+     },
+     {
+      "id_origen_de_los_recursos": "11",
+      "n": "788806"
+     },
+     {
+      "id_origen_de_los_recursos": "7",
+      "n": "431770"
+     },
+     {
+      "id_origen_de_los_recursos": "6",
+      "n": "68322"
+     },
+     {
+      "id_origen_de_los_recursos": "4",
+      "n": "26505"
+     },
+     {
+      "id_origen_de_los_recursos": "12",
+      "n": "15760"
+     },
+     {
+      "id_origen_de_los_recursos": "10",
+      "n": "14921"
+     },
+     {
+      "id_origen_de_los_recursos": "9",
+      "n": "9983"
+     },
+     {
+      "id_origen_de_los_recursos": "3",
+      "n": "1"
+     },
+     {
+      "id_origen_de_los_recursos": "2",
+      "n": "1"
+     }
+    ]
+   }
+  },
+  "y524-had9": {
+   "nombre": "PROCESOS SECOP I -II - CORPOGUAVIO",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "item",
+     "nombre": "ITEM",
+     "tipo": "number"
+    },
+    {
+     "campo": "n_mero_de_contrato",
+     "nombre": "NÚMERO DE CONTRATO",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_suscripci_n_contrato",
+     "nombre": "FECHA SUSCRIPCIÓN CONTRATO",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "cargo_del_ordenador_del_gasto",
+     "nombre": "CARGO DEL ORDENADOR DEL GASTO O SU DELEGADO",
+     "tipo": "text"
+    },
+    {
+     "campo": "cantidad_de_veces_registrado",
+     "nombre": "CANTIDAD DE VECES REGISTRADO EN EL SIRECI",
+     "tipo": "text"
+    },
+    {
+     "campo": "objeto_del_contrato",
+     "nombre": "OBJETO DEL CONTRATO",
+     "tipo": "text"
+    },
+    {
+     "campo": "modalidad_de_selecci_n",
+     "nombre": "MODALIDAD DE SELECCIÓN",
+     "tipo": "text"
+    },
+    {
+     "campo": "clase_de_contrato",
+     "nombre": "CLASE DE CONTRATO",
+     "tipo": "text"
+    },
+    {
+     "campo": "c_digo_secop",
+     "nombre": "CÓDIGO - SECOP",
+     "tipo": "text"
+    },
+    {
+     "campo": "contratista_naturaleza",
+     "nombre": "CONTRATISTA : NATURALEZA",
+     "tipo": "text"
+    },
+    {
+     "campo": "contratista_nombre_completo",
+     "nombre": "CONTRATISTA : NOMBRE COMPLETO",
+     "tipo": "text"
+    },
+    {
+     "campo": "garant_as_riesgos_asegurados",
+     "nombre": "GARANTÍAS : RIESGOS ASEGURADOS",
+     "tipo": "text"
+    },
+    {
+     "campo": "garant_as_fecha_de_expedici",
+     "nombre": "GARANTÍAS : FECHA DE EXPEDICIÓN DE GARANTÍAS",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "tipo_de_seguimiento",
+     "nombre": "TIPO DE SEGUIMIENTO",
+     "tipo": "text"
+    },
+    {
+     "campo": "supervisor_tipo_identificaci",
+     "nombre": "SUPERVISOR : TIPO IDENTIFICACIÓN",
+     "tipo": "text"
+    },
+    {
+     "campo": "supervisor_n_mero_de_c_dula",
+     "nombre": "SUPERVISOR : NÚMERO DE CÉDULA o RUT",
+     "tipo": "number"
+    },
+    {
+     "campo": "supervisor_nombre_completo",
+     "nombre": "SUPERVISOR : NOMBRE COMPLETO",
+     "tipo": "text"
+    },
+    {
+     "campo": "plazo_del_contrato",
+     "nombre": "PLAZO DEL CONTRATO",
+     "tipo": "number"
+    },
+    {
+     "campo": "adiciones",
+     "nombre": "ADICIONES",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_inicio_contrato",
+     "nombre": "FECHA INICIO CONTRATO",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_terminaci_n_contrato",
+     "nombre": "FECHA TERMINACIÓN CONTRATO",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "porcentaje_de_avance_f_sico",
+     "nombre": "PORCENTAJE DE AVANCE FÍSICO REAL",
+     "tipo": "number"
+    }
+   ],
+   "valores": {
+    "modalidad_de_selecci_n": [
+     {
+      "modalidad_de_selecci_n": "2 CONTRATACIÓN DIRECTA",
+      "n": "358"
+     },
+     {
+      "n": "52"
+     },
+     {
+      "modalidad_de_selecci_n": "4 SELECCIÓN ABREVIADA",
+      "n": "19"
+     },
+     {
+      "modalidad_de_selecci_n": "1 CONCURSO DE MÉRITOS ABIERTO",
+      "n": "14"
+     },
+     {
+      "modalidad_de_selecci_n": "5 MÍNIMA CUANTÍA",
+      "n": "11"
+     },
+     {
+      "modalidad_de_selecci_n": "3 LICITACIÓN PÚBLICA",
+      "n": "6"
+     },
+     {
+      "modalidad_de_selecci_n": "3 NO PACTADOS",
+      "n": "1"
+     },
+     {
+      "modalidad_de_selecci_n": "1 ANTICIPOS",
+      "n": "1"
+     },
+     {
+      "modalidad_de_selecci_n": "2 PAGO ANTICIPADO",
+      "n": "1"
+     },
+     {
+      "modalidad_de_selecci_n": "06 ORDEN DE COMPRA",
+      "n": "1"
+     }
+    ],
+    "cargo_del_ordenador_del_gasto": [
+     {
+      "cargo_del_ordenador_del_gasto": "DIRECTOR GENERAL",
+      "n": "409"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "6 BUEN MANEJO_CORRECTA INVERSIÓN DEL ANTICIPO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "8 CALIDAD DL SERVICIO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "19 SERIEDAD D LA OFERTA + CUMPLIM + ESTABIL_CALIDAD D LA OBRA",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "86 RESPONSAB EXTRACONTRACTUAL + CALIDAD_CORRECTO FUNCIONAM D LOS BIENES SUMIN",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "5 RESPONSABILIDAD EXTRACONTRACTUAL",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "13 SERIEDAD D LA OFERTA + ESTABILIDAD_CALIDAD D LA OBRA",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "45 CUMPLIM+ CALIDAD DL SERVICIO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "43 CUMPLIM+ BUEN MANEJO_CORRECTA INVER  DL ANTICIPO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "10 CARTA DE CRÉDITO STAND-BY",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "44 CUMPLIM+ CALIDAD_CORRECTO FUNCIONAM D LOS BIENES SUMIN",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "51 CUMPLIM+ ESTABIL_CALIDAD D OBRA+ CALIDAD DL SERVICIO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "40 CUMPLIM+ ESTABIL_CALIDAD D LA OBRA",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "85 RESPONSAB EXTRACONTRACTUAL + BUEN MANEJO_CORRECTA INVER  DL ANTICIPO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "79 PAGO D SALARIOS_PRESTAC SOC LEG + CALIDAD DL SERVICIO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "26 SERIEDAD D OFERTA + CUMPLIM + ESTABIL_CALIDAD D OBRA+ RESPONSAB EXTRACONTRACTUAL",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "49 CUMPLIM+ ESTABIL_CALIDAD D OBRA+ CALIDAD_CORRECTO FUNCIONAM D LOS BIENES SUMIN",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "15 SERIEDAD D LA OFERTA + RESPONSABILIDAD EXTRACONTRACTUAL",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "9 CONTRATO D GARANTÍA BANCARIA",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "2 CUMPLIMIENTO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "3 ESTABILIDAD_CALIDAD DE LA OBRA",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "87 RESPONSAB EXTRACONTRACTUAL + CALIDAD DL SERVICIO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "4 PAGO DE SALARIOS_PRESTACIONES SOCIALES LEGALES",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "41 CUMPLIM+ PAGO D SALARIOS_PRESTAC SOC LEGALES",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "16 SERIEDAD D LA OFERTA + BUEN MANEJO_CORRECTA INVERSIÓN DEL ANTICIPO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "70 ESTABIL_CALIDAD D OBRA+ PAGO D SALARIOS_PRESTAC SOC LEG + CALIDAD DL SERVICIO",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "50 CUMPLIM+ ESTABIL_CALIDAD D OBRA+ CALIDAD_CORRECTO FUNCIONAM D LOS BIENES SUMIN",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "14 SERIEDAD D LA OFERTA + PAGO D SALARIOS_PRESTACIONES SOCIALES LEGALES",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "42 CUMPLIM+ RESPONSAB EXTRACONTRACTUAL",
+      "n": "1"
+     },
+     {
+      "cargo_del_ordenador_del_gasto": "47 CUMPLIM+ ESTABIL_CALIDAD D OBRA+ RESPONSAB EXTRACONTRACTUAL",
+      "n": "1"
+     }
+    ]
+   }
+  },
+  "wxwj-8kr7": {
+   "nombre": "CONTRATOS PUBLICADOS EN EL SECOP I - VIGENCIA 2020",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "numero",
+     "nombre": "NUMERO",
+     "tipo": "text"
+    },
+    {
+     "campo": "objeto",
+     "nombre": "OBJETO",
+     "tipo": "text"
+    },
+    {
+     "campo": "supervisor_de_contrato",
+     "nombre": "SUPERVISOR DE CONTRATO",
+     "tipo": "text"
+    },
+    {
+     "campo": "modalidad_de_selecci_n",
+     "nombre": "MODALIDAD DE SELECCIÓN",
+     "tipo": "text"
+    },
+    {
+     "campo": "clase_de_contrato",
+     "nombre": "CLASE DE CONTRATO",
+     "tipo": "text"
+    },
+    {
+     "campo": "estado_del_proceso_en_secop",
+     "nombre": "ESTADO DEL PROCESO EN SECOP I",
+     "tipo": "text"
+    },
+    {
+     "campo": "valor",
+     "nombre": "VALOR",
+     "tipo": "text"
+    },
+    {
+     "campo": "contratista",
+     "nombre": "CONTRATISTA",
+     "tipo": "text"
+    },
+    {
+     "campo": "sexo",
+     "nombre": "SEXO",
+     "tipo": "text"
+    },
+    {
+     "campo": "cdp",
+     "nombre": "CDP",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha",
+     "nombre": "FECHA",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fuente_de_financiacion",
+     "nombre": "FUENTE DE FINANCIACION",
+     "tipo": "text"
+    },
+    {
+     "campo": "rubro",
+     "nombre": "RUBRO",
+     "tipo": "text"
+    },
+    {
+     "campo": "rp",
+     "nombre": "RP",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_de_suscripcion",
+     "nombre": "FECHA DE SUSCRIPCION",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "fecha_de_inicio",
+     "nombre": "FECHA DE INICIO",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "tiempo_de_ejecucion",
+     "nombre": "TIEMPO DE EJECUCION",
+     "tipo": "number"
+    },
+    {
+     "campo": "medicion_de_tiemo",
+     "nombre": "MEDICION DE TIEMO",
+     "tipo": "text"
+    },
+    {
+     "campo": "documentos_cargados",
+     "nombre": "DOCUMENTOS CARGADOS",
+     "tipo": "text"
+    },
+    {
+     "campo": "enlace_secop",
+     "nombre": "ENLACE SECOP",
+     "tipo": "url"
+    },
+    {
+     "campo": "georreferenciacion",
+     "nombre": "LOCALIZACION",
+     "tipo": "text"
+    },
+    {
+     "campo": "geocoded_column",
+     "nombre": "Nueva columna georreferenciada",
+     "tipo": "point"
+    },
+    {
+     "campo": "geocoded_column_1",
+     "nombre": "Nueva columna georreferenciada_1",
+     "tipo": "point"
+    },
+    {
+     "campo": "geocoded_column_2",
+     "nombre": "Nueva columna georreferenciada_2",
+     "tipo": "point"
+    }
+   ],
+   "valores": {
+    "modalidad_de_selecci_n": [
+     {
+      "modalidad_de_selecci_n": "CONTRATACION DIRECTA (Ley 1150 de 2007)",
+      "n": "63"
+     }
+    ],
+    "estado_del_proceso_en_secop": [
+     {
+      "estado_del_proceso_en_secop": "CELEBRADO",
+      "n": "61"
+     },
+     {
+      "estado_del_proceso_en_secop": "CONVOCADO",
+      "n": "2"
+     }
+    ]
+   }
+  },
+  "74ni-nmpe": {
+   "nombre": "SECOP I - Archivos Descarga Hasta 2016",
+   "licencia": "Creative Commons Attribution | Share Alike 4.0 International",
+   "columnas": [
+    {
+     "campo": "identificador",
+     "nombre": "Identificador",
+     "tipo": "number"
+    },
+    {
+     "campo": "nombrearchivo",
+     "nombre": "Nombre Archivo",
+     "tipo": "text"
+    },
+    {
+     "campo": "descripcion",
+     "nombre": "Descripcion",
+     "tipo": "text"
+    },
+    {
+     "campo": "titulo",
+     "nombre": "Titulo",
+     "tipo": "text"
+    },
+    {
+     "campo": "extension",
+     "nombre": "Extension",
+     "tipo": "text"
+    },
+    {
+     "campo": "tipo",
+     "nombre": "Tipo",
+     "tipo": "text"
+    },
+    {
+     "campo": "tama_o",
+     "nombre": "Tamaño",
+     "tipo": "number"
+    },
+    {
+     "campo": "palabras_clave",
+     "nombre": "Palabras clave",
+     "tipo": "text"
+    },
+    {
+     "campo": "version",
+     "nombre": "Version",
+     "tipo": "number"
+    },
+    {
+     "campo": "usuario_creacion",
+     "nombre": "Usuario creacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_creacion",
+     "nombre": "Fecha creacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "usuario_ultima_modificacion",
+     "nombre": "Usuario ultima modificacion",
+     "tipo": "text"
+    },
+    {
+     "campo": "fecha_ultima_modificacion",
+     "nombre": "Fecha ultima modificacion",
+     "tipo": "calendar_date"
+    },
+    {
+     "campo": "codigo_entidad",
+     "nombre": "Codigo entidad",
+     "tipo": "number"
+    },
+    {
+     "campo": "numero_de_constancia",
+     "nombre": "Numero de constancia",
+     "tipo": "text"
+    },
+    {
+     "campo": "ruta_descarga",
+     "nombre": "Ruta Descarga",
+     "tipo": "text"
+    }
+   ],
+   "valores": {}
+  }
+ }
+}
