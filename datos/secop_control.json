@@ -1,170 +1,170 @@
 {
  "fuente": "SECOP Integrado (rpmr-utcd), datos.gov.co, CC BY-SA 4.0",
  "divipola": "datos/divipola.csv",
- "contratos_con_codigo": 1421366,
- "contratos_sin_codigo": 349392,
- "pct_sin_codigo": 0.19731,
+ "contratos_con_codigo": 5371096,
+ "contratos_sin_codigo": 15620,
+ "pct_sin_codigo": 0.0029,
  "principales_sin_codigo": [
   [
-   "Distrito Capital de Bogotá | Bogotá",
-   88203
+   "Boyacá | No Definido | MUNICIPIO DE CUBARA BOYACA",
+   2748
   ],
   [
-   "Santander | No Definido",
-   39866
-  ],
-  [
-   "Valle del Cauca | No Definido",
-   24791
-  ],
-  [
-   "Antioquia | No Definido",
-   23216
-  ],
-  [
-   "Distrito Capital de Bogotá | No Definido",
-   22772
-  ],
-  [
-   "Valle del Cauca | Palmira",
-   21007
-  ],
-  [
-   "Valle del Cauca | Candelaria",
-   13926
-  ],
-  [
-   "Valle del Cauca | Guadalajara De Buga",
-   13694
-  ],
-  [
-   "Valle del Cauca | Jamundí",
-   11150
-  ],
-  [
-   "Boyacá | No Definido",
-   10285
-  ],
-  [
-   "Valle del Cauca | El Cerrito",
-   4708
-  ],
-  [
-   "Cauca | No Definido",
-   4165
-  ],
-  [
-   "No Definido | No Definido",
-   4112
-  ],
-  [
-   "Valle del Cauca | Buenaventura",
-   4081
-  ],
-  [
-   "Valle del Cauca | Dagua",
-   3978
-  ],
-  [
-   "Cundinamarca | Villa De San Diego De Ubate",
-   3720
-  ],
-  [
-   "Antioquia | El Carmen De Viboral",
-   3694
-  ],
-  [
-   "Valle del Cauca | Cartago",
-   3422
-  ],
-  [
-   "Caldas | No Definido",
-   3409
-  ],
-  [
-   "Cundinamarca | No Definido",
-   3298
-  ],
-  [
-   "Antioquia | El Santuario",
-   3148
-  ],
-  [
-   "Valle del Cauca | Sevilla",
-   2963
-  ],
-  [
-   "Valle del Cauca | Guacarí",
-   2702
-  ],
-  [
-   "Boyacá | Villa De Leyva",
+   "Boyacá | Villa De Leyva | MUNICIPIO DE VILLA DE LEYVA//",
    2663
   ],
   [
-   "Valle del Cauca | La Unión",
-   2591
+   "Bolívar | Arroyohondo | BOLÍVAR - ALCALDÍA MUNICIPIO DE ARROYOHONDO",
+   1691
   ],
   [
-   "Valle del Cauca | Caicedonia",
-   2280
-  ],
-  [
-   "Valle del Cauca | Andalucía",
-   2087
-  ],
-  [
-   "Valle del Cauca | Florida",
-   2083
-  ],
-  [
-   "Valle del Cauca | Pradera",
-   1744
-  ],
-  [
-   "Valle del Cauca | La Cumbre",
-   1540
-  ],
-  [
-   "Tolima | No Definido",
-   1530
-  ],
-  [
-   "Valle del Cauca | Bugalagrande",
+   "Magdalena | Cerro San Antonio | MAGDALENA - ALCALDÍA MUNICIPIO DE CERRO SAN ANTONIO",
    1520
   ],
   [
-   "Valle del Cauca | Yotoco",
-   1449
+   "Bolívar | Río Viejo | BOLÍVAR - ALCALDÍA MUNICIPIO DE RÍO VIEJO",
+   1333
   ],
   [
-   "Valle del Cauca | Ginebra",
-   1372
+   "Guainía | Barranco Minas | GUAINÍA - ALCALDÍA MUNICIPAL DE BARRANCO MINAS",
+   1270
   ],
   [
-   "Valle del Cauca | Calima",
-   1259
+   "No Definido | No Definido | ALCALDIA DE MOCOA",
+   808
   ],
   [
-   "La Guajira | No Definido",
-   1008
+   "No Definido | No Definido | MUNICIPIO DE OTANCHE",
+   571
   ],
   [
-   "Valle del Cauca | Toro",
-   969
+   "No Definido | No Definido | MUNICIPIO DE GUACHETÁ",
+   533
   ],
   [
-   "Valle del Cauca | Obando",
-   911
+   "No Definido | No Definido | ALCALDIA MUNICIPIO DE SOPETRAN",
+   478
   ],
   [
-   "Risaralda | No Definido",
-   820
+   "No Definido | No Definido | ALCALDIA MUNICIPAL DE SAN JOSE DE LA MONTAÑA",
+   470
   ],
   [
-   "Atlántico | No Definido",
-   757
+   "No Definido | No Definido | ALCALDÍA MUNICIPAL DE SANTA MARÍA HUILA",
+   361
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE GUAYATA",
+   269
+  ],
+  [
+   "Antioquia | No Definido | MUNICIPIO DE GUADALUPE ANTIOQUIA",
+   231
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE CONCEPCION",
+   218
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA DE BECERRIL CESAR",
+   104
+  ],
+  [
+   "Chocó | Belén de Bajirá | CHOCÓ - ALCALDIA NUEVO BELEN DE BAJIRA",
+   46
+  ],
+  [
+   "No Definido | No Definido | ALCALDÍA MUNICIPAL SAN JUAN DE RIOSECO",
+   18
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE BARRANCAS",
+   18
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE ZETAQUIRA",
+   15
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA MUNICIPAL DE QUIPILE",
+   14
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA DE CAPITANEJO",
+   14
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE CALIFORNIA",
+   13
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA MUNICIPIO CARTAGENA DEL CHAIRA",
+   12
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE TUNUNGUA",
+   12
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA MUNICIPAL DE SOLITA",
+   11
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE CONCORDIA",
+   11
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE URUMITA",
+   11
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE JERICO - BOYACA",
+   10
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA MUNICIPAL DE SABOYA",
+   8
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE COROMORO",
+   8
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE TAMALAMEQUE",
+   8
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA MUNICIPAL DE PUENTE NACIONAL",
+   7
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE JUNIN CUNDINAMARCA",
+   7
+  ],
+  [
+   "Bolívar | Arroyohondo | ALCALDIA MUNICIPAL DE ARROYOHONDO",
+   6
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA CERRITO SANTANDER",
+   6
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO DE GUACHUCAL",
+   6
+  ],
+  [
+   "No Definido | No Definido | MUNICIPIO SAN CALIXTO",
+   6
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA MUNICIPAL DE CARCASI",
+   6
+  ],
+  [
+   "No Definido | No Definido | ALCALDIA MUNICIPAL DE CERRO DE SAN ANTONIO",
+   5
   ]
  ],
- "segundos": 543
+ "segundos": 5405
 }
