@@ -80,6 +80,10 @@ def construir(duelos: pd.DataFrame, secop: pd.DataFrame, prov: pd.DataFrame | No
     d = duelos.merge(post, on=["codmpio", "ano"], how="left").merge(pre, on=["codmpio", "ano"], how="left")
     d["contratos_por_mil_electores"] = d.contratos_al_anio / d.censo_electoral * 1000
     d["contratos_por_mil_electores_previo"] = d.contratos_al_anio_previo / d.censo_electoral * 1000
+    # Diferencia en discontinuidades: el cambio frente al periodo anterior quita las diferencias permanentes
+    # entre municipios y hace la estimación más precisa.
+    for k in ("pct_directa", "pct_prestacion", "pct_competitiva"):
+        d[f"cambio_{k}"] = d[k] - d[f"{k}_previo"]
     d["log_censo"] = np.log(d.censo_electoral)
     d["participacion"] = d.votos_candidatos / d.censo_electoral
     return d

@@ -16,6 +16,9 @@ RESULTADOS = {
     "contratos_por_mil_electores": "Contratos al año por cada mil electores",
     "proveedores_por_contrato": "Proveedores distintos por contrato",
     "pct_directa_valor": "Valor contratado por contratación directa (%)",
+    "cambio_pct_directa": "Cambio en contratación directa frente al periodo anterior (puntos)",
+    "cambio_pct_prestacion": "Cambio en prestación de servicios frente al periodo anterior (puntos)",
+    "cambio_pct_competitiva": "Cambio en modalidades competitivas frente al periodo anterior (puntos)",
 }
 PREVIAS = {
     "log_censo": "Tamaño del censo electoral (log)",
@@ -44,6 +47,13 @@ def main():
         "media_pct_directa": round(float(panel.pct_directa.mean()), 4),
         "media_pct_directa_por_ganador": panel.groupby("gano_exalcalde").pct_directa.mean().round(4).to_dict(),
     }
+    out["por_eleccion"] = {int(a): rdd.estimar(panel[panel.ano == a], "pct_directa") for a in sorted(panel.ano.unique())}
+    m = panel.margen_exalcalde
+    tramos = (m[(m.abs() <= 0.3)] // 0.02 * 0.02 + 0.01).round(3)
+    out["histograma"] = [{"x": float(k), "n": int(v)} for k, v in tramos.value_counts().sort_index().items()]
+    out["elecciones_validas"] = {k: v["validas"] for k, v in json.load(open("datos/duelos_control.json"))["elecciones"].items()}
+    out["exalcalde_gano_por_eleccion"] = panel.groupby("ano").gano_exalcalde.mean().round(4).to_dict()
+    out["anios_desde_ultimo_mandato_mediana"] = float(panel.anios_desde_ultimo_mandato.median())
     rdd.guardar(out)
     print(json.dumps({k: out[k] for k in ("n_duelos", "cobertura", "densidad")}, ensure_ascii=False))
     for k, v in out["principal"].items():
