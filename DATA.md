@@ -12,7 +12,7 @@
 
 ## Contratación: SECOP I y SECOP II (datos.gov.co)
 
-Conjuntos abiertos de Colombia Compra Eficiente en datos.gov.co. Se agregan en el servidor (consultas SoQL con `group by`) por municipio, año, modalidad y tipo de contrato, solo para las alcaldías (administración central del municipio). No se guardan filas de contratos ni datos de contratistas.
+SECOP Integrado (conjunto `rpmr-utcd`), de Colombia Compra Eficiente en datos.gov.co, con licencia CC BY-SA 4.0. Reúne SECOP I y SECOP II, lo que permite cubrir las alcaldías desde 2012. Se agregan en el servidor (consultas SoQL con `group by`) por municipio, año, modalidad y tipo de contrato, solo para las alcaldías (administración central del municipio). No se guardan filas de contratos ni datos de contratistas.
 
 ## Códigos de municipio (DIVIPOLA)
 
