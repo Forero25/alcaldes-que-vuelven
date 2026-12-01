@@ -1,0 +1,1894 @@
+{
+ "n_duelos": 1031,
+ "por_eleccion": {
+  "2015": 310,
+  "2019": 370,
+  "2023": 351
+ },
+ "gano_exalcalde": 0.4733,
+ "densidad": {
+  "p_valor": 0.4543,
+  "n_izquierda": 543,
+  "n_derecha": 488
+ },
+ "principal": {
+  "pct_directa": {
+   "efecto": -0.03475,
+   "ic95_robusto": [
+    -0.19765,
+    0.10121
+   ],
+   "p_robusto": 0.5271,
+   "ancho": 0.1232,
+   "n_izquierda": 59,
+   "n_derecha": 51,
+   "nombre": "Contratos por contratación directa (%)",
+   "media_izquierda": 0.73043,
+   "n_con_dato": 197
+  },
+  "pct_prestacion": {
+   "efecto": -0.08223,
+   "ic95_robusto": [
+    -0.21152,
+    0.04584
+   ],
+   "p_robusto": 0.207,
+   "ancho": 0.119,
+   "n_izquierda": 58,
+   "n_derecha": 51,
+   "nombre": "Contratos de prestación de servicios (%)",
+   "media_izquierda": 0.73401,
+   "n_con_dato": 197
+  },
+  "pct_competitiva": {
+   "efecto": 0.04875,
+   "ic95_robusto": [
+    -0.03693,
+    0.15339
+   ],
+   "p_robusto": 0.2304,
+   "ancho": 0.1114,
+   "n_izquierda": 55,
+   "n_derecha": 50,
+   "nombre": "Contratos por modalidades competitivas (%)",
+   "media_izquierda": 0.18394,
+   "n_con_dato": 197
+  },
+  "contratos_por_mil_electores": {
+   "efecto": 18.14772,
+   "ic95_robusto": [
+    -10.62049,
+    49.72504
+   ],
+   "p_robusto": 0.2041,
+   "ancho": 0.1727,
+   "n_izquierda": 74,
+   "n_derecha": 64,
+   "nombre": "Contratos al año por cada mil electores",
+   "media_izquierda": 21.67111,
+   "n_con_dato": 197
+  },
+  "proveedores_por_contrato": {
+   "efecto": 0.01427,
+   "ic95_robusto": [
+    -0.10444,
+    0.12851
+   ],
+   "p_robusto": 0.8395,
+   "ancho": 0.1413,
+   "n_izquierda": 66,
+   "n_derecha": 56,
+   "nombre": "Proveedores distintos por contrato",
+   "media_izquierda": 0.4958,
+   "n_con_dato": 197
+  },
+  "pct_directa_valor": {
+   "efecto": 0.04999,
+   "ic95_robusto": [
+    -0.15416,
+    0.29207
+   ],
+   "p_robusto": 0.5447,
+   "ancho": 0.1438,
+   "n_izquierda": 67,
+   "n_derecha": 58,
+   "nombre": "Valor contratado por contratación directa (%)",
+   "media_izquierda": 0.46698,
+   "n_con_dato": 197
+  }
+ },
+ "balance": {
+  "log_censo": {
+   "efecto": 0.04477,
+   "ic95_robusto": [
+    -0.33014,
+    0.41303
+   ],
+   "p_robusto": 0.827,
+   "ancho": 0.1374,
+   "n_izquierda": 326,
+   "n_derecha": 298,
+   "nombre": "Tamaño del censo electoral (log)"
+  },
+  "n_candidatos": {
+   "efecto": -0.09241,
+   "ic95_robusto": [
+    -0.98507,
+    0.66865
+   ],
+   "p_robusto": 0.7076,
+   "ancho": 0.1424,
+   "n_izquierda": 333,
+   "n_derecha": 308,
+   "nombre": "Número de candidatos"
+  },
+  "participacion": {
+   "efecto": -0.02389,
+   "ic95_robusto": [
+    -0.059,
+    0.0078
+   ],
+   "p_robusto": 0.133,
+   "ancho": 0.1424,
+   "n_izquierda": 333,
+   "n_derecha": 308,
+   "nombre": "Votos por candidatos sobre el censo"
+  },
+  "pct_directa_previo": {
+   "efecto": -0.13693,
+   "ic95_robusto": [
+    -0.44517,
+    0.12262
+   ],
+   "p_robusto": 0.2655,
+   "ancho": 0.1052,
+   "n_izquierda": 23,
+   "n_derecha": 21,
+   "nombre": "Contratación directa en el periodo anterior (%)"
+  },
+  "pct_prestacion_previo": {
+   "efecto": -0.22688,
+   "ic95_robusto": [
+    -0.53134,
+    0.01792
+   ],
+   "p_robusto": 0.0669,
+   "ancho": 0.0907,
+   "n_izquierda": 21,
+   "n_derecha": 19,
+   "nombre": "Prestación de servicios en el periodo anterior (%)"
+  },
+  "contratos_por_mil_electores_previo": {
+   "efecto": 2.23389,
+   "ic95_robusto": [
+    -17.57503,
+    19.20415
+   ],
+   "p_robusto": 0.9308,
+   "ancho": 0.1366,
+   "n_izquierda": 28,
+   "n_derecha": 22,
+   "nombre": "Contratos por mil electores en el periodo anterior"
+  }
+ },
+ "sensibilidad": {
+  "pct_directa": [
+   {
+    "factor": 0.5,
+    "efecto": -0.10256,
+    "ic95_robusto": [
+     -0.39377,
+     0.00903
+    ],
+    "p_robusto": 0.0612,
+    "ancho": 0.0616,
+    "n_izquierda": 33,
+    "n_derecha": 28
+   },
+   {
+    "factor": 0.75,
+    "efecto": -0.06998,
+    "ic95_robusto": [
+     -0.31994,
+     0.01791
+    ],
+    "p_robusto": 0.0797,
+    "ancho": 0.0924,
+    "n_izquierda": 46,
+    "n_derecha": 44
+   },
+   {
+    "factor": 1.25,
+    "efecto": -0.03165,
+    "ic95_robusto": [
+     -0.22245,
+     0.06957
+    ],
+    "p_robusto": 0.3049,
+    "ancho": 0.154,
+    "n_izquierda": 67,
+    "n_derecha": 58
+   },
+   {
+    "factor": 1.5,
+    "efecto": -0.02997,
+    "ic95_robusto": [
+     -0.20872,
+     0.08108
+    ],
+    "p_robusto": 0.388,
+    "ancho": 0.1848,
+    "n_izquierda": 80,
+    "n_derecha": 67
+   },
+   {
+    "factor": 2.0,
+    "efecto": -0.02257,
+    "ic95_robusto": [
+     -0.20392,
+     0.07621
+    ],
+    "p_robusto": 0.3716,
+    "ancho": 0.2464,
+    "n_izquierda": 92,
+    "n_derecha": 75
+   }
+  ],
+  "pct_prestacion": [
+   {
+    "factor": 0.5,
+    "efecto": -0.14098,
+    "ic95_robusto": [
+     -0.4071,
+     -0.02249
+    ],
+    "p_robusto": 0.0286,
+    "ancho": 0.0595,
+    "n_izquierda": 32,
+    "n_derecha": 28
+   },
+   {
+    "factor": 0.75,
+    "efecto": -0.11258,
+    "ic95_robusto": [
+     -0.33568,
+     -0.02127
+    ],
+    "p_robusto": 0.0261,
+    "ancho": 0.0892,
+    "n_izquierda": 46,
+    "n_derecha": 42
+   },
+   {
+    "factor": 1.25,
+    "efecto": -0.08138,
+    "ic95_robusto": [
+     -0.23813,
+     0.00557
+    ],
+    "p_robusto": 0.0614,
+    "ancho": 0.1487,
+    "n_izquierda": 67,
+    "n_derecha": 58
+   },
+   {
+    "factor": 1.5,
+    "efecto": -0.09105,
+    "ic95_robusto": [
+     -0.22011,
+     0.02697
+    ],
+    "p_robusto": 0.1255,
+    "ancho": 0.1785,
+    "n_izquierda": 79,
+    "n_derecha": 65
+   },
+   {
+    "factor": 2.0,
+    "efecto": -0.09962,
+    "ic95_robusto": [
+     -0.22391,
+     0.0245
+    ],
+    "p_robusto": 0.1156,
+    "ancho": 0.238,
+    "n_izquierda": 90,
+    "n_derecha": 74
+   }
+  ],
+  "pct_competitiva": [
+   {
+    "factor": 0.5,
+    "efecto": 0.0283,
+    "ic95_robusto": [
+     -0.14241,
+     0.16309
+    ],
+    "p_robusto": 0.8945,
+    "ancho": 0.0557,
+    "n_izquierda": 30,
+    "n_derecha": 27
+   },
+   {
+    "factor": 0.75,
+    "efecto": 0.04099,
+    "ic95_robusto": [
+     -0.09653,
+     0.14001
+    ],
+    "p_robusto": 0.7187,
+    "ancho": 0.0835,
+    "n_izquierda": 45,
+    "n_derecha": 40
+   },
+   {
+    "factor": 1.25,
+    "efecto": 0.03932,
+    "ic95_robusto": [
+     -0.04128,
+     0.15794
+    ],
+    "p_robusto": 0.2511,
+    "ancho": 0.1392,
+    "n_izquierda": 64,
+    "n_derecha": 54
+   },
+   {
+    "factor": 1.5,
+    "efecto": 0.03515,
+    "ic95_robusto": [
+     -0.03945,
+     0.15116
+    ],
+    "p_robusto": 0.2507,
+    "ancho": 0.1671,
+    "n_izquierda": 72,
+    "n_derecha": 62
+   },
+   {
+    "factor": 2.0,
+    "efecto": 0.02662,
+    "ic95_robusto": [
+     -0.03146,
+     0.14474
+    ],
+    "p_robusto": 0.2076,
+    "ancho": 0.2228,
+    "n_izquierda": 87,
+    "n_derecha": 72
+   }
+  ],
+  "contratos_por_mil_electores": [
+   {
+    "factor": 0.5,
+    "efecto": 20.10791,
+    "ic95_robusto": [
+     -25.36306,
+     29.67917
+    ],
+    "p_robusto": 0.8779,
+    "ancho": 0.0863,
+    "n_izquierda": 46,
+    "n_derecha": 41
+   },
+   {
+    "factor": 0.75,
+    "efecto": 25.04688,
+    "ic95_robusto": [
+     -18.03332,
+     45.55846
+    ],
+    "p_robusto": 0.3962,
+    "ancho": 0.1295,
+    "n_izquierda": 63,
+    "n_derecha": 52
+   },
+   {
+    "factor": 1.25,
+    "efecto": 16.01374,
+    "ic95_robusto": [
+     -8.35042,
+     53.53553
+    ],
+    "p_robusto": 0.1524,
+    "ancho": 0.2159,
+    "n_izquierda": 85,
+    "n_derecha": 70
+   },
+   {
+    "factor": 1.5,
+    "efecto": 16.67477,
+    "ic95_robusto": [
+     -11.25009,
+     47.68982
+    ],
+    "p_robusto": 0.2256,
+    "ancho": 0.2591,
+    "n_izquierda": 92,
+    "n_derecha": 76
+   },
+   {
+    "factor": 2.0,
+    "efecto": 16.81406,
+    "ic95_robusto": [
+     -10.27275,
+     46.33643
+    ],
+    "p_robusto": 0.2118,
+    "ancho": 0.3454,
+    "n_izquierda": 102,
+    "n_derecha": 77
+   }
+  ],
+  "proveedores_por_contrato": [
+   {
+    "factor": 0.5,
+    "efecto": 0.00436,
+    "ic95_robusto": [
+     -0.19936,
+     0.08972
+    ],
+    "p_robusto": 0.4573,
+    "ancho": 0.0707,
+    "n_izquierda": 39,
+    "n_derecha": 34
+   },
+   {
+    "factor": 0.75,
+    "efecto": 0.01494,
+    "ic95_robusto": [
+     -0.13602,
+     0.11852
+    ],
+    "p_robusto": 0.8928,
+    "ancho": 0.106,
+    "n_izquierda": 54,
+    "n_derecha": 50
+   },
+   {
+    "factor": 1.25,
+    "efecto": 0.01755,
+    "ic95_robusto": [
+     -0.11639,
+     0.12102
+    ],
+    "p_robusto": 0.9695,
+    "ancho": 0.1766,
+    "n_izquierda": 78,
+    "n_derecha": 65
+   },
+   {
+    "factor": 1.5,
+    "efecto": 0.01338,
+    "ic95_robusto": [
+     -0.10664,
+     0.12401
+    ],
+    "p_robusto": 0.8827,
+    "ancho": 0.212,
+    "n_izquierda": 83,
+    "n_derecha": 69
+   },
+   {
+    "factor": 2.0,
+    "efecto": 0.01395,
+    "ic95_robusto": [
+     -0.09822,
+     0.11408
+    ],
+    "p_robusto": 0.8835,
+    "ancho": 0.2826,
+    "n_izquierda": 93,
+    "n_derecha": 76
+   }
+  ],
+  "pct_directa_valor": [
+   {
+    "factor": 0.5,
+    "efecto": 0.00913,
+    "ic95_robusto": [
+     -0.35809,
+     0.38961
+    ],
+    "p_robusto": 0.9341,
+    "ancho": 0.0719,
+    "n_izquierda": 40,
+    "n_derecha": 34
+   },
+   {
+    "factor": 0.75,
+    "efecto": 0.04539,
+    "ic95_robusto": [
+     -0.33058,
+     0.27925
+    ],
+    "p_robusto": 0.8689,
+    "ancho": 0.1079,
+    "n_izquierda": 55,
+    "n_derecha": 50
+   },
+   {
+    "factor": 1.25,
+    "efecto": 0.01923,
+    "ic95_robusto": [
+     -0.19032,
+     0.29358
+    ],
+    "p_robusto": 0.6758,
+    "ancho": 0.1798,
+    "n_izquierda": 79,
+    "n_derecha": 65
+   },
+   {
+    "factor": 1.5,
+    "efecto": 0.00296,
+    "ic95_robusto": [
+     -0.18025,
+     0.27375
+    ],
+    "p_robusto": 0.6865,
+    "ancho": 0.2157,
+    "n_izquierda": 85,
+    "n_derecha": 70
+   },
+   {
+    "factor": 2.0,
+    "efecto": 0.00191,
+    "ic95_robusto": [
+     -0.19032,
+     0.2201
+    ],
+    "p_robusto": 0.8869,
+    "ancho": 0.2876,
+    "n_izquierda": 93,
+    "n_derecha": 76
+   }
+  ]
+ },
+ "cortes_falsos": {
+  "pct_directa": [
+   {
+    "corte": -0.1,
+    "efecto": 0.22805,
+    "ic95_robusto": [
+     -0.15275,
+     0.77723
+    ],
+    "p_robusto": 0.1881,
+    "ancho": 0.0312,
+    "n_izquierda": 11,
+    "n_derecha": 14
+   },
+   {
+    "corte": -0.05,
+    "efecto": 0.05048,
+    "ic95_robusto": [
+     0.0113,
+     0.46814
+    ],
+    "p_robusto": 0.0397,
+    "ancho": 0.0491,
+    "n_izquierda": 26,
+    "n_derecha": 26
+   },
+   {
+    "corte": 0.05,
+    "efecto": 0.10596,
+    "ic95_robusto": [
+     -0.21579,
+     0.41447
+    ],
+    "p_robusto": 0.5367,
+    "ancho": 0.0334,
+    "n_izquierda": 17,
+    "n_derecha": 16
+   },
+   {
+    "corte": 0.1,
+    "efecto": 0.13104,
+    "ic95_robusto": [
+     -0.3976,
+     0.42686
+    ],
+    "p_robusto": 0.9446,
+    "ancho": 0.0296,
+    "n_izquierda": 14,
+    "n_derecha": 5
+   }
+  ],
+  "pct_prestacion": [
+   {
+    "corte": -0.1,
+    "efecto": 0.12171,
+    "ic95_robusto": [
+     -0.19254,
+     0.53411
+    ],
+    "p_robusto": 0.3569,
+    "ancho": 0.0312,
+    "n_izquierda": 11,
+    "n_derecha": 14
+   },
+   {
+    "corte": -0.05,
+    "efecto": -0.03618,
+    "ic95_robusto": [
+     -0.04614,
+     0.33467
+    ],
+    "p_robusto": 0.1375,
+    "ancho": 0.0507,
+    "n_izquierda": 26,
+    "n_derecha": 26
+   },
+   {
+    "corte": 0.05,
+    "efecto": 0.10056,
+    "ic95_robusto": [
+     -0.24077,
+     0.45737
+    ],
+    "p_robusto": 0.5431,
+    "ancho": 0.0397,
+    "n_izquierda": 20,
+    "n_derecha": 18
+   },
+   {
+    "corte": 0.1,
+    "efecto": 0.16943,
+    "ic95_robusto": [
+     -0.33723,
+     0.53643
+    ],
+    "p_robusto": 0.655,
+    "ancho": 0.0338,
+    "n_izquierda": 17,
+    "n_derecha": 5
+   }
+  ],
+  "pct_competitiva": [
+   {
+    "corte": -0.1,
+    "efecto": -0.01875,
+    "ic95_robusto": [
+     -0.34344,
+     0.18426
+    ],
+    "p_robusto": 0.5544,
+    "ancho": 0.0319,
+    "n_izquierda": 11,
+    "n_derecha": 15
+   },
+   {
+    "corte": -0.05,
+    "efecto": -0.11514,
+    "ic95_robusto": [
+     -0.30811,
+     0.05512
+    ],
+    "p_robusto": 0.1722,
+    "ancho": 0.0485,
+    "n_izquierda": 26,
+    "n_derecha": 25
+   },
+   {
+    "corte": 0.05,
+    "efecto": 0.02321,
+    "ic95_robusto": [
+     -0.16166,
+     0.24656
+    ],
+    "p_robusto": 0.6835,
+    "ancho": 0.0405,
+    "n_izquierda": 20,
+    "n_derecha": 18
+   },
+   {
+    "corte": 0.1,
+    "efecto": -0.03134,
+    "ic95_robusto": [
+     -0.22572,
+     0.13462
+    ],
+    "p_robusto": 0.6203,
+    "ancho": 0.0398,
+    "n_izquierda": 19,
+    "n_derecha": 8
+   }
+  ],
+  "contratos_por_mil_electores": [
+   {
+    "corte": -0.1,
+    "efecto": 7.48734,
+    "ic95_robusto": [
+     -11.58134,
+     28.73185
+    ],
+    "p_robusto": 0.4044,
+    "ancho": 0.0463,
+    "n_izquierda": 15,
+    "n_derecha": 22
+   },
+   {
+    "corte": -0.05,
+    "efecto": 14.10611,
+    "ic95_robusto": [
+     -15.83721,
+     51.52024
+    ],
+    "p_robusto": 0.2991,
+    "ancho": 0.0474,
+    "n_izquierda": 24,
+    "n_derecha": 23
+   },
+   {
+    "corte": 0.05,
+    "efecto": -35.52737,
+    "ic95_robusto": [
+     -74.98318,
+     -1.39925
+    ],
+    "p_robusto": 0.0419,
+    "ancho": 0.0427,
+    "n_izquierda": 20,
+    "n_derecha": 21
+   },
+   {
+    "corte": 0.1,
+    "efecto": 9.3752,
+    "ic95_robusto": [
+     -4.05928,
+     43.6758
+    ],
+    "p_robusto": 0.1038,
+    "ancho": 0.0291,
+    "n_izquierda": 13,
+    "n_derecha": 5
+   }
+  ],
+  "proveedores_por_contrato": [
+   {
+    "corte": -0.1,
+    "efecto": -0.10222,
+    "ic95_robusto": [
+     -0.34852,
+     0.06841
+    ],
+    "p_robusto": 0.1879,
+    "ancho": 0.0332,
+    "n_izquierda": 11,
+    "n_derecha": 17
+   },
+   {
+    "corte": -0.05,
+    "efecto": -0.04923,
+    "ic95_robusto": [
+     -0.1232,
+     0.17996
+    ],
+    "p_robusto": 0.7136,
+    "ancho": 0.0463,
+    "n_izquierda": 24,
+    "n_derecha": 21
+   },
+   {
+    "corte": 0.05,
+    "efecto": 0.19932,
+    "ic95_robusto": [
+     -0.05408,
+     0.55115
+    ],
+    "p_robusto": 0.1075,
+    "ancho": 0.0335,
+    "n_izquierda": 17,
+    "n_derecha": 16
+   },
+   {
+    "corte": 0.1,
+    "efecto": -0.03688,
+    "ic95_robusto": [
+     -0.27043,
+     0.17871
+    ],
+    "p_robusto": 0.689,
+    "ancho": 0.0369,
+    "n_izquierda": 19,
+    "n_derecha": 7
+   }
+  ],
+  "pct_directa_valor": [
+   {
+    "corte": -0.1,
+    "efecto": 0.22437,
+    "ic95_robusto": [
+     -0.31582,
+     1.02739
+    ],
+    "p_robusto": 0.2991,
+    "ancho": 0.0324,
+    "n_izquierda": 11,
+    "n_derecha": 15
+   },
+   {
+    "corte": -0.05,
+    "efecto": 0.12157,
+    "ic95_robusto": [
+     -0.11089,
+     0.55085
+    ],
+    "p_robusto": 0.1925,
+    "ancho": 0.0467,
+    "n_izquierda": 24,
+    "n_derecha": 21
+   },
+   {
+    "corte": 0.05,
+    "efecto": 0.37985,
+    "ic95_robusto": [
+     -0.04784,
+     0.76829
+    ],
+    "p_robusto": 0.0836,
+    "ancho": 0.0425,
+    "n_izquierda": 20,
+    "n_derecha": 20
+   },
+   {
+    "corte": 0.1,
+    "efecto": 0.10788,
+    "ic95_robusto": [
+     -0.43306,
+     0.32968
+    ],
+    "p_robusto": 0.7905,
+    "ancho": 0.0262,
+    "n_izquierda": 12,
+    "n_derecha": 5
+   }
+  ]
+ },
+ "dona": {
+  "pct_directa": [
+   {
+    "dona": 0.005,
+    "efecto": 0.06076,
+    "ic95_robusto": [
+     -0.15185,
+     0.27953
+    ],
+    "p_robusto": 0.5618,
+    "ancho": 0.1413,
+    "n_izquierda": 60,
+    "n_derecha": 52
+   },
+   {
+    "dona": 0.01,
+    "efecto": 0.05978,
+    "ic95_robusto": [
+     -0.17107,
+     0.3046
+    ],
+    "p_robusto": 0.5822,
+    "ancho": 0.1351,
+    "n_izquierda": 57,
+    "n_derecha": 48
+   }
+  ],
+  "pct_prestacion": [
+   {
+    "dona": 0.005,
+    "efecto": 0.00663,
+    "ic95_robusto": [
+     -0.14694,
+     0.2177
+    ],
+    "p_robusto": 0.7037,
+    "ancho": 0.1034,
+    "n_izquierda": 47,
+    "n_derecha": 45
+   },
+   {
+    "dona": 0.01,
+    "efecto": -0.00446,
+    "ic95_robusto": [
+     -0.17967,
+     0.21754
+    ],
+    "p_robusto": 0.8518,
+    "ancho": 0.1028,
+    "n_izquierda": 46,
+    "n_derecha": 45
+   }
+  ],
+  "pct_competitiva": [
+   {
+    "dona": 0.005,
+    "efecto": 0.03363,
+    "ic95_robusto": [
+     -0.10586,
+     0.1925
+    ],
+    "p_robusto": 0.5693,
+    "ancho": 0.0936,
+    "n_izquierda": 42,
+    "n_derecha": 42
+   },
+   {
+    "dona": 0.01,
+    "efecto": 0.07114,
+    "ic95_robusto": [
+     -0.04701,
+     0.21809
+    ],
+    "p_robusto": 0.2059,
+    "ancho": 0.1073,
+    "n_izquierda": 48,
+    "n_derecha": 46
+   }
+  ],
+  "contratos_por_mil_electores": [
+   {
+    "dona": 0.005,
+    "efecto": 51.88602,
+    "ic95_robusto": [
+     2.04778,
+     123.67494
+    ],
+    "p_robusto": 0.0428,
+    "ancho": 0.0788,
+    "n_izquierda": 39,
+    "n_derecha": 35
+   },
+   {
+    "dona": 0.01,
+    "efecto": 51.7827,
+    "ic95_robusto": [
+     0.26487,
+     125.45145
+    ],
+    "p_robusto": 0.049,
+    "ancho": 0.0779,
+    "n_izquierda": 37,
+    "n_derecha": 35
+   }
+  ],
+  "proveedores_por_contrato": [
+   {
+    "dona": 0.005,
+    "efecto": 0.04355,
+    "ic95_robusto": [
+     -0.13959,
+     0.22293
+    ],
+    "p_robusto": 0.6523,
+    "ancho": 0.1109,
+    "n_izquierda": 49,
+    "n_derecha": 46
+   },
+   {
+    "dona": 0.01,
+    "efecto": 0.04448,
+    "ic95_robusto": [
+     -0.14428,
+     0.23559
+    ],
+    "p_robusto": 0.6376,
+    "ancho": 0.1104,
+    "n_izquierda": 48,
+    "n_derecha": 46
+   }
+  ],
+  "pct_directa_valor": [
+   {
+    "dona": 0.005,
+    "efecto": 0.05991,
+    "ic95_robusto": [
+     -0.23308,
+     0.41492
+    ],
+    "p_robusto": 0.5823,
+    "ancho": 0.1002,
+    "n_izquierda": 46,
+    "n_derecha": 43
+   },
+   {
+    "dona": 0.01,
+    "efecto": 0.07326,
+    "ic95_robusto": [
+     -0.24935,
+     0.48558
+    ],
+    "p_robusto": 0.5287,
+    "ancho": 0.0878,
+    "n_izquierda": 39,
+    "n_derecha": 38
+   }
+  ]
+ },
+ "graficas": {
+  "pct_directa": [
+   {
+    "x": -0.29,
+    "y": 0.51924,
+    "n": 6
+   },
+   {
+    "x": -0.27,
+    "y": 0.93169,
+    "n": 1
+   },
+   {
+    "x": -0.25,
+    "y": 0.70015,
+    "n": 1
+   },
+   {
+    "x": -0.23,
+    "y": 0.71192,
+    "n": 5
+   },
+   {
+    "x": -0.21,
+    "y": 0.9224,
+    "n": 3
+   },
+   {
+    "x": -0.19,
+    "y": 0.59374,
+    "n": 4
+   },
+   {
+    "x": -0.17,
+    "y": 0.71506,
+    "n": 10
+   },
+   {
+    "x": -0.15,
+    "y": 0.58812,
+    "n": 5
+   },
+   {
+    "x": -0.13,
+    "y": 0.69087,
+    "n": 6
+   },
+   {
+    "x": -0.11,
+    "y": 0.63167,
+    "n": 6
+   },
+   {
+    "x": -0.09,
+    "y": 0.78193,
+    "n": 7
+   },
+   {
+    "x": -0.07,
+    "y": 0.73851,
+    "n": 13
+   },
+   {
+    "x": -0.05,
+    "y": 0.78252,
+    "n": 12
+   },
+   {
+    "x": -0.03,
+    "y": 0.57911,
+    "n": 7
+   },
+   {
+    "x": -0.01,
+    "y": 0.76038,
+    "n": 13
+   },
+   {
+    "x": 0.01,
+    "y": 0.73923,
+    "n": 9
+   },
+   {
+    "x": 0.03,
+    "y": 0.72227,
+    "n": 8
+   },
+   {
+    "x": 0.05,
+    "y": 0.75326,
+    "n": 11
+   },
+   {
+    "x": 0.07,
+    "y": 0.79066,
+    "n": 11
+   },
+   {
+    "x": 0.09,
+    "y": 0.55706,
+    "n": 8
+   },
+   {
+    "x": 0.11,
+    "y": 0.70731,
+    "n": 4
+   },
+   {
+    "x": 0.13,
+    "y": 0.86729,
+    "n": 4
+   },
+   {
+    "x": 0.15,
+    "y": 0.57944,
+    "n": 5
+   },
+   {
+    "x": 0.17,
+    "y": 0.66073,
+    "n": 5
+   },
+   {
+    "x": 0.19,
+    "y": 0.80362,
+    "n": 4
+   },
+   {
+    "x": 0.21,
+    "y": 0.47216,
+    "n": 1
+   },
+   {
+    "x": 0.23,
+    "y": 0.55012,
+    "n": 5
+   },
+   {
+    "x": 0.25,
+    "y": 0.6875,
+    "n": 1
+   }
+  ],
+  "pct_prestacion": [
+   {
+    "x": -0.29,
+    "y": 0.56395,
+    "n": 6
+   },
+   {
+    "x": -0.27,
+    "y": 0.91798,
+    "n": 1
+   },
+   {
+    "x": -0.25,
+    "y": 0.71761,
+    "n": 1
+   },
+   {
+    "x": -0.23,
+    "y": 0.62782,
+    "n": 5
+   },
+   {
+    "x": -0.21,
+    "y": 0.9138,
+    "n": 3
+   },
+   {
+    "x": -0.19,
+    "y": 0.58233,
+    "n": 4
+   },
+   {
+    "x": -0.17,
+    "y": 0.68319,
+    "n": 10
+   },
+   {
+    "x": -0.15,
+    "y": 0.64393,
+    "n": 5
+   },
+   {
+    "x": -0.13,
+    "y": 0.64828,
+    "n": 6
+   },
+   {
+    "x": -0.11,
+    "y": 0.64064,
+    "n": 6
+   },
+   {
+    "x": -0.09,
+    "y": 0.73113,
+    "n": 7
+   },
+   {
+    "x": -0.07,
+    "y": 0.71889,
+    "n": 13
+   },
+   {
+    "x": -0.05,
+    "y": 0.79379,
+    "n": 12
+   },
+   {
+    "x": -0.03,
+    "y": 0.59419,
+    "n": 7
+   },
+   {
+    "x": -0.01,
+    "y": 0.81388,
+    "n": 13
+   },
+   {
+    "x": 0.01,
+    "y": 0.72657,
+    "n": 9
+   },
+   {
+    "x": 0.03,
+    "y": 0.70843,
+    "n": 8
+   },
+   {
+    "x": 0.05,
+    "y": 0.67818,
+    "n": 11
+   },
+   {
+    "x": 0.07,
+    "y": 0.68395,
+    "n": 11
+   },
+   {
+    "x": 0.09,
+    "y": 0.53361,
+    "n": 8
+   },
+   {
+    "x": 0.11,
+    "y": 0.66132,
+    "n": 4
+   },
+   {
+    "x": 0.13,
+    "y": 0.81546,
+    "n": 4
+   },
+   {
+    "x": 0.15,
+    "y": 0.56396,
+    "n": 5
+   },
+   {
+    "x": 0.17,
+    "y": 0.73864,
+    "n": 5
+   },
+   {
+    "x": 0.19,
+    "y": 0.78278,
+    "n": 4
+   },
+   {
+    "x": 0.21,
+    "y": 0.61349,
+    "n": 1
+   },
+   {
+    "x": 0.23,
+    "y": 0.66219,
+    "n": 5
+   },
+   {
+    "x": 0.25,
+    "y": 0.70833,
+    "n": 1
+   }
+  ],
+  "pct_competitiva": [
+   {
+    "x": -0.29,
+    "y": 0.25535,
+    "n": 6
+   },
+   {
+    "x": -0.27,
+    "y": 0.06401,
+    "n": 1
+   },
+   {
+    "x": -0.25,
+    "y": 0.23872,
+    "n": 1
+   },
+   {
+    "x": -0.23,
+    "y": 0.26854,
+    "n": 5
+   },
+   {
+    "x": -0.21,
+    "y": 0.05083,
+    "n": 3
+   },
+   {
+    "x": -0.19,
+    "y": 0.26723,
+    "n": 4
+   },
+   {
+    "x": -0.17,
+    "y": 0.25523,
+    "n": 10
+   },
+   {
+    "x": -0.15,
+    "y": 0.24186,
+    "n": 5
+   },
+   {
+    "x": -0.13,
+    "y": 0.19461,
+    "n": 6
+   },
+   {
+    "x": -0.11,
+    "y": 0.1402,
+    "n": 6
+   },
+   {
+    "x": -0.09,
+    "y": 0.19975,
+    "n": 7
+   },
+   {
+    "x": -0.07,
+    "y": 0.20626,
+    "n": 13
+   },
+   {
+    "x": -0.05,
+    "y": 0.17306,
+    "n": 12
+   },
+   {
+    "x": -0.03,
+    "y": 0.12376,
+    "n": 7
+   },
+   {
+    "x": -0.01,
+    "y": 0.18401,
+    "n": 13
+   },
+   {
+    "x": 0.01,
+    "y": 0.18828,
+    "n": 9
+   },
+   {
+    "x": 0.03,
+    "y": 0.22933,
+    "n": 8
+   },
+   {
+    "x": 0.05,
+    "y": 0.15646,
+    "n": 11
+   },
+   {
+    "x": 0.07,
+    "y": 0.16196,
+    "n": 11
+   },
+   {
+    "x": 0.09,
+    "y": 0.19025,
+    "n": 8
+   },
+   {
+    "x": 0.11,
+    "y": 0.19644,
+    "n": 4
+   },
+   {
+    "x": 0.13,
+    "y": 0.12004,
+    "n": 4
+   },
+   {
+    "x": 0.15,
+    "y": 0.32374,
+    "n": 5
+   },
+   {
+    "x": 0.17,
+    "y": 0.22329,
+    "n": 5
+   },
+   {
+    "x": 0.19,
+    "y": 0.15431,
+    "n": 4
+   },
+   {
+    "x": 0.21,
+    "y": 0.52463,
+    "n": 1
+   },
+   {
+    "x": 0.23,
+    "y": 0.38644,
+    "n": 5
+   },
+   {
+    "x": 0.25,
+    "y": 0.3125,
+    "n": 1
+   }
+  ],
+  "contratos_por_mil_electores": [
+   {
+    "x": -0.29,
+    "y": 23.61763,
+    "n": 6
+   },
+   {
+    "x": -0.27,
+    "y": 14.8629,
+    "n": 1
+   },
+   {
+    "x": -0.25,
+    "y": 43.88094,
+    "n": 1
+   },
+   {
+    "x": -0.23,
+    "y": 44.50277,
+    "n": 5
+   },
+   {
+    "x": -0.21,
+    "y": 8.94022,
+    "n": 3
+   },
+   {
+    "x": -0.19,
+    "y": 79.78271,
+    "n": 4
+   },
+   {
+    "x": -0.17,
+    "y": 15.2635,
+    "n": 10
+   },
+   {
+    "x": -0.15,
+    "y": 17.9098,
+    "n": 5
+   },
+   {
+    "x": -0.13,
+    "y": 21.11289,
+    "n": 6
+   },
+   {
+    "x": -0.11,
+    "y": 12.75621,
+    "n": 6
+   },
+   {
+    "x": -0.09,
+    "y": 15.66263,
+    "n": 7
+   },
+   {
+    "x": -0.07,
+    "y": 27.54322,
+    "n": 13
+   },
+   {
+    "x": -0.05,
+    "y": 28.86618,
+    "n": 12
+   },
+   {
+    "x": -0.03,
+    "y": 16.01472,
+    "n": 7
+   },
+   {
+    "x": -0.01,
+    "y": 23.76242,
+    "n": 13
+   },
+   {
+    "x": 0.01,
+    "y": 55.18579,
+    "n": 9
+   },
+   {
+    "x": 0.03,
+    "y": 44.56314,
+    "n": 8
+   },
+   {
+    "x": 0.05,
+    "y": 34.11295,
+    "n": 11
+   },
+   {
+    "x": 0.07,
+    "y": 28.45901,
+    "n": 11
+   },
+   {
+    "x": 0.09,
+    "y": 12.04372,
+    "n": 8
+   },
+   {
+    "x": 0.11,
+    "y": 8.22321,
+    "n": 4
+   },
+   {
+    "x": 0.13,
+    "y": 28.02951,
+    "n": 4
+   },
+   {
+    "x": 0.15,
+    "y": 91.05407,
+    "n": 5
+   },
+   {
+    "x": 0.17,
+    "y": 28.83908,
+    "n": 5
+   },
+   {
+    "x": 0.19,
+    "y": 29.03907,
+    "n": 4
+   },
+   {
+    "x": 0.21,
+    "y": 16.38827,
+    "n": 1
+   },
+   {
+    "x": 0.23,
+    "y": 18.36607,
+    "n": 5
+   },
+   {
+    "x": 0.25,
+    "y": 0.8277,
+    "n": 1
+   }
+  ],
+  "proveedores_por_contrato": [
+   {
+    "x": -0.29,
+    "y": 0.39413,
+    "n": 6
+   },
+   {
+    "x": -0.27,
+    "y": 0.31982,
+    "n": 1
+   },
+   {
+    "x": -0.25,
+    "y": 0.31878,
+    "n": 1
+   },
+   {
+    "x": -0.23,
+    "y": 0.45497,
+    "n": 5
+   },
+   {
+    "x": -0.21,
+    "y": 0.63195,
+    "n": 3
+   },
+   {
+    "x": -0.19,
+    "y": 0.44833,
+    "n": 4
+   },
+   {
+    "x": -0.17,
+    "y": 0.4867,
+    "n": 10
+   },
+   {
+    "x": -0.15,
+    "y": 0.56883,
+    "n": 5
+   },
+   {
+    "x": -0.13,
+    "y": 0.49527,
+    "n": 6
+   },
+   {
+    "x": -0.11,
+    "y": 0.54777,
+    "n": 6
+   },
+   {
+    "x": -0.09,
+    "y": 0.57126,
+    "n": 7
+   },
+   {
+    "x": -0.07,
+    "y": 0.46828,
+    "n": 13
+   },
+   {
+    "x": -0.05,
+    "y": 0.47931,
+    "n": 12
+   },
+   {
+    "x": -0.03,
+    "y": 0.36393,
+    "n": 7
+   },
+   {
+    "x": -0.01,
+    "y": 0.50852,
+    "n": 13
+   },
+   {
+    "x": 0.01,
+    "y": 0.37346,
+    "n": 9
+   },
+   {
+    "x": 0.03,
+    "y": 0.48751,
+    "n": 8
+   },
+   {
+    "x": 0.05,
+    "y": 0.50006,
+    "n": 11
+   },
+   {
+    "x": 0.07,
+    "y": 0.49867,
+    "n": 11
+   },
+   {
+    "x": 0.09,
+    "y": 0.54734,
+    "n": 8
+   },
+   {
+    "x": 0.11,
+    "y": 0.5029,
+    "n": 4
+   },
+   {
+    "x": 0.13,
+    "y": 0.48822,
+    "n": 4
+   },
+   {
+    "x": 0.15,
+    "y": 0.42001,
+    "n": 5
+   },
+   {
+    "x": 0.17,
+    "y": 0.53545,
+    "n": 5
+   },
+   {
+    "x": 0.19,
+    "y": 0.47856,
+    "n": 4
+   },
+   {
+    "x": 0.21,
+    "y": 0.49893,
+    "n": 1
+   },
+   {
+    "x": 0.23,
+    "y": 0.4404,
+    "n": 5
+   },
+   {
+    "x": 0.25,
+    "y": 0.77083,
+    "n": 1
+   }
+  ],
+  "pct_directa_valor": [
+   {
+    "x": -0.29,
+    "y": 0.39472,
+    "n": 6
+   },
+   {
+    "x": -0.27,
+    "y": 0.59,
+    "n": 1
+   },
+   {
+    "x": -0.25,
+    "y": 0.50544,
+    "n": 1
+   },
+   {
+    "x": -0.23,
+    "y": 0.5686,
+    "n": 5
+   },
+   {
+    "x": -0.21,
+    "y": 0.42235,
+    "n": 3
+   },
+   {
+    "x": -0.19,
+    "y": 0.41061,
+    "n": 4
+   },
+   {
+    "x": -0.17,
+    "y": 0.49133,
+    "n": 10
+   },
+   {
+    "x": -0.15,
+    "y": 0.27943,
+    "n": 5
+   },
+   {
+    "x": -0.13,
+    "y": 0.58998,
+    "n": 6
+   },
+   {
+    "x": -0.11,
+    "y": 0.48486,
+    "n": 6
+   },
+   {
+    "x": -0.09,
+    "y": 0.56248,
+    "n": 7
+   },
+   {
+    "x": -0.07,
+    "y": 0.5714,
+    "n": 13
+   },
+   {
+    "x": -0.05,
+    "y": 0.39908,
+    "n": 12
+   },
+   {
+    "x": -0.03,
+    "y": 0.35309,
+    "n": 7
+   },
+   {
+    "x": -0.01,
+    "y": 0.43753,
+    "n": 13
+   },
+   {
+    "x": 0.01,
+    "y": 0.48266,
+    "n": 9
+   },
+   {
+    "x": 0.03,
+    "y": 0.40523,
+    "n": 8
+   },
+   {
+    "x": 0.05,
+    "y": 0.53966,
+    "n": 11
+   },
+   {
+    "x": 0.07,
+    "y": 0.57978,
+    "n": 11
+   },
+   {
+    "x": 0.09,
+    "y": 0.30026,
+    "n": 8
+   },
+   {
+    "x": 0.11,
+    "y": 0.55988,
+    "n": 4
+   },
+   {
+    "x": 0.13,
+    "y": 0.80974,
+    "n": 4
+   },
+   {
+    "x": 0.15,
+    "y": 0.57643,
+    "n": 5
+   },
+   {
+    "x": 0.17,
+    "y": 0.52365,
+    "n": 5
+   },
+   {
+    "x": 0.19,
+    "y": 0.6676,
+    "n": 4
+   },
+   {
+    "x": 0.21,
+    "y": 0.70559,
+    "n": 1
+   },
+   {
+    "x": 0.23,
+    "y": 0.51111,
+    "n": 5
+   },
+   {
+    "x": 0.25,
+    "y": 0.29091,
+    "n": 1
+   }
+  ]
+ },
+ "ultimo_anio_completo": 2025,
+ "cobertura": {
+  "pct_directa": 197,
+  "pct_prestacion": 197,
+  "pct_competitiva": 197,
+  "contratos_por_mil_electores": 197,
+  "proveedores_por_contrato": 197,
+  "pct_directa_valor": 197
+ },
+ "cobertura_por_eleccion": {
+  "2015": {
+   "sum": 8,
+   "size": 310
+  },
+  "2019": {
+   "sum": 61,
+   "size": 370
+  },
+  "2023": {
+   "sum": 128,
+   "size": 351
+  }
+ },
+ "min_contratos": 30,
+ "descriptivo": {
+  "exalcalde_gano_pct": 0.4733,
+  "media_pct_directa": 0.6929,
+  "media_pct_directa_por_ganador": {
+   "0": 0.6964,
+   "1": 0.6884
+  }
+ }
+}
