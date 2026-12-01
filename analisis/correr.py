@@ -53,6 +53,8 @@ def main():
     out["histograma"] = [{"x": float(k), "n": int(v)} for k, v in tramos.value_counts().sort_index().items()]
     out["elecciones_validas"] = {k: v["validas"] for k, v in json.load(open("datos/duelos_control.json"))["elecciones"].items()}
     out["exalcalde_gano_por_eleccion"] = panel.groupby("ano").gano_exalcalde.mean().round(4).to_dict()
+    out["censo_mediano"] = float(panel.censo_electoral.median())
+    out["duelos_censo_mayor_100mil"] = int((panel.censo_electoral > 100000).sum())
     out["anios_desde_ultimo_mandato_mediana"] = float(panel.anios_desde_ultimo_mandato.median())
     rdd.guardar(out)
     print(json.dumps({k: out[k] for k in ("n_duelos", "cobertura", "densidad")}, ensure_ascii=False))
