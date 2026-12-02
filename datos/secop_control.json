@@ -1,8 +1,8 @@
 {
  "fuente": "SECOP Integrado (rpmr-utcd), datos.gov.co, CC BY-SA 4.0",
  "divipola": "datos/divipola.csv",
- "contratos_con_codigo": 5371096,
- "contratos_sin_codigo": 15620,
+ "contratos_con_codigo": 5372959,
+ "contratos_sin_codigo": 15629,
  "pct_sin_codigo": 0.0029,
  "principales_sin_codigo": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Boyacá | Villa De Leyva | MUNICIPIO DE VILLA DE LEYVA//",
-   2663
+   2669
   ],
   [
    "Bolívar | Arroyohondo | BOLÍVAR - ALCALDÍA MUNICIPIO DE ARROYOHONDO",
@@ -31,7 +31,7 @@
   ],
   [
    "No Definido | No Definido | ALCALDIA DE MOCOA",
-   808
+   809
   ],
   [
    "No Definido | No Definido | MUNICIPIO DE OTANCHE",
@@ -51,7 +51,7 @@
   ],
   [
    "No Definido | No Definido | ALCALDÍA MUNICIPAL DE SANTA MARÍA HUILA",
-   361
+   362
   ],
   [
    "No Definido | No Definido | MUNICIPIO DE GUAYATA",
@@ -162,9 +162,9 @@
    6
   ],
   [
-   "No Definido | No Definido | ALCALDIA MUNICIPAL DE CERRO DE SAN ANTONIO",
+   "No Definido | No Definido | ALCALDIA MUNICIPAL DE CACHIRA",
    5
   ]
  ],
- "segundos": 5405
+ "segundos": 5980
 }
