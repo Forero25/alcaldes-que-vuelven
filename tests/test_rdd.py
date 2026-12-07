@@ -59,3 +59,15 @@ def test_efectos_fijos_de_eleccion():
     fe = rdd.efectos_fijos(d)
     assert fe.shape == (60, 2) and set(np.unique(fe)) <= {0.0, 1.0}
     assert rdd.efectos_fijos(d.assign(ano=2019)) is None
+
+
+def test_densidad_detecta_manipulacion_del_margen():
+    # Sin manipulación, el margen es continuo en el corte; si se amontonan victorias apretadas del exalcalde
+    # justo a la derecha, la prueba de Cattaneo, Jansson y Ma debe rechazar.
+    r = np.random.default_rng(1)
+    m = r.uniform(-0.5, 0.5, 1500)
+    limpio = rdd.densidad(pd.DataFrame({"margen_exalcalde": m}))
+    assert limpio["p_valor"] > 0.10
+    assert limpio["n_izquierda"] + limpio["n_derecha"] == 1500
+    amontonado = rdd.densidad(pd.DataFrame({"margen_exalcalde": np.r_[m, r.uniform(0, 0.03, 250)]}))
+    assert amontonado["p_valor"] < 0.01
