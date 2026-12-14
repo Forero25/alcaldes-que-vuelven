@@ -13,7 +13,7 @@
    "n_derecha": 70
   },
   "2019": {
-   "efecto": -0.09688,
+   "efecto": -0.09687,
    "ic95_robusto": [
     -0.20081,
     -0.02013
@@ -24,13 +24,13 @@
    "n_derecha": 117
   },
   "2023": {
-   "efecto": -0.01519,
+   "efecto": -0.0152,
    "ic95_robusto": [
     -0.0825,
     0.05886
    ],
-   "p_robusto": 0.7431,
-   "ancho": 0.1791,
+   "p_robusto": 0.743,
+   "ancho": 0.1792,
    "n_izquierda": 131,
    "n_derecha": 114
   }
@@ -45,25 +45,25 @@
   "pct_directa": {
    "efecto": -0.03452,
    "ic95_robusto": [
-    -0.08679,
-    0.01452
+    -0.08678,
+    0.01453
    ],
-   "p_robusto": 0.1621,
+   "p_robusto": 0.1622,
    "ancho": 0.1335,
    "n_izquierda": 310,
    "n_derecha": 286,
    "nombre": "Contratos por contratación directa (%)",
-   "media_izquierda": 0.71852,
+   "media_izquierda": 0.71853,
    "n_con_dato": 1000
   },
   "pct_prestacion": {
    "efecto": -0.03847,
    "ic95_robusto": [
-    -0.07729,
-    0.0062
+    -0.07728,
+    0.00622
    ],
-   "p_robusto": 0.0952,
-   "ancho": 0.1313,
+   "p_robusto": 0.0953,
+   "ancho": 0.1312,
    "n_izquierda": 307,
    "n_derecha": 286,
    "nombre": "Contratos de prestación de servicios (%)",
@@ -71,73 +71,73 @@
    "n_con_dato": 1000
   },
   "pct_competitiva": {
-   "efecto": 0.02577,
+   "efecto": 0.02576,
    "ic95_robusto": [
-    -0.02294,
-    0.07679
+    -0.02295,
+    0.07678
    ],
-   "p_robusto": 0.2898,
+   "p_robusto": 0.29,
    "ancho": 0.1287,
    "n_izquierda": 301,
    "n_derecha": 281,
    "nombre": "Contratos por modalidades competitivas (%)",
-   "media_izquierda": 0.2623,
+   "media_izquierda": 0.26229,
    "n_con_dato": 1000
   },
   "contratos_por_mil_electores": {
-   "efecto": 0.2109,
+   "efecto": 0.21107,
    "ic95_robusto": [
-    -8.6473,
-    9.90617
+    -8.64529,
+    9.90835
    ],
-   "p_robusto": 0.8942,
+   "p_robusto": 0.8939,
    "ancho": 0.1258,
    "n_izquierda": 296,
    "n_derecha": 274,
    "nombre": "Contratos al año por cada mil electores",
-   "media_izquierda": 30.65699,
+   "media_izquierda": 30.65769,
    "n_con_dato": 1000
   },
   "proveedores_por_contrato": {
    "efecto": -0.03416,
    "ic95_robusto": [
-    -0.08672,
+    -0.08673,
     0.01054
    ],
-   "p_robusto": 0.1248,
-   "ancho": 0.1067,
+   "p_robusto": 0.1247,
+   "ancho": 0.1066,
    "n_izquierda": 264,
    "n_derecha": 245,
    "nombre": "Proveedores distintos por contrato",
-   "media_izquierda": 0.60286,
+   "media_izquierda": 0.60285,
    "n_con_dato": 1000
   },
   "pct_directa_valor": {
    "efecto": 0.01754,
    "ic95_robusto": [
     -0.05065,
-    0.10024
+    0.10026
    ],
-   "p_robusto": 0.5195,
+   "p_robusto": 0.5194,
    "ancho": 0.157,
    "n_izquierda": 339,
    "n_derecha": 323,
    "nombre": "Valor contratado por contratación directa (%)",
-   "media_izquierda": 0.45272,
+   "media_izquierda": 0.45273,
    "n_con_dato": 1000
   },
   "cambio_pct_directa": {
    "efecto": -0.00215,
    "ic95_robusto": [
-    -0.07724,
-    0.07422
+    -0.07723,
+    0.07423
    ],
-   "p_robusto": 0.9689,
+   "p_robusto": 0.9691,
    "ancho": 0.1166,
    "n_izquierda": 278,
    "n_derecha": 258,
    "nombre": "Cambio en contratación directa frente al periodo anterior (puntos)",
-   "media_izquierda": 0.11874,
+   "media_izquierda": 0.11875,
    "n_con_dato": 993
   },
   "cambio_pct_prestacion": {
@@ -155,12 +155,12 @@
    "n_con_dato": 993
   },
   "cambio_pct_competitiva": {
-   "efecto": -0.00887,
+   "efecto": -0.00888,
    "ic95_robusto": [
-    -0.08528,
-    0.06529
+    -0.08529,
+    0.06528
    ],
-   "p_robusto": 0.7947,
+   "p_robusto": 0.7945,
    "ancho": 0.1145,
    "n_izquierda": 277,
    "n_derecha": 255,
@@ -233,8 +233,8 @@
   "contratos_por_mil_electores_previo": {
    "efecto": -1.89745,
    "ic95_robusto": [
-    -9.95857,
-    6.305
+    -9.95859,
+    6.30502
    ],
    "p_robusto": 0.6597,
    "ancho": 0.131,
@@ -259,12 +259,12 @@
    },
    {
     "factor": 0.75,
-    "efecto": -0.03818,
+    "efecto": -0.03817,
     "ic95_robusto": [
      -0.10462,
      0.03411
     ],
-    "p_robusto": 0.3191,
+    "p_robusto": 0.3192,
     "ancho": 0.1001,
     "n_izquierda": 256,
     "n_derecha": 234
@@ -274,28 +274,28 @@
     "efecto": -0.03428,
     "ic95_robusto": [
      -0.09179,
-     0.0199
+     0.01991
     ],
-    "p_robusto": 0.2071,
+    "p_robusto": 0.2072,
     "ancho": 0.1669,
     "n_izquierda": 354,
     "n_derecha": 338
    },
    {
     "factor": 1.5,
-    "efecto": -0.03355,
+    "efecto": -0.03356,
     "ic95_robusto": [
-     -0.08783,
-     0.01555
+     -0.08782,
+     0.01556
     ],
-    "p_robusto": 0.1706,
+    "p_robusto": 0.1707,
     "ancho": 0.2003,
     "n_izquierda": 389,
     "n_derecha": 373
    },
    {
     "factor": 2.0,
-    "efecto": -0.03256,
+    "efecto": -0.03257,
     "ic95_robusto": [
      -0.08086,
      0.01093
@@ -311,35 +311,35 @@
     "factor": 0.5,
     "efecto": -0.04504,
     "ic95_robusto": [
-     -0.14204,
-     -0.01
+     -0.14212,
+     -0.01005
     ],
-    "p_robusto": 0.024,
-    "ancho": 0.0657,
+    "p_robusto": 0.0239,
+    "ancho": 0.0656,
     "n_izquierda": 170,
     "n_derecha": 164
    },
    {
     "factor": 0.75,
-    "efecto": -0.0436,
+    "efecto": -0.04362,
     "ic95_robusto": [
-     -0.10673,
-     0.00431
+     -0.10675,
+     0.00433
     ],
-    "p_robusto": 0.0706,
-    "ancho": 0.0985,
+    "p_robusto": 0.0707,
+    "ancho": 0.0984,
     "n_izquierda": 254,
     "n_derecha": 232
    },
    {
     "factor": 1.25,
-    "efecto": -0.04196,
+    "efecto": -0.04195,
     "ic95_robusto": [
-     -0.08431,
+     -0.08434,
      0.00538
     ],
-    "p_robusto": 0.0846,
-    "ancho": 0.1641,
+    "p_robusto": 0.0845,
+    "ancho": 0.164,
     "n_izquierda": 348,
     "n_derecha": 335
    },
@@ -348,10 +348,10 @@
     "efecto": -0.04445,
     "ic95_robusto": [
      -0.08004,
-     0.004
+     0.00402
     ],
-    "p_robusto": 0.0762,
-    "ancho": 0.197,
+    "p_robusto": 0.0763,
+    "ancho": 0.1968,
     "n_izquierda": 388,
     "n_derecha": 369
    },
@@ -360,10 +360,10 @@
     "efecto": -0.04637,
     "ic95_robusto": [
      -0.07877,
-     -0.00218
+     -0.00217
     ],
-    "p_robusto": 0.0383,
-    "ancho": 0.2626,
+    "p_robusto": 0.0384,
+    "ancho": 0.2624,
     "n_izquierda": 437,
     "n_derecha": 416
    }
@@ -400,19 +400,19 @@
      -0.02604,
      0.08371
     ],
-    "p_robusto": 0.303,
+    "p_robusto": 0.3031,
     "ancho": 0.1609,
     "n_izquierda": 345,
     "n_derecha": 330
    },
    {
     "factor": 1.5,
-    "efecto": 0.02395,
+    "efecto": 0.02396,
     "ic95_robusto": [
-     -0.02403,
-     0.07733
+     -0.02404,
+     0.07732
     ],
-    "p_robusto": 0.3027,
+    "p_robusto": 0.3029,
     "ancho": 0.193,
     "n_izquierda": 386,
     "n_derecha": 367
@@ -424,7 +424,7 @@
      -0.01947,
      0.07024
     ],
-    "p_robusto": 0.2673,
+    "p_robusto": 0.2674,
     "ancho": 0.2574,
     "n_izquierda": 436,
     "n_derecha": 415
@@ -433,10 +433,10 @@
   "contratos_por_mil_electores": [
    {
     "factor": 0.5,
-    "efecto": -2.03793,
+    "efecto": -2.03781,
     "ic95_robusto": [
-     -14.12708,
-     8.38112
+     -14.12718,
+     8.38103
     ],
     "p_robusto": 0.6168,
     "ancho": 0.0629,
@@ -445,10 +445,10 @@
    },
    {
     "factor": 0.75,
-    "efecto": -0.18484,
+    "efecto": -0.18452,
     "ic95_robusto": [
-     -13.78158,
-     7.45154
+     -13.78148,
+     7.45167
     ],
     "p_robusto": 0.559,
     "ancho": 0.0943,
@@ -457,36 +457,36 @@
    },
    {
     "factor": 1.25,
-    "efecto": -0.19739,
+    "efecto": -0.19759,
     "ic95_robusto": [
-     -9.38498,
-     10.03613
+     -9.38441,
+     10.0366
     ],
-    "p_robusto": 0.9476,
+    "p_robusto": 0.9475,
     "ancho": 0.1573,
     "n_izquierda": 339,
     "n_derecha": 323
    },
    {
     "factor": 1.5,
-    "efecto": -0.68968,
+    "efecto": -0.69113,
     "ic95_robusto": [
-     -8.5872,
-     9.8904
+     -8.58515,
+     9.89253
     ],
-    "p_robusto": 0.8901,
+    "p_robusto": 0.8897,
     "ancho": 0.1887,
     "n_izquierda": 384,
     "n_derecha": 363
    },
    {
     "factor": 2.0,
-    "efecto": -0.38028,
+    "efecto": -0.38322,
     "ic95_robusto": [
-     -9.2398,
-     8.03212
+     -9.23938,
+     8.0326
     ],
-    "p_robusto": 0.891,
+    "p_robusto": 0.8911,
     "ancho": 0.2516,
     "n_izquierda": 432,
     "n_derecha": 412
@@ -495,49 +495,49 @@
   "proveedores_por_contrato": [
    {
     "factor": 0.5,
-    "efecto": -0.04319,
+    "efecto": -0.04317,
     "ic95_robusto": [
-     -0.12239,
+     -0.12245,
      0.03714
     ],
-    "p_robusto": 0.2949,
-    "ancho": 0.0534,
+    "p_robusto": 0.2948,
+    "ancho": 0.0533,
     "n_izquierda": 151,
     "n_derecha": 135
    },
    {
     "factor": 0.75,
-    "efecto": -0.03841,
+    "efecto": -0.03844,
     "ic95_robusto": [
-     -0.11152,
-     0.01657
+     -0.11154,
+     0.01661
     ],
-    "p_robusto": 0.1463,
-    "ancho": 0.08,
+    "p_robusto": 0.1465,
+    "ancho": 0.0799,
     "n_izquierda": 214,
-    "n_derecha": 204
+    "n_derecha": 203
    },
    {
     "factor": 1.25,
     "efecto": -0.03295,
     "ic95_robusto": [
-     -0.09342,
-     0.01183
+     -0.09347,
+     0.01181
     ],
-    "p_robusto": 0.1286,
-    "ancho": 0.1334,
+    "p_robusto": 0.1285,
+    "ancho": 0.1333,
     "n_izquierda": 310,
     "n_derecha": 286
    },
    {
     "factor": 1.5,
-    "efecto": -0.03193,
+    "efecto": -0.03194,
     "ic95_robusto": [
-     -0.0884,
-     0.00977
+     -0.08842,
+     0.00978
     ],
-    "p_robusto": 0.1164,
-    "ancho": 0.16,
+    "p_robusto": 0.1165,
+    "ancho": 0.1599,
     "n_izquierda": 344,
     "n_derecha": 329
    },
@@ -545,11 +545,11 @@
     "factor": 2.0,
     "efecto": -0.02508,
     "ic95_robusto": [
-     -0.0863,
+     -0.08633,
      0.00324
     ],
     "p_robusto": 0.069,
-    "ancho": 0.2134,
+    "ancho": 0.2132,
     "n_izquierda": 399,
     "n_derecha": 379
    }
@@ -557,12 +557,12 @@
   "pct_directa_valor": [
    {
     "factor": 0.5,
-    "efecto": 0.02189,
+    "efecto": 0.0219,
     "ic95_robusto": [
-     -0.12001,
-     0.15779
+     -0.12002,
+     0.15778
     ],
-    "p_robusto": 0.7898,
+    "p_robusto": 0.7899,
     "ancho": 0.0785,
     "n_izquierda": 212,
     "n_derecha": 198
@@ -571,46 +571,46 @@
     "factor": 0.75,
     "efecto": 0.02383,
     "ic95_robusto": [
-     -0.09057,
-     0.13415
+     -0.09056,
+     0.13416
     ],
-    "p_robusto": 0.7039,
+    "p_robusto": 0.7038,
     "ancho": 0.1177,
     "n_izquierda": 286,
     "n_derecha": 260
    },
    {
     "factor": 1.25,
-    "efecto": 0.01158,
+    "efecto": 0.01156,
     "ic95_robusto": [
-     -0.05591,
-     0.11659
+     -0.05589,
+     0.11661
     ],
-    "p_robusto": 0.4905,
+    "p_robusto": 0.4903,
     "ancho": 0.1963,
     "n_izquierda": 388,
     "n_derecha": 368
    },
    {
     "factor": 1.5,
-    "efecto": 0.00534,
+    "efecto": 0.00532,
     "ic95_robusto": [
-     -0.04957,
-     0.10857
+     -0.04956,
+     0.10858
     ],
-    "p_robusto": 0.4646,
+    "p_robusto": 0.4645,
     "ancho": 0.2355,
     "n_izquierda": 420,
     "n_derecha": 402
    },
    {
     "factor": 2.0,
-    "efecto": 0.00182,
+    "efecto": 0.0018,
     "ic95_robusto": [
-     -0.05334,
-     0.08669
+     -0.05335,
+     0.08668
     ],
-    "p_robusto": 0.6406,
+    "p_robusto": 0.6408,
     "ancho": 0.314,
     "n_izquierda": 469,
     "n_derecha": 433
@@ -619,7 +619,7 @@
   "cambio_pct_directa": [
    {
     "factor": 0.5,
-    "efecto": -0.01899,
+    "efecto": -0.01898,
     "ic95_robusto": [
      -0.18374,
      0.11094
@@ -643,12 +643,12 @@
    },
    {
     "factor": 1.25,
-    "efecto": -0.00504,
+    "efecto": -0.00503,
     "ic95_robusto": [
      -0.09451,
      0.07755
     ],
-    "p_robusto": 0.8468,
+    "p_robusto": 0.8469,
     "ancho": 0.1457,
     "n_izquierda": 323,
     "n_derecha": 308
@@ -657,22 +657,22 @@
     "factor": 1.5,
     "efecto": -0.00761,
     "ic95_robusto": [
-     -0.08289,
-     0.07273
+     -0.08288,
+     0.07274
     ],
-    "p_robusto": 0.8982,
+    "p_robusto": 0.8983,
     "ancho": 0.1749,
     "n_izquierda": 359,
     "n_derecha": 344
    },
    {
     "factor": 2.0,
-    "efecto": -0.00618,
+    "efecto": -0.00619,
     "ic95_robusto": [
      -0.07322,
-     0.05968
+     0.05969
     ],
-    "p_robusto": 0.8417,
+    "p_robusto": 0.8419,
     "ancho": 0.2332,
     "n_izquierda": 415,
     "n_derecha": 398
@@ -705,12 +705,12 @@
    },
    {
     "factor": 1.25,
-    "efecto": -0.01591,
+    "efecto": -0.01592,
     "ic95_robusto": [
      -0.09097,
-     0.05764
+     0.05763
     ],
-    "p_robusto": 0.6602,
+    "p_robusto": 0.6601,
     "ancho": 0.1431,
     "n_izquierda": 319,
     "n_derecha": 305
@@ -719,8 +719,8 @@
     "factor": 1.5,
     "efecto": -0.01531,
     "ic95_robusto": [
-     -0.08493,
-     0.04767
+     -0.08494,
+     0.04766
     ],
     "p_robusto": 0.5817,
     "ancho": 0.1718,
@@ -734,7 +734,7 @@
      -0.07548,
      0.03714
     ],
-    "p_robusto": 0.5045,
+    "p_robusto": 0.5046,
     "ancho": 0.229,
     "n_izquierda": 413,
     "n_derecha": 394
@@ -770,9 +770,9 @@
     "efecto": -0.00766,
     "ic95_robusto": [
      -0.08534,
-     0.08528
+     0.08527
     ],
-    "p_robusto": 0.9995,
+    "p_robusto": 0.9994,
     "ancho": 0.1431,
     "n_izquierda": 319,
     "n_derecha": 305
@@ -781,22 +781,22 @@
     "factor": 1.5,
     "efecto": -0.00469,
     "ic95_robusto": [
-     -0.08315,
+     -0.08316,
      0.07113
     ],
-    "p_robusto": 0.8786,
+    "p_robusto": 0.8785,
     "ancho": 0.1718,
     "n_izquierda": 354,
     "n_derecha": 340
    },
    {
     "factor": 2.0,
-    "efecto": -0.00442,
+    "efecto": -0.00441,
     "ic95_robusto": [
-     -0.07226,
-     0.06011
+     -0.07227,
+     0.0601
     ],
-    "p_robusto": 0.8572,
+    "p_robusto": 0.857,
     "ancho": 0.229,
     "n_izquierda": 413,
     "n_derecha": 394
@@ -807,10 +807,10 @@
   "pct_directa": [
    {
     "corte": -0.1,
-    "efecto": 0.09734,
+    "efecto": 0.09735,
     "ic95_robusto": [
      -0.00989,
-     0.24792
+     0.24793
     ],
     "p_robusto": 0.0704,
     "ancho": 0.0232,
@@ -821,10 +821,10 @@
     "corte": -0.05,
     "efecto": 0.01289,
     "ic95_robusto": [
-     -0.09331,
-     0.13035
+     -0.0933,
+     0.13036
     ],
-    "p_robusto": 0.7455,
+    "p_robusto": 0.7454,
     "ancho": 0.0351,
     "n_izquierda": 83,
     "n_derecha": 103
@@ -845,7 +845,7 @@
     "corte": 0.1,
     "efecto": 0.04468,
     "ic95_robusto": [
-     -0.05269,
+     -0.0527,
      0.16064
     ],
     "p_robusto": 0.3213,
@@ -857,10 +857,10 @@
   "pct_prestacion": [
    {
     "corte": -0.1,
-    "efecto": 0.08982,
+    "efecto": 0.08983,
     "ic95_robusto": [
-     0.01693,
-     0.22039
+     0.01694,
+     0.2204
     ],
     "p_robusto": 0.0222,
     "ancho": 0.0193,
@@ -869,12 +869,12 @@
    },
    {
     "corte": -0.05,
-    "efecto": -0.00856,
+    "efecto": -0.00855,
     "ic95_robusto": [
      -0.09764,
-     0.07496
+     0.07497
     ],
-    "p_robusto": 0.7968,
+    "p_robusto": 0.7969,
     "ancho": 0.036,
     "n_izquierda": 84,
     "n_derecha": 105
@@ -893,7 +893,7 @@
    },
    {
     "corte": 0.1,
-    "efecto": 0.05559,
+    "efecto": 0.05558,
     "ic95_robusto": [
      -0.03849,
      0.1707
@@ -919,19 +919,19 @@
    },
    {
     "corte": -0.05,
-    "efecto": -0.01547,
+    "efecto": -0.01548,
     "ic95_robusto": [
-     -0.12607,
-     0.08446
+     -0.12608,
+     0.08445
     ],
-    "p_robusto": 0.6985,
+    "p_robusto": 0.6983,
     "ancho": 0.0359,
     "n_izquierda": 84,
     "n_derecha": 105
    },
    {
     "corte": 0.05,
-    "efecto": -0.08359,
+    "efecto": -0.0836,
     "ic95_robusto": [
      -0.20709,
      0.02175
@@ -957,34 +957,34 @@
   "contratos_por_mil_electores": [
    {
     "corte": -0.1,
-    "efecto": -13.35615,
+    "efecto": -13.35341,
     "ic95_robusto": [
-     -37.04109,
-     3.17946
+     -37.03701,
+     3.18217
     ],
-    "p_robusto": 0.0989,
+    "p_robusto": 0.099,
     "ancho": 0.0232,
     "n_izquierda": 37,
     "n_derecha": 50
    },
    {
     "corte": -0.05,
-    "efecto": 10.67157,
+    "efecto": 10.67377,
     "ic95_robusto": [
-     -4.6972,
-     27.43221
+     -4.69275,
+     27.43664
     ],
-    "p_robusto": 0.1655,
+    "p_robusto": 0.1653,
     "ancho": 0.0325,
     "n_izquierda": 76,
     "n_derecha": 93
    },
    {
     "corte": 0.05,
-    "efecto": -6.05819,
+    "efecto": -6.05831,
     "ic95_robusto": [
-     -19.16709,
-     14.72854
+     -19.16719,
+     14.72841
     ],
     "p_robusto": 0.7974,
     "ancho": 0.0243,
@@ -993,10 +993,10 @@
    },
    {
     "corte": 0.1,
-    "efecto": 14.00988,
+    "efecto": 14.00991,
     "ic95_robusto": [
-     -1.31728,
-     35.96608
+     -1.31715,
+     35.96592
     ],
     "p_robusto": 0.0685,
     "ancho": 0.0272,
@@ -1007,10 +1007,10 @@
   "proveedores_por_contrato": [
    {
     "corte": -0.1,
-    "efecto": 0.043,
+    "efecto": 0.04299,
     "ic95_robusto": [
-     -0.05006,
-     0.15065
+     -0.05007,
+     0.15066
     ],
     "p_robusto": 0.326,
     "ancho": 0.0381,
@@ -1019,10 +1019,10 @@
    },
    {
     "corte": -0.05,
-    "efecto": 0.17107,
+    "efecto": 0.17095,
     "ic95_robusto": [
-     0.09601,
-     0.3198
+     0.09586,
+     0.31971
     ],
     "p_robusto": 0.0003,
     "ancho": 0.0179,
@@ -1036,7 +1036,7 @@
      -0.05085,
      0.16912
     ],
-    "p_robusto": 0.292,
+    "p_robusto": 0.2919,
     "ancho": 0.0295,
     "n_izquierda": 71,
     "n_derecha": 74
@@ -1045,10 +1045,10 @@
     "corte": 0.1,
     "efecto": -0.08186,
     "ic95_robusto": [
-     -0.19496,
+     -0.19497,
      -0.0015
     ],
-    "p_robusto": 0.0465,
+    "p_robusto": 0.0466,
     "ancho": 0.0365,
     "n_izquierda": 74,
     "n_derecha": 57
@@ -1057,34 +1057,34 @@
   "pct_directa_valor": [
    {
     "corte": -0.1,
-    "efecto": 0.04183,
+    "efecto": 0.04184,
     "ic95_robusto": [
-     -0.12241,
-     0.20617
+     -0.12242,
+     0.20621
     ],
-    "p_robusto": 0.6174,
+    "p_robusto": 0.6173,
     "ancho": 0.0442,
     "n_izquierda": 69,
     "n_derecha": 103
    },
    {
     "corte": -0.05,
-    "efecto": 0.03156,
+    "efecto": 0.03158,
     "ic95_robusto": [
-     -0.11133,
-     0.21788
+     -0.1113,
+     0.21791
     ],
-    "p_robusto": 0.5259,
+    "p_robusto": 0.5256,
     "ancho": 0.034,
     "n_izquierda": 82,
     "n_derecha": 97
    },
    {
     "corte": 0.05,
-    "efecto": -0.06983,
+    "efecto": -0.06982,
     "ic95_robusto": [
      -0.37339,
-     0.14841
+     0.14842
     ],
     "p_robusto": 0.3981,
     "ancho": 0.0219,
@@ -1093,12 +1093,12 @@
    },
    {
     "corte": 0.1,
-    "efecto": 0.04523,
+    "efecto": 0.04522,
     "ic95_robusto": [
-     -0.1175,
-     0.17836
+     -0.11751,
+     0.17835
     ],
-    "p_robusto": 0.6868,
+    "p_robusto": 0.6869,
     "ancho": 0.0319,
     "n_izquierda": 64,
     "n_derecha": 52
@@ -1107,12 +1107,12 @@
   "cambio_pct_directa": [
    {
     "corte": -0.1,
-    "efecto": -0.07242,
+    "efecto": -0.07243,
     "ic95_robusto": [
-     -0.21879,
-     0.08041
+     -0.21878,
+     0.08043
     ],
-    "p_robusto": 0.3647,
+    "p_robusto": 0.3648,
     "ancho": 0.0303,
     "n_izquierda": 47,
     "n_derecha": 75
@@ -1121,10 +1121,10 @@
     "corte": -0.05,
     "efecto": -0.02737,
     "ic95_robusto": [
-     -0.11898,
-     0.06744
+     -0.11897,
+     0.06745
     ],
-    "p_robusto": 0.5879,
+    "p_robusto": 0.588,
     "ancho": 0.0383,
     "n_izquierda": 90,
     "n_derecha": 108
@@ -1134,7 +1134,7 @@
     "efecto": -0.01521,
     "ic95_robusto": [
      -0.21024,
-     0.14889
+     0.1489
     ],
     "p_robusto": 0.7378,
     "ancho": 0.0254,
@@ -1145,7 +1145,7 @@
     "corte": 0.1,
     "efecto": 0.07915,
     "ic95_robusto": [
-     -0.03183,
+     -0.03182,
      0.18864
     ],
     "p_robusto": 0.1633,
@@ -1160,7 +1160,7 @@
     "efecto": -0.10135,
     "ic95_robusto": [
      -0.22305,
-     0.00345
+     0.00344
     ],
     "p_robusto": 0.0574,
     "ancho": 0.028,
@@ -1172,7 +1172,7 @@
     "efecto": 0.03853,
     "ic95_robusto": [
      -0.01688,
-     0.13179
+     0.13178
     ],
     "p_robusto": 0.1298,
     "ancho": 0.0316,
@@ -1183,7 +1183,7 @@
     "corte": 0.05,
     "efecto": 0.02776,
     "ic95_robusto": [
-     -0.15658,
+     -0.15657,
      0.21819
     ],
     "p_robusto": 0.7473,
@@ -1209,10 +1209,10 @@
     "corte": -0.1,
     "efecto": 0.07518,
     "ic95_robusto": [
-     -0.08445,
-     0.22994
+     -0.08446,
+     0.22993
     ],
-    "p_robusto": 0.3644,
+    "p_robusto": 0.3645,
     "ancho": 0.0308,
     "n_izquierda": 49,
     "n_derecha": 77
@@ -1221,10 +1221,10 @@
     "corte": -0.05,
     "efecto": 0.02876,
     "ic95_robusto": [
-     -0.06531,
-     0.12303
+     -0.06532,
+     0.12302
     ],
-    "p_robusto": 0.548,
+    "p_robusto": 0.5481,
     "ancho": 0.0381,
     "n_izquierda": 90,
     "n_derecha": 108
@@ -1233,8 +1233,8 @@
     "corte": 0.05,
     "efecto": 0.02501,
     "ic95_robusto": [
-     -0.13152,
-     0.21505
+     -0.13153,
+     0.21504
     ],
     "p_robusto": 0.6367,
     "ancho": 0.0272,
@@ -1246,7 +1246,7 @@
     "efecto": -0.08565,
     "ic95_robusto": [
      -0.20138,
-     0.02106
+     0.02107
     ],
     "p_robusto": 0.1121,
     "ancho": 0.0478,
@@ -1261,10 +1261,10 @@
     "dona": 0.005,
     "efecto": -0.03476,
     "ic95_robusto": [
-     -0.09424,
-     0.02134
+     -0.09423,
+     0.02135
     ],
-    "p_robusto": 0.2164,
+    "p_robusto": 0.2165,
     "ancho": 0.1309,
     "n_izquierda": 292,
     "n_derecha": 271
@@ -1285,25 +1285,25 @@
   "pct_prestacion": [
    {
     "dona": 0.005,
-    "efecto": -0.02853,
+    "efecto": -0.02854,
     "ic95_robusto": [
-     -0.0711,
-     0.02401
+     -0.07112,
+     0.02402
     ],
-    "p_robusto": 0.3318,
-    "ancho": 0.1272,
-    "n_izquierda": 284,
+    "p_robusto": 0.3319,
+    "ancho": 0.1271,
+    "n_izquierda": 283,
     "n_derecha": 264
    },
    {
     "dona": 0.01,
     "efecto": -0.02354,
     "ic95_robusto": [
-     -0.07256,
-     0.03803
+     -0.07255,
+     0.038
     ],
-    "p_robusto": 0.5405,
-    "ancho": 0.1264,
+    "p_robusto": 0.5401,
+    "ancho": 0.1265,
     "n_izquierda": 267,
     "n_derecha": 248
    }
@@ -1311,12 +1311,12 @@
   "pct_competitiva": [
    {
     "dona": 0.005,
-    "efecto": 0.02391,
+    "efecto": 0.0239,
     "ic95_robusto": [
-     -0.03246,
-     0.08217
+     -0.03247,
+     0.08216
     ],
-    "p_robusto": 0.3953,
+    "p_robusto": 0.3955,
     "ancho": 0.1249,
     "n_izquierda": 282,
     "n_derecha": 260
@@ -1326,35 +1326,35 @@
     "efecto": 0.01698,
     "ic95_robusto": [
      -0.04122,
-     0.0737
+     0.07368
     ],
-    "p_robusto": 0.5796,
+    "p_robusto": 0.5797,
     "ancho": 0.1449,
-    "n_izquierda": 297,
+    "n_izquierda": 298,
     "n_derecha": 281
    }
   ],
   "contratos_por_mil_electores": [
    {
     "dona": 0.005,
-    "efecto": 1.94094,
+    "efecto": 1.94077,
     "ic95_robusto": [
-     -8.48072,
-     12.9635
+     -8.4793,
+     12.9652
     ],
-    "p_robusto": 0.682,
+    "p_robusto": 0.6818,
     "ancho": 0.141,
     "n_izquierda": 309,
     "n_derecha": 284
    },
    {
     "dona": 0.01,
-    "efecto": 0.6213,
+    "efecto": 0.62146,
     "ic95_robusto": [
-     -12.45492,
-     13.21728
+     -12.45301,
+     13.21836
     ],
-    "p_robusto": 0.9536,
+    "p_robusto": 0.9534,
     "ancho": 0.1381,
     "n_izquierda": 289,
     "n_derecha": 266
@@ -1365,8 +1365,8 @@
     "dona": 0.005,
     "efecto": -0.03015,
     "ic95_robusto": [
-     -0.09172,
-     0.02399
+     -0.09173,
+     0.024
     ],
     "p_robusto": 0.2513,
     "ancho": 0.101,
@@ -1377,11 +1377,11 @@
     "dona": 0.01,
     "efecto": -0.03401,
     "ic95_robusto": [
-     -0.11469,
-     0.03423
+     -0.11472,
+     0.03424
     ],
-    "p_robusto": 0.2897,
-    "ancho": 0.0976,
+    "p_robusto": 0.2896,
+    "ancho": 0.0975,
     "n_izquierda": 223,
     "n_derecha": 203
    }
@@ -1389,24 +1389,24 @@
   "pct_directa_valor": [
    {
     "dona": 0.005,
-    "efecto": -0.00139,
+    "efecto": -0.00141,
     "ic95_robusto": [
-     -0.07515,
-     0.07507
+     -0.07516,
+     0.07503
     ],
-    "p_robusto": 0.9992,
-    "ancho": 0.1723,
+    "p_robusto": 0.9986,
+    "ancho": 0.1724,
     "n_izquierda": 346,
     "n_derecha": 330
    },
    {
     "dona": 0.01,
-    "efecto": 0.05249,
+    "efecto": 0.0525,
     "ic95_robusto": [
-     -0.04689,
-     0.18349
+     -0.04687,
+     0.18353
     ],
-    "p_robusto": 0.2452,
+    "p_robusto": 0.245,
     "ancho": 0.1038,
     "n_izquierda": 230,
     "n_derecha": 216
@@ -1415,24 +1415,24 @@
   "cambio_pct_directa": [
    {
     "dona": 0.005,
-    "efecto": 0.00773,
+    "efecto": 0.00774,
     "ic95_robusto": [
      -0.07516,
-     0.0983
+     0.09831
     ],
-    "p_robusto": 0.7938,
+    "p_robusto": 0.7936,
     "ancho": 0.1087,
     "n_izquierda": 254,
     "n_derecha": 235
    },
    {
     "dona": 0.01,
-    "efecto": 0.00497,
+    "efecto": 0.00498,
     "ic95_robusto": [
-     -0.07583,
-     0.09445
+     -0.07582,
+     0.09447
     ],
-    "p_robusto": 0.8304,
+    "p_robusto": 0.8301,
     "ancho": 0.0965,
     "n_izquierda": 220,
     "n_derecha": 199
@@ -1444,21 +1444,21 @@
     "efecto": 0.01062,
     "ic95_robusto": [
      -0.06171,
-     0.0907
+     0.09071
     ],
-    "p_robusto": 0.7093,
+    "p_robusto": 0.7092,
     "ancho": 0.1104,
     "n_izquierda": 257,
     "n_derecha": 235
    },
    {
     "dona": 0.01,
-    "efecto": 0.00364,
+    "efecto": 0.00363,
     "ic95_robusto": [
-     -0.07544,
-     0.08542
+     -0.07545,
+     0.08543
     ],
-    "p_robusto": 0.9033,
+    "p_robusto": 0.9032,
     "ancho": 0.1054,
     "n_izquierda": 232,
     "n_derecha": 216
@@ -1469,22 +1469,22 @@
     "dona": 0.005,
     "efecto": -0.02414,
     "ic95_robusto": [
-     -0.11728,
+     -0.11729,
      0.05717
     ],
-    "p_robusto": 0.4995,
+    "p_robusto": 0.4994,
     "ancho": 0.1079,
     "n_izquierda": 252,
     "n_derecha": 232
    },
    {
     "dona": 0.01,
-    "efecto": -0.01802,
+    "efecto": -0.01803,
     "ic95_robusto": [
-     -0.10798,
-     0.0605
+     -0.108,
+     0.06049
     ],
-    "p_robusto": 0.5807,
+    "p_robusto": 0.5805,
     "ancho": 0.0962,
     "n_izquierda": 220,
     "n_derecha": 198
@@ -1495,7 +1495,7 @@
   "pct_directa": [
    {
     "x": -0.29,
-    "y": 0.67661,
+    "y": 0.67663,
     "n": 15
    },
    {
@@ -1550,7 +1550,7 @@
    },
    {
     "x": -0.07,
-    "y": 0.7202,
+    "y": 0.72022,
     "n": 50
    },
    {
@@ -1585,7 +1585,7 @@
    },
    {
     "x": 0.07,
-    "y": 0.69352,
+    "y": 0.69351,
     "n": 51
    },
    {
@@ -1610,12 +1610,12 @@
    },
    {
     "x": 0.17,
-    "y": 0.71707,
+    "y": 0.71722,
     "n": 23
    },
    {
     "x": 0.19,
-    "y": 0.7203,
+    "y": 0.72031,
     "n": 20
    },
    {
@@ -1647,7 +1647,7 @@
   "pct_prestacion": [
    {
     "x": -0.29,
-    "y": 0.7388,
+    "y": 0.73874,
     "n": 15
    },
    {
@@ -1702,7 +1702,7 @@
    },
    {
     "x": -0.07,
-    "y": 0.74497,
+    "y": 0.74494,
     "n": 50
    },
    {
@@ -1737,7 +1737,7 @@
    },
    {
     "x": 0.07,
-    "y": 0.7241,
+    "y": 0.72409,
     "n": 51
    },
    {
@@ -1762,12 +1762,12 @@
    },
    {
     "x": 0.17,
-    "y": 0.75202,
+    "y": 0.75213,
     "n": 23
    },
    {
     "x": 0.19,
-    "y": 0.75521,
+    "y": 0.75523,
     "n": 20
    },
    {
@@ -1799,7 +1799,7 @@
   "pct_competitiva": [
    {
     "x": -0.29,
-    "y": 0.29831,
+    "y": 0.2983,
     "n": 15
    },
    {
@@ -1854,7 +1854,7 @@
    },
    {
     "x": -0.07,
-    "y": 0.25924,
+    "y": 0.25922,
     "n": 50
    },
    {
@@ -1914,12 +1914,12 @@
    },
    {
     "x": 0.17,
-    "y": 0.25549,
+    "y": 0.25538,
     "n": 23
    },
    {
     "x": 0.19,
-    "y": 0.25142,
+    "y": 0.25141,
     "n": 20
    },
    {
@@ -1951,7 +1951,7 @@
   "contratos_por_mil_electores": [
    {
     "x": -0.29,
-    "y": 43.53733,
+    "y": 43.54184,
     "n": 15
    },
    {
@@ -2001,17 +2001,17 @@
    },
    {
     "x": -0.09,
-    "y": 28.09284,
+    "y": 28.09331,
     "n": 42
    },
    {
     "x": -0.07,
-    "y": 35.04382,
+    "y": 35.04669,
     "n": 50
    },
    {
     "x": -0.05,
-    "y": 27.88588,
+    "y": 27.88661,
     "n": 54
    },
    {
@@ -2021,7 +2021,7 @@
    },
    {
     "x": -0.01,
-    "y": 29.10732,
+    "y": 29.10738,
     "n": 58
    },
    {
@@ -2041,7 +2041,7 @@
    },
    {
     "x": 0.07,
-    "y": 31.06221,
+    "y": 31.06238,
     "n": 51
    },
    {
@@ -2066,12 +2066,12 @@
    },
    {
     "x": 0.17,
-    "y": 32.97311,
+    "y": 33.02172,
     "n": 23
    },
    {
     "x": 0.19,
-    "y": 31.07895,
+    "y": 31.08384,
     "n": 20
    },
    {
@@ -2103,7 +2103,7 @@
   "proveedores_por_contrato": [
    {
     "x": -0.29,
-    "y": 0.57462,
+    "y": 0.5746,
     "n": 15
    },
    {
@@ -2153,17 +2153,17 @@
    },
    {
     "x": -0.09,
-    "y": 0.61308,
+    "y": 0.61307,
     "n": 42
    },
    {
     "x": -0.07,
-    "y": 0.57144,
+    "y": 0.57141,
     "n": 50
    },
    {
     "x": -0.05,
-    "y": 0.57815,
+    "y": 0.57814,
     "n": 54
    },
    {
@@ -2218,12 +2218,12 @@
    },
    {
     "x": 0.17,
-    "y": 0.6643,
+    "y": 0.66402,
     "n": 23
    },
    {
     "x": 0.19,
-    "y": 0.58393,
+    "y": 0.58387,
     "n": 20
    },
    {
@@ -2255,7 +2255,7 @@
   "pct_directa_valor": [
    {
     "x": -0.29,
-    "y": 0.39365,
+    "y": 0.39371,
     "n": 15
    },
    {
@@ -2305,12 +2305,12 @@
    },
    {
     "x": -0.09,
-    "y": 0.45677,
+    "y": 0.45678,
     "n": 42
    },
    {
     "x": -0.07,
-    "y": 0.50265,
+    "y": 0.5027,
     "n": 50
    },
    {
@@ -2345,7 +2345,7 @@
    },
    {
     "x": 0.07,
-    "y": 0.47103,
+    "y": 0.47102,
     "n": 51
    },
    {
@@ -2370,7 +2370,7 @@
    },
    {
     "x": 0.17,
-    "y": 0.51638,
+    "y": 0.51665,
     "n": 23
    },
    {
@@ -2407,7 +2407,7 @@
   "cambio_pct_directa": [
    {
     "x": -0.29,
-    "y": 0.09741,
+    "y": 0.09743,
     "n": 15
    },
    {
@@ -2462,7 +2462,7 @@
    },
    {
     "x": -0.07,
-    "y": 0.10221,
+    "y": 0.10223,
     "n": 50
    },
    {
@@ -2522,12 +2522,12 @@
    },
    {
     "x": 0.17,
-    "y": 0.06215,
+    "y": 0.06232,
     "n": 21
    },
    {
     "x": 0.19,
-    "y": 0.04031,
+    "y": 0.04032,
     "n": 20
    },
    {
@@ -2559,7 +2559,7 @@
   "cambio_pct_prestacion": [
    {
     "x": -0.29,
-    "y": 0.06509,
+    "y": 0.06503,
     "n": 15
    },
    {
@@ -2614,7 +2614,7 @@
    },
    {
     "x": -0.07,
-    "y": 0.07922,
+    "y": 0.07919,
     "n": 50
    },
    {
@@ -2649,7 +2649,7 @@
    },
    {
     "x": 0.07,
-    "y": 0.0525,
+    "y": 0.05249,
     "n": 51
    },
    {
@@ -2674,12 +2674,12 @@
    },
    {
     "x": 0.17,
-    "y": 0.04637,
+    "y": 0.04649,
     "n": 21
    },
    {
     "x": 0.19,
-    "y": 0.0122,
+    "y": 0.01222,
     "n": 20
    },
    {
@@ -2756,7 +2756,7 @@
    },
    {
     "x": -0.11,
-    "y": -0.16756,
+    "y": -0.16757,
     "n": 32
    },
    {
@@ -2766,7 +2766,7 @@
    },
    {
     "x": -0.07,
-    "y": -0.10765,
+    "y": -0.10767,
     "n": 50
    },
    {
@@ -2801,7 +2801,7 @@
    },
    {
     "x": 0.07,
-    "y": -0.08795,
+    "y": -0.08794,
     "n": 51
    },
    {
@@ -2826,12 +2826,12 @@
    },
    {
     "x": 0.17,
-    "y": -0.08161,
+    "y": -0.08174,
     "n": 21
    },
    {
     "x": 0.19,
-    "y": -0.05762,
+    "y": -0.05763,
     "n": 20
    },
    {
@@ -2890,7 +2890,7 @@
  "min_contratos": 30,
  "descriptivo": {
   "exalcalde_gano_pct": 0.4733,
-  "media_pct_directa": 0.7028,
+  "media_pct_directa": 0.7029,
   "media_pct_directa_por_ganador": {
    "0": 0.7101,
    "1": 0.6948
