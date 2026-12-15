@@ -35,7 +35,9 @@ def main():
     secop = pd.read_csv("datos/secop_alcaldias.csv")
     ruta_p = pathlib.Path("datos/secop_proveedores.csv")
     prov = pd.read_csv(ruta_p) if ruta_p.exists() else None
-    ultimo = int(secop.anio.max()) - 1  # el último año está incompleto
+    ruta_c = pathlib.Path("datos/secop_control.json")
+    control = json.loads(ruta_c.read_text()) if ruta_c.exists() else {}
+    ultimo = pn.ultimo_anio_completo(secop.anio, control.get("fecha_descarga"))
     panel = pn.construir(duelos, secop, prov, ultimo)
     out = rdd.analizar(panel, {k: v for k, v in RESULTADOS.items() if k in panel}, {k: v for k, v in PREVIAS.items() if k in panel})
     out["ultimo_anio_completo"] = ultimo

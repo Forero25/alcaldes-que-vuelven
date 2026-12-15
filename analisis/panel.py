@@ -24,6 +24,20 @@ PREVIOS = {2015: (2012, 2015), 2019: (2016, 2019), 2023: (2020, 2023)}
 COMPETITIVAS = ("licitaci", "selecci", "concurso", "minima cuant", "mínima cuant", "subasta")
 
 
+def ultimo_anio_completo(anios: pd.Series, fecha_descarga: str | None = None, rezago_dias: int = 31) -> int:
+    """Último año que se puede tratar como completo.
+
+    Un año cuenta como completo cuando la descarga se hizo al menos `rezago_dias` después de que terminó: los contratos
+    firmados a fin de año se registran en SECOP con días de retraso, así que la corrida del 1 de enero todavía no tiene
+    diciembre completo. Sin fecha de descarga (archivos anteriores a este cambio) se usa la regla de antes: el último
+    año con datos está incompleto."""
+    maximo = int(anios.max())
+    if not fecha_descarga:
+        return maximo - 1
+    corte = (pd.Timestamp(fecha_descarga) - pd.Timedelta(days=rezago_dias)).year - 1
+    return min(corte, maximo)
+
+
 def clasificar(secop: pd.DataFrame) -> pd.DataFrame:
     s = secop.copy()
     m = s.modalidad.fillna("").str.lower()

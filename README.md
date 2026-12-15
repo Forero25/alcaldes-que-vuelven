@@ -65,7 +65,7 @@ pytest
 - **No aplica a municipios donde no se presenta un exalcalde.** El efecto es para elecciones reñidas entre un exalcalde y un nuevo.
 - **No cubre bien las ciudades grandes.** Ahí buena parte de la contratación la firman secretarías con nombre propio, que no entran en la definición de alcaldía. Solo 31 de los 1.031 duelos son de municipios con más de 100.000 electores.
 - **Puede perder exalcaldes.** La regla de nombres es conservadora; esos errores diluirían un efecto, no lo crearían.
-- **El periodo 2024-2027 está incompleto.** Se usan los años completos disponibles.
+- **El periodo 2024-2027 está incompleto.** Se usan los años completos disponibles. Un año cuenta como completo un mes después de terminado, porque los contratos de diciembre se registran en SECOP con días de retraso: 2026 entra con la corrida del 1 de febrero de 2027.
 
 ## Datos y licencias
 

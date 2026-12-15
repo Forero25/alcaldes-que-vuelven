@@ -66,3 +66,13 @@ def test_construir_une_periodo_siguiente_y_anterior():
     assert d.contratos_por_mil_electores == pytest.approx(2.0)  # 10 al año por 5.000 electores
     assert d.participacion == pytest.approx(0.6)
     assert d.log_censo == pytest.approx(np.log(5000))
+
+
+def test_ultimo_anio_completo_en_el_cambio_de_anio():
+    anios = pd.Series([2024, 2025, 2026])
+    assert panel.ultimo_anio_completo(anios) == 2025                    # sin fecha: la regla de antes
+    assert panel.ultimo_anio_completo(anios, "2026-12-01") == 2025      # 2026 en curso
+    assert panel.ultimo_anio_completo(anios, "2027-01-01") == 2025      # diciembre todavía sin registrar del todo
+    assert panel.ultimo_anio_completo(pd.Series([2025, 2026, 2027]), "2027-02-01") == 2026
+    # Si la descarga no trajo el año que debería estar completo, no se inventa: se queda en el último con datos.
+    assert panel.ultimo_anio_completo(pd.Series([2024, 2025]), "2027-02-01") == 2025

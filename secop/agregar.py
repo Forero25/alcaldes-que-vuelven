@@ -13,6 +13,7 @@ Licencia de SECOP Integrado: CC BY-SA 4.0 (Colombia Compra Eficiente).
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import io
 import json
 import pathlib
@@ -26,7 +27,10 @@ import urllib.request
 BASE = "https://www.datos.gov.co"
 SECOP = "rpmr-utcd"
 UA = {"User-Agent": "alcaldes-que-vuelven (github.com/Forero25/alcaldes-que-vuelven)"}
-ANIOS = range(2012, 2027)
+# Hasta el año en curso (hora de Bogotá): con el rango fijo, desde enero de 2027 el año en curso no se pediría y
+# 2026, ya completo, se seguiría tratando como el año incompleto.
+HOY = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=5)).date()
+ANIOS = range(2012, HOY.year + 1)
 NO_CONTRATO = ["Convocado", "Borrador", "Cancelado", "Descartado", "Desierto", "Terminado Anormalmente después de Convocado",
                "Rechazado", "No Adjudicado", "Expresión de Interés", "Abierto", "Presentación de oferta", "Evaluación"]
 # En SECOP I los nombres llevan el departamento delante ("ANTIOQUIA - ALCALDÍA MUNICIPIO DE BELLO").
@@ -174,7 +178,8 @@ def main():
     perdidos = sum(sin_codigo.values())
     control = {"fuente": "SECOP Integrado (rpmr-utcd), datos.gov.co, CC BY-SA 4.0", "divipola": id_divipola,
                "contratos_con_codigo": total, "contratos_sin_codigo": perdidos, "pct_sin_codigo": round(perdidos / max(total + perdidos, 1), 5),
-               "principales_sin_codigo": sorted(sin_codigo.items(), key=lambda x: -x[1])[:40], "segundos": round(time.time() - t0)}
+               "principales_sin_codigo": sorted(sin_codigo.items(), key=lambda x: -x[1])[:40], "segundos": round(time.time() - t0),
+               "fecha_descarga": HOY.isoformat()}
     (out / "secop_control.json").write_text(json.dumps(control, ensure_ascii=False, indent=1))
     print(json.dumps({k: v for k, v in control.items() if k != "principales_sin_codigo"}, ensure_ascii=False))
     if control["pct_sin_codigo"] > 0.05:
