@@ -37,7 +37,7 @@ def estimar(d: pd.DataFrame, y: str, h: float | None = None, corte: float = 0.0,
         d = d[(d.margen_exalcalde - corte).abs() >= dona]
     if len(d) < 40 or (d.margen_exalcalde >= corte).sum() < 15 or (d.margen_exalcalde < corte).sum() < 15:
         return None
-    kw = dict(c=corte, p=1, kernel="triangular", cluster=d.codmpio.to_numpy(), vce="hc1")
+    kw = dict(c=corte, p=1, kernel="triangular", cluster=d.codmpio.to_numpy(), vce="cr1")
     cov = efectos_fijos(d)
     if cov is not None:
         kw["covs"] = cov

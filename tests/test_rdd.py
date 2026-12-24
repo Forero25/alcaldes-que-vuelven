@@ -71,3 +71,13 @@ def test_densidad_detecta_manipulacion_del_margen():
     assert limpio["n_izquierda"] + limpio["n_derecha"] == 1500
     amontonado = rdd.densidad(pd.DataFrame({"margen_exalcalde": np.r_[m, r.uniform(0, 0.03, 250)]}))
     assert amontonado["p_valor"] < 0.01
+
+
+def test_errores_agrupados_sin_cambio_silencioso_de_vce():
+    # Con cluster, rdrobust solo acepta cr1, cr2 o cr3; si recibe hc1 avisa y lo cambia a cr1 por su cuenta.
+    # El estimador tiene que pedir directamente el que usa, para que el código diga lo que de verdad se calcula.
+    import warnings
+    with warnings.catch_warnings():
+        warnings.simplefilter("error")
+        r = rdd.estimar(_panel(0.05), "y")
+    assert r is not None
