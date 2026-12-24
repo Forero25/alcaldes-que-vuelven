@@ -16,5 +16,5 @@ g("secopi_muni_2016", {"$select": "municipio_entidad, count(*) as n", "$where": 
 g("secopi_estados_2016", {"$select": "estado_del_proceso, count(*) as n", "$where": "origen='SECOPI' AND date_extract_y(fecha_de_firma_del_contrato)=2016", "$group": "estado_del_proceso", "$order": "n DESC", "$limit": 30})
 g("secopii_nodefinido_2024", {"$select": "nombre_de_la_entidad, departamento_entidad, count(*) as n", "$where": "origen='SECOPII' AND date_extract_y(fecha_de_firma_del_contrato)=2024 AND municipio_entidad='No Definido' AND upper(nombre_de_la_entidad) like '%ALCALD%'", "$group": "nombre_de_la_entidad, departamento_entidad", "$order": "n DESC", "$limit": 30})
 g("secopi_por_anio", {"$select": "date_extract_y(fecha_de_firma_del_contrato) as anio, count(*) as n", "$where": "origen='SECOPI' AND upper(nombre_de_la_entidad) like '%ALCALD%'", "$group": "anio", "$order": "anio"})
-pathlib.Path("secop/explorar.json").write_text(json.dumps(q, ensure_ascii=False, indent=1))
+pathlib.Path("secop/explorar.json").write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
 print("ok")

@@ -54,7 +54,7 @@ def test_main_no_consulta_ni_guarda_columnas_personales(tmp_path):
     salida = tmp_path / "descubrimiento.json"
     r = de.main(get=get, salida=salida)
     assert list(r["conjuntos"]) == ["aaaa-1111"]          # el conjunto que no interesa ni se describe
-    info = json.loads(salida.read_text())["conjuntos"]["aaaa-1111"]
+    info = json.loads(salida.read_text(encoding="utf-8"))["conjuntos"]["aaaa-1111"]
     assert sorted(info["valores"]) == ["estado_contrato", "orden"]
     assert info["campo_fecha"] == "fecha_de_firma" and info["por_anio"] == [{"anio": "2024", "n": "10"}]
     consultados = " ".join(p["$select"] for _, p in get.pedidos if p and "$select" in p)
@@ -76,7 +76,7 @@ def test_depurar_quita_lo_personal_de_un_descubrimiento_viejo():
 
 
 def test_el_descubrimiento_publicado_no_trae_columnas_personales():
-    publicado = json.loads((RAIZ / "secop" / "descubrimiento.json").read_text())
+    publicado = json.loads((RAIZ / "secop" / "descubrimiento.json").read_text(encoding="utf-8"))
     for id_, info in publicado["conjuntos"].items():
         for campo in info.get("valores", {}):
             assert de.es_categorica(campo), (id_, campo)

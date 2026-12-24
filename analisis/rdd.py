@@ -99,4 +99,4 @@ def analizar(panel: pd.DataFrame, resultados: dict[str, str], previas: dict[str,
 
 def guardar(out: dict, ruta="publicado/rdd.json"):
     pathlib.Path(ruta).parent.mkdir(parents=True, exist_ok=True)
-    pathlib.Path(ruta).write_text(json.dumps(out, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)))
+    pathlib.Path(ruta).write_text(json.dumps(out, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)), encoding="utf-8")

@@ -137,7 +137,7 @@ def main():
     meta = {"fuente": "Centro de Datos CEDE, Universidad de los Andes: Resultados electorales de Colombia, v1.1.1 (Torres, Barinas-Forero, Forero-Mesa, Sánchez y Tibavisco, Documentos CEDE 2026-16). Tabla derivada publicada con autorización del CEDE (19-nov-2026).",
             "elecciones": {str(k): v for k, v in control.items()},
             "regla_de_nombres": "mismo primer apellido, nombres compatibles en orden (iguales o inicial) y al menos dos piezas de evidencia; ver mismo_nombre()"}
-    pathlib.Path("datos/duelos_control.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
+    pathlib.Path("datos/duelos_control.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(meta, ensure_ascii=False, indent=2))
 
 

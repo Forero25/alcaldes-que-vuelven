@@ -92,7 +92,7 @@ def main(get=get, salida=SALIDA):
         except Exception as e:  # noqa: BLE001
             resultado["conjuntos"][c["id"]] = {"error": str(e)}
     salida.parent.mkdir(parents=True, exist_ok=True)
-    salida.write_text(json.dumps(resultado, ensure_ascii=False, indent=1))
+    salida.write_text(json.dumps(resultado, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps([(k, v.get("nombre"), len(v.get("columnas", []))) for k, v in resultado["conjuntos"].items()], ensure_ascii=False))
     return resultado
 

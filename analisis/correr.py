@@ -36,7 +36,7 @@ def main():
     ruta_p = pathlib.Path("datos/secop_proveedores.csv")
     prov = pd.read_csv(ruta_p) if ruta_p.exists() else None
     ruta_c = pathlib.Path("datos/secop_control.json")
-    control = json.loads(ruta_c.read_text()) if ruta_c.exists() else {}
+    control = json.loads(ruta_c.read_text(encoding="utf-8")) if ruta_c.exists() else {}
     ultimo = pn.ultimo_anio_completo(secop.anio, control.get("fecha_descarga"))
     panel = pn.construir(duelos, secop, prov, ultimo)
     out = rdd.analizar(panel, {k: v for k, v in RESULTADOS.items() if k in panel}, {k: v for k, v in PREVIAS.items() if k in panel})
@@ -53,7 +53,7 @@ def main():
     m = panel.margen_exalcalde
     tramos = (m[(m.abs() <= 0.3)] // 0.02 * 0.02 + 0.01).round(3)
     out["histograma"] = [{"x": float(k), "n": int(v)} for k, v in tramos.value_counts().sort_index().items()]
-    out["elecciones_validas"] = {k: v["validas"] for k, v in json.load(open("datos/duelos_control.json"))["elecciones"].items()}
+    out["elecciones_validas"] = {k: v["validas"] for k, v in json.loads(pathlib.Path("datos/duelos_control.json").read_text(encoding="utf-8"))["elecciones"].items()}
     out["exalcalde_gano_por_eleccion"] = panel.groupby("ano").gano_exalcalde.mean().round(4).to_dict()
     out["censo_mediano"] = float(panel.censo_electoral.median())
     out["duelos_censo_mayor_100mil"] = int((panel.censo_electoral > 100000).sum())

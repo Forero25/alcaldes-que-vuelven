@@ -180,7 +180,7 @@ def main():
                "contratos_con_codigo": total, "contratos_sin_codigo": perdidos, "pct_sin_codigo": round(perdidos / max(total + perdidos, 1), 5),
                "principales_sin_codigo": sorted(sin_codigo.items(), key=lambda x: -x[1])[:40], "segundos": round(time.time() - t0),
                "fecha_descarga": HOY.isoformat()}
-    (out / "secop_control.json").write_text(json.dumps(control, ensure_ascii=False, indent=1))
+    (out / "secop_control.json").write_text(json.dumps(control, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps({k: v for k, v in control.items() if k != "principales_sin_codigo"}, ensure_ascii=False))
     if control["pct_sin_codigo"] > 0.05:
         sys.exit("Más del 5 % de los contratos no se pudo asignar a un municipio: revisar el cruce de nombres")
